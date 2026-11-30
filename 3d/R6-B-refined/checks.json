@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "sourceSHA256": "85f65166eb878fde849edbef2bca8c08fca2c1d8cd3ee051579bd2fa39468d11",
+  "units": "model mm",
+  "before": {
+    "LH": {
+      "leafToCoverAtZ700_820_940_1000": [
+        28.2,
+        26.55,
+        27.82,
+        29.55
+      ],
+      "meanLumbarToeZ": [
+        592.29,
+        582.76,
+        592.29
+      ],
+      "innerNoseSetback": 8.06,
+      "outerShoulderXAtZ1000": 714.24,
+      "backTopZ": 1123.67
+    },
+    "RH": {
+      "leafToCoverAtZ700_820_940_1000": [
+        28.2,
+        26.55,
+        27.82,
+        29.55
+      ],
+      "meanLumbarToeZ": [
+        592.29,
+        582.76,
+        592.29
+      ],
+      "innerNoseSetback": 8.06,
+      "outerShoulderXAtZ1000": 714.24,
+      "backTopZ": 1123.67
+    }
+  },
+  "after": {
+    "LH": {
+      "leafToCoverAtZ700_820_940_1000": [
+        2.1,
+        2.42,
+        3.84,
+        2.51
+      ],
+      "meanLumbarToeZ": [
+        548.34,
+        538.91,
+        548.34
+      ],
+      "innerNoseSetback": -0.36,
+      "outerShoulderXAtZ1000": 714.71,
+      "backTopZ": 1123.67
+    },
+    "RH": {
+      "leafToCoverAtZ700_820_940_1000": [
+        2.1,
+        2.42,
+        3.84,
+        2.51
+      ],
+      "meanLumbarToeZ": [
+        548.34,
+        538.91,
+        548.34
+      ],
+      "innerNoseSetback": -0.36,
+      "outerShoulderXAtZ1000": 714.71,
+      "backTopZ": 1123.67
+    }
+  },
+  "visibleEnvelopeDeltaFromR6A": [
+    [
+      -0.84,
+      -5.98,
+      0.0
+    ],
+    [
+      0.84,
+      0.0,
+      0.0
+    ]
+  ],
+  "unchangedMeshesIncludingHeadrestsAndHardware": 35,
+  "coverPieces": 44,
+  "pairedBoundaryEdges": 9928,
+  "independentPunchControls": 6,
+  "threadObjects": 28,
+  "fittedStitches": 5190,
+  "maxStitchMidpointGap": 0.363,
+  "clearReleaseFaces": 3,
+  "staticForeAftEnvelopeGap": {
+    "R5_FRONT_SEAT_MASTER": 240.45,
+    "R5_D_PASSENGER": 240.45,
+    "PLACEMENT ONLY \u2022 dashboard and console": 347.8
+  },
+  "evaluatedGeometrySHA256": "1685b5623a69343f7c17633bb89cb117486f16a9e50de36091a48ee95b222f80",
+  "scope": "Static construction comparison only. Visual acceptance and installed fit are not established."
+}

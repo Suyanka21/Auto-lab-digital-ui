@@ -1,0 +1,656 @@
+{
+  "assembly": {
+    "airbagPadWidth": 188.66,
+    "armrestLateralGaps": [
+      31.7,
+      31.7
+    ],
+    "browCowlMaxZ": 1056.03,
+    "contextSources": {
+      "bench": "ba624e0c43720c2d842ad62b7432686eaca6d233fe487ac115b5b5fdf0b10434",
+      "door": "15bb8cecfdc0fff9d011bb159792a2076d24bfa67318a4f9198f992b64ec85e2",
+      "pair": "821b2a5695caad7dc71e7e80124c8984f77ac5298f912d4c11c524dae2d1d619"
+    },
+    "contextSurfaceIntersections": {
+      "bench": [],
+      "door": [],
+      "pair": []
+    },
+    "crossGroupSurfaceIntersections": {
+      "dashboard/console": [],
+      "dashboard/wheel": [
+        [
+          "Binnacle \u2022 instrument well",
+          "Column \u2022 telescoping shroud envelope"
+        ],
+        [
+          "Driver knee bolster \u2022 column return",
+          "Column \u2022 telescoping shroud envelope"
+        ]
+      ],
+      "wheel/console": []
+    },
+    "cupAndTrayDepths": {
+      "frontCup": 62.01,
+      "frontTray": 24.0,
+      "rearCup": 64.0,
+      "sharedThroat": 64.0
+    },
+    "dialRayFirstHits": {
+      "-1": [
+        "Right instrument \u2022 dish",
+        "Right instrument \u2022 dish",
+        "Right instrument \u2022 dish",
+        "Right instrument \u2022 dish",
+        "Right instrument \u2022 dish"
+      ],
+      "1": [
+        "Left instrument \u2022 dish",
+        "Left instrument \u2022 dish",
+        "Left instrument \u2022 dish",
+        "Left instrument \u2022 dish",
+        "Left instrument \u2022 dish"
+      ]
+    },
+    "doorTrimForeAftGap": 322.05,
+    "driverEye": [
+      425.0,
+      192.0,
+      1205.0
+    ],
+    "evaluatedSHA256": "324411d5896d90c90f145368277f2f6c58c57efa104bd89eb87718f039bb17aa",
+    "leftRightRailPartingGap": {
+      "-1": 1.83,
+      "1": 1.83
+    },
+    "meshCounts": {
+      "01 \u2022 Dashboard": 105,
+      "02 \u2022 Wheel and column": 25,
+      "03 \u2022 Centre console": 37
+    },
+    "rearConsoleToBenchEnvelope": 334.51,
+    "seatEnvelopeGap": 308.06,
+    "separateWheelKeys": 10,
+    "sidePocketSetbackFromLocalNominalWidth": {
+      "-1": 27.85,
+      "1": 27.85
+    },
+    "sourceSha256": "b8c270adc305dc571811f1b4ced18be2282f0284d5ffa0e569f4b11fcfcbfa02",
+    "unit": "static model millimetres; not installed or ergonomic fit",
+    "unresolvedFrontMountDiscrepancy": 66
+  },
+  "changedSourceCages": [
+    "Airbag pad \u2022 tapered unbranded shield",
+    "Console deck \u2022 paired cup well floors and selector seat"
+  ],
+  "forwardLandWeldedEdges": 48,
+  "independentHideToneTests": [
+    "dash",
+    "console",
+    "rim",
+    "boot"
+  ],
+  "leatherSource": "c2674a427043db534e2408c447a7800dc3718a36aa40d33fff6ed7a3695c00f8",
+  "materialGraphs": {
+    "airbag": "7fef4f13c64f271f6ff51c706742a28e415302fe8c96e449a1f4e47b1c662a6e",
+    "boot": "a1e856c91143c7f4a9bda3e769135d8f23caa22be2ea8ea5257d673005de8f13",
+    "case": "44106fe1c8518ee26e51646993bcc6a06beac18c03c9ea4a3be8d2237b30ba84",
+    "console": "83c533e70adbe0ec2d053d80c4f463f3f3c5cc3d4509c4583262044b384b293c",
+    "ct": "89c3caab668f7401dfa3c8b52e53a155cb2ef9860c644e2880cb3f3b3a02f956",
+    "cw": "1186d2828e512f6df489081a669936ec9ed64de265c64394a9b8dd73a0ebe122",
+    "darkmetal": "19369f74796cfdb445f4963812d0c5d259c7900567a8a745e8d86243683b8ae5",
+    "dash": "83c533e70adbe0ec2d053d80c4f463f3f3c5cc3d4509c4583262044b384b293c",
+    "dial": "ada967fc114d7c4a8bbd134333ec862f0c3500b8dcd59010b8310901e1c50e7b",
+    "dt": "89c3caab668f7401dfa3c8b52e53a155cb2ef9860c644e2880cb3f3b3a02f956",
+    "dw": "8adc2de6847de2ddc16ef001fe326b6687f409eb249eb25807441a481d1384b2",
+    "glass": "4ceb03ac9f80eb4cd2f06b35214c4b7e4abb42a0dee6302ad4449adf692ea550",
+    "indices": "f3d58425fda4944645bf8283bf69a8a7cbcebb373c1a425a1fff1671975e150f",
+    "metal": "de357372a49cdfea42535a8d46b472eb11aabd1e997dc6a4c6ec961e09f42c15",
+    "rim": "0060e95401f95aa359cec738ea60a1953cc3c883247b6fffa9ba4e449a2efb39",
+    "rubber": "c68bb5f23a486e7782c65c8f48b2bca84cf6794f3778fecf1fa2b956eeee064e",
+    "structure": "d4fe9a85ae0d0ed49ebe01aa2225f7ce2c8efbb2665c86ef31b803ad411821e2",
+    "touch": "6f226be1144d3753b47f382e7b774ee4a2a66cdd9f65b0e6e98b498e406e3acf",
+    "upper": "78f85475e99a7b788ca3de45be0477f9dd90912094c6231e1c860d3ac3e2a92b",
+    "well": "3d0503bb288100224e8df5cc4ba55840e7ae6c952c8d61def49c1371948efe6f",
+    "wt": "7aa9741fda2585b4f8f019697011203023091dd6df135d9bf55aec52e18b192b"
+  },
+  "materialSlots": {
+    "Airbag pad \u2022 tapered unbranded shield": [
+      "Steering / grained airbag skin"
+    ],
+    "Armrest +1 \u2022 underside release": [
+      "Carriers / graphite moulding"
+    ],
+    "Armrest -1 \u2022 underside release": [
+      "Carriers / graphite moulding"
+    ],
+    "Armrest lid +1 \u2022 padded half": [
+      "Console / cognac hide"
+    ],
+    "Armrest lid -1 \u2022 padded half": [
+      "Console / cognac hide"
+    ],
+    "Armrest \u2022 supporting bin": [
+      "Carriers / graphite moulding"
+    ],
+    "Audio +1 \u2022 rotary \u2022 annular socket": [
+      "Details / satin nickel",
+      "Cavities / charcoal lining"
+    ],
+    "Audio +1 \u2022 rotary \u2022 thumb crown": [
+      "Controls / anthracite housing"
+    ],
+    "Audio -1 \u2022 rotary \u2022 annular socket": [
+      "Details / satin nickel",
+      "Cavities / charcoal lining"
+    ],
+    "Audio -1 \u2022 rotary \u2022 thumb crown": [
+      "Controls / anthracite housing"
+    ],
+    "Binnacle \u2022 instrument well": [
+      "Cowl / low-glare black skin",
+      "Cavities / charcoal lining"
+    ],
+    "Centre stack \u2022 tapered carrier": [
+      "Details / satin nickel",
+      "Controls / anthracite housing"
+    ],
+    "Cluster \u2022 neutral information window": [
+      "Carriers / graphite moulding",
+      "Display / smoked cover glass"
+    ],
+    "Column sleeve \u2022 upper bell": [
+      "Cowl / low-glare black skin"
+    ],
+    "Column \u2022 telescoping shroud envelope": [
+      "Carriers / graphite moulding"
+    ],
+    "Console deck \u2022 paired cup well floors and selector seat": [
+      "Console / longitudinal walnut",
+      "Hardware / graphite anodised",
+      "Cavities / charcoal lining"
+    ],
+    "Controller \u2022 recessed bridge and palm border": [
+      "Carriers / graphite moulding",
+      "Cavities / charcoal lining"
+    ],
+    "Controller \u2022 separate shortcut 1": [
+      "Switches / elastomer"
+    ],
+    "Controller \u2022 separate shortcut 2": [
+      "Switches / elastomer"
+    ],
+    "Controller \u2022 separate shortcut 3": [
+      "Switches / elastomer"
+    ],
+    "Controller \u2022 touch surface": [
+      "Controller / etched touch surface"
+    ],
+    "Cup retainer -0.117/+1 \u2022 sprung pad": [
+      "Switches / elastomer"
+    ],
+    "Cup retainer -0.117/-1 \u2022 sprung pad": [
+      "Switches / elastomer"
+    ],
+    "Cup retainer -0.217/+1 \u2022 sprung pad": [
+      "Switches / elastomer"
+    ],
+    "Cup retainer -0.217/-1 \u2022 sprung pad": [
+      "Switches / elastomer"
+    ],
+    "Display foot +1 \u2022 socket": [
+      "Controls / anthracite housing"
+    ],
+    "Display foot -1 \u2022 socket": [
+      "Controls / anthracite housing"
+    ],
+    "Display \u2022 blank inset surface": [
+      "Display / smoked cover glass"
+    ],
+    "Display \u2022 freestanding cased bezel": [
+      "Cowl / low-glare black skin",
+      "Controls / anthracite housing"
+    ],
+    "Display \u2022 tapered mounting saddle": [
+      "Cowl / low-glare black skin"
+    ],
+    "Driver centre register \u2022 airfoil 1": [
+      "Carriers / graphite moulding"
+    ],
+    "Driver centre register \u2022 airfoil 2": [
+      "Carriers / graphite moulding"
+    ],
+    "Driver centre register \u2022 airfoil 3": [
+      "Carriers / graphite moulding"
+    ],
+    "Driver centre register \u2022 rear fin 1": [
+      "Controls / anthracite housing"
+    ],
+    "Driver centre register \u2022 rear fin 2": [
+      "Controls / anthracite housing"
+    ],
+    "Driver centre register \u2022 rear fin 3": [
+      "Controls / anthracite housing"
+    ],
+    "Driver centre register \u2022 rear fin 4": [
+      "Controls / anthracite housing"
+    ],
+    "Driver centre register \u2022 rear fin 5": [
+      "Controls / anthracite housing"
+    ],
+    "Driver centre register \u2022 rear fin 6": [
+      "Controls / anthracite housing"
+    ],
+    "Driver centre register \u2022 rear fin 7": [
+      "Controls / anthracite housing"
+    ],
+    "Driver centre register \u2022 recessed duct": [
+      "Hardware / graphite anodised",
+      "Cavities / charcoal lining"
+    ],
+    "Driver centre register \u2022 slider saddle": [
+      "Details / satin nickel"
+    ],
+    "Driver knee bolster \u2022 column return": [
+      "Carriers / graphite moulding"
+    ],
+    "Driver outer register \u2022 airfoil 1": [
+      "Carriers / graphite moulding"
+    ],
+    "Driver outer register \u2022 airfoil 2": [
+      "Carriers / graphite moulding"
+    ],
+    "Driver outer register \u2022 airfoil 3": [
+      "Carriers / graphite moulding"
+    ],
+    "Driver outer register \u2022 rear fin 1": [
+      "Controls / anthracite housing"
+    ],
+    "Driver outer register \u2022 rear fin 2": [
+      "Controls / anthracite housing"
+    ],
+    "Driver outer register \u2022 rear fin 3": [
+      "Controls / anthracite housing"
+    ],
+    "Driver outer register \u2022 rear fin 4": [
+      "Controls / anthracite housing"
+    ],
+    "Driver outer register \u2022 rear fin 5": [
+      "Controls / anthracite housing"
+    ],
+    "Driver outer register \u2022 rear fin 6": [
+      "Controls / anthracite housing"
+    ],
+    "Driver outer register \u2022 rear fin 7": [
+      "Controls / anthracite housing"
+    ],
+    "Driver outer register \u2022 recessed duct": [
+      "Details / satin nickel",
+      "Cavities / charcoal lining"
+    ],
+    "Driver outer register \u2022 slider saddle": [
+      "Details / satin nickel"
+    ],
+    "Driver \u2022 dashboard end cap": [
+      "Carriers / graphite moulding"
+    ],
+    "Floating padded shelf \u2022 rolled leading edge": [
+      "Dashboard / cognac hide"
+    ],
+    "Glovebox carrier \u2022 returned door aperture": [
+      "Carriers / graphite moulding"
+    ],
+    "Glovebox lid \u2022 pressed finger well": [
+      "Dashboard / cognac hide",
+      "Cavities / charcoal lining"
+    ],
+    "Grip +1 \u2022 swept thumb bridge": [
+      "Controls / anthracite housing"
+    ],
+    "Grip -1 \u2022 swept thumb bridge": [
+      "Controls / anthracite housing"
+    ],
+    "Hub coupling \u2022 stepped ring": [
+      "Controls / anthracite housing"
+    ],
+    "Hub \u2022 dished rear shell": [
+      "Carriers / graphite moulding"
+    ],
+    "Instrument +1 \u2022 pivot": [
+      "Controls / anthracite housing"
+    ],
+    "Instrument +1 \u2022 pointer": [
+      "Instruments / pale mineral indices"
+    ],
+    "Instrument +1 \u2022 stepped indices": [
+      "Instruments / pale mineral indices"
+    ],
+    "Instrument -1 \u2022 pivot": [
+      "Controls / anthracite housing"
+    ],
+    "Instrument -1 \u2022 pointer": [
+      "Instruments / pale mineral indices"
+    ],
+    "Instrument -1 \u2022 stepped indices": [
+      "Instruments / pale mineral indices"
+    ],
+    "Instrument carrier \u2022 common moulded backplate": [
+      "Controls / anthracite housing"
+    ],
+    "Left instrument \u2022 dish": [
+      "Details / satin nickel",
+      "Instruments / matte dial"
+    ],
+    "Lower spoke \u2022 saddle and flared heel": [
+      "Carriers / graphite moulding"
+    ],
+    "Lower spoke \u2022 wrapped front insert": [
+      "Details / satin nickel"
+    ],
+    "Mode selector \u2022 fluted rotary crown": [
+      "Details / satin nickel"
+    ],
+    "Mode selector \u2022 socket": [
+      "Carriers / graphite moulding",
+      "Cavities / charcoal lining"
+    ],
+    "Passenger centre register \u2022 airfoil 1": [
+      "Carriers / graphite moulding"
+    ],
+    "Passenger centre register \u2022 airfoil 2": [
+      "Carriers / graphite moulding"
+    ],
+    "Passenger centre register \u2022 airfoil 3": [
+      "Carriers / graphite moulding"
+    ],
+    "Passenger centre register \u2022 rear fin 1": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger centre register \u2022 rear fin 2": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger centre register \u2022 rear fin 3": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger centre register \u2022 rear fin 4": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger centre register \u2022 rear fin 5": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger centre register \u2022 rear fin 6": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger centre register \u2022 rear fin 7": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger centre register \u2022 recessed duct": [
+      "Hardware / graphite anodised",
+      "Cavities / charcoal lining"
+    ],
+    "Passenger centre register \u2022 slider saddle": [
+      "Details / satin nickel"
+    ],
+    "Passenger fascia \u2022 inlaid trim field": [
+      "Dashboard / cross-car walnut"
+    ],
+    "Passenger fascia \u2022 recessed trim bed": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger knee pad \u2022 crown": [
+      "Dashboard / cognac hide"
+    ],
+    "Passenger outer register \u2022 airfoil 1": [
+      "Carriers / graphite moulding"
+    ],
+    "Passenger outer register \u2022 airfoil 2": [
+      "Carriers / graphite moulding"
+    ],
+    "Passenger outer register \u2022 airfoil 3": [
+      "Carriers / graphite moulding"
+    ],
+    "Passenger outer register \u2022 rear fin 1": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger outer register \u2022 rear fin 2": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger outer register \u2022 rear fin 3": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger outer register \u2022 rear fin 4": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger outer register \u2022 rear fin 5": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger outer register \u2022 rear fin 6": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger outer register \u2022 rear fin 7": [
+      "Controls / anthracite housing"
+    ],
+    "Passenger outer register \u2022 recessed duct": [
+      "Details / satin nickel",
+      "Cavities / charcoal lining"
+    ],
+    "Passenger outer register \u2022 slider saddle": [
+      "Details / satin nickel"
+    ],
+    "Passenger trim blade \u2022 tapered vent transition": [
+      "Details / satin nickel"
+    ],
+    "Passenger \u2022 dashboard end cap": [
+      "Carriers / graphite moulding"
+    ],
+    "Rear fascia \u2022 drawn register throat": [
+      "Carriers / graphite moulding",
+      "Details / satin nickel",
+      "Cavities / charcoal lining"
+    ],
+    "Rear register +1 \u2022 adjustment tab": [
+      "Details / satin nickel"
+    ],
+    "Rear register +1 \u2022 angled blade 1": [
+      "Carriers / graphite moulding"
+    ],
+    "Rear register +1 \u2022 angled blade 2": [
+      "Carriers / graphite moulding"
+    ],
+    "Rear register +1 \u2022 angled blade 3": [
+      "Carriers / graphite moulding"
+    ],
+    "Rear register -1 \u2022 adjustment tab": [
+      "Details / satin nickel"
+    ],
+    "Rear register -1 \u2022 angled blade 1": [
+      "Carriers / graphite moulding"
+    ],
+    "Rear register -1 \u2022 angled blade 2": [
+      "Carriers / graphite moulding"
+    ],
+    "Rear register -1 \u2022 angled blade 3": [
+      "Carriers / graphite moulding"
+    ],
+    "Rear register \u2022 central divider": [
+      "Controls / anthracite housing"
+    ],
+    "Right instrument \u2022 dish": [
+      "Details / satin nickel",
+      "Instruments / matte dial"
+    ],
+    "Rim \u2022 variable section and thumb swell": [
+      "Steering / espresso-black wrap"
+    ],
+    "Selector \u2022 collar": [
+      "Details / satin nickel"
+    ],
+    "Selector \u2022 ergonomic palm grip": [
+      "Selector / soft black hide"
+    ],
+    "Selector \u2022 release trigger": [
+      "Switches / elastomer"
+    ],
+    "Selector \u2022 shaped bellows with biased gathers": [
+      "Selector / soft black hide"
+    ],
+    "Stack heel +1 \u2022 rail return": [
+      "Console / cognac hide"
+    ],
+    "Stack heel -1 \u2022 rail return": [
+      "Console / cognac hide"
+    ],
+    "Stack heel \u2022 structural landing": [
+      "Carriers / graphite moulding"
+    ],
+    "Stack shoulder +1 \u2022 padded downturn": [
+      "Dashboard / cognac hide"
+    ],
+    "Stack shoulder -1 \u2022 padded downturn": [
+      "Dashboard / cognac hide"
+    ],
+    "Stack toe \u2022 open storage bay": [
+      "Carriers / graphite moulding",
+      "Cavities / charcoal lining"
+    ],
+    "Switch bank 1 \u2022 supported rocker 1": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 1 \u2022 supported rocker 2": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 1 \u2022 supported rocker 3": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 1 \u2022 supported rocker 4": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 1 \u2022 supported rocker 5": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 2 \u2022 supported rocker 1": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 2 \u2022 supported rocker 2": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 2 \u2022 supported rocker 3": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 2 \u2022 supported rocker 4": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 2 \u2022 supported rocker 5": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 2 \u2022 supported rocker 6": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 2 \u2022 supported rocker 7": [
+      "Switches / elastomer"
+    ],
+    "Switch bank 3 \u2022 supported rocker 1": [
+      "Switches / elastomer"
+    ],
+    "Switchpack \u2022 one pierced and stepped fascia": [
+      "Controls / anthracite housing",
+      "Cavities / charcoal lining"
+    ],
+    "Thumb pod +1 \u2022 fitted switch basket": [
+      "Hardware / graphite anodised",
+      "Cavities / charcoal lining"
+    ],
+    "Thumb pod +1 \u2022 key 1": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod +1 \u2022 key 2": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod +1 \u2022 key 3": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod +1 \u2022 key 4": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod +1 \u2022 key 5": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod -1 \u2022 fitted switch basket": [
+      "Hardware / graphite anodised",
+      "Cavities / charcoal lining"
+    ],
+    "Thumb pod -1 \u2022 key 1": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod -1 \u2022 key 2": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod -1 \u2022 key 3": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod -1 \u2022 key 4": [
+      "Switches / elastomer"
+    ],
+    "Thumb pod -1 \u2022 key 5": [
+      "Switches / elastomer"
+    ],
+    "Timepiece \u2022 bare chapter ring": [
+      "Details / satin nickel"
+    ],
+    "Timepiece \u2022 long hand": [
+      "Instruments / pale mineral indices"
+    ],
+    "Timepiece \u2022 recessed neutral case": [
+      "Details / satin nickel",
+      "Instruments / matte dial"
+    ],
+    "Timepiece \u2022 short hand": [
+      "Instruments / pale mineral indices"
+    ],
+    "Topstitch / console lid +1": [
+      "Console / tonal topstitch"
+    ],
+    "Topstitch / console lid -1": [
+      "Console / tonal topstitch"
+    ],
+    "Topstitch / inner grip 1": [
+      "Steering / graphite thread"
+    ],
+    "Topstitch / inner grip 2": [
+      "Steering / graphite thread"
+    ],
+    "Topstitch / inner grip 3": [
+      "Steering / graphite thread"
+    ],
+    "Topstitch / padded dashboard shelf": [
+      "Dashboard / tonal topstitch"
+    ],
+    "Tunnel +1 \u2022 drawn side pocket": [
+      "Carriers / graphite moulding",
+      "Controls / anthracite housing"
+    ],
+    "Tunnel +1 \u2022 rising deck rail": [
+      "Console / cognac hide"
+    ],
+    "Tunnel -1 \u2022 drawn side pocket": [
+      "Carriers / graphite moulding",
+      "Controls / anthracite housing"
+    ],
+    "Tunnel -1 \u2022 rising deck rail": [
+      "Console / cognac hide"
+    ],
+    "Windscreen cowl \u2022 extended padded brow": [
+      "Cowl / low-glare black skin"
+    ]
+  },
+  "r7b": "0c5a3dd13e27ddc497551f32ebff35365aeb6c009fec25eac0f6d7d090e4e6a7",
+  "topstitches": {
+    "Topstitch / console lid +1": 176,
+    "Topstitch / console lid -1": 176,
+    "Topstitch / inner grip 1": 92,
+    "Topstitch / inner grip 2": 29,
+    "Topstitch / inner grip 3": 29,
+    "Topstitch / padded dashboard shelf": 223
+  },
+  "unchangedObjectStations": 161
+}

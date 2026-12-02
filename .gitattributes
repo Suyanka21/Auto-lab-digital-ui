@@ -15,3 +15,4 @@
 3d/R7-A/*.blend filter=lfs diff=lfs merge=lfs -text
 3d/R7-B/*.blend filter=lfs diff=lfs merge=lfs -text
 3d/R7-C/*.blend filter=lfs diff=lfs merge=lfs -text
+3d/R7-C1/*.blend filter=lfs diff=lfs merge=lfs -text

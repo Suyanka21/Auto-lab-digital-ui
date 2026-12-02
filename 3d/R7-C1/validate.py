@@ -9,6 +9,23 @@ from shared import *
 from refine import rim_edges
 from inspect_master import inventory, inspect_assembly
 from mathutils import Vector
+import numpy as np
+
+
+def exact_cage(ob):
+    h=sha256();m=ob.data
+    def field(items,name,arity,dtype):
+        a=np.empty(len(items)*arity,dtype=dtype)
+        items.foreach_get(name,a);h.update(a.tobytes())
+    field(m.vertices,"co",3,"<f4")
+    field(m.edges,"vertices",2,"<i4")
+    if ob.name!=DECK:field(m.edges,"use_edge_sharp",1,"?")
+    field(m.loops,"vertex_index",1,"<i4")
+    for name in ("loop_start","loop_total","material_index"):field(m.polygons,name,1,"<i4")
+    field(m.polygons,"use_smooth",1,"?")
+    for layer in m.uv_layers:
+        h.update(layer.name.encode());field(layer.uv,"vector",2,"<f4")
+    return h.hexdigest()
 
 
 def snapshot():
@@ -35,6 +52,7 @@ def snapshot():
     rig.extend([bg.inputs[0].default_value[:],bg.inputs[1].default_value,sc.view_settings.exposure,
                 sc.view_settings.look,sc.view_settings.view_transform,sc.cycles.seed])
     return dict(inventory=inventory(),rig=rig,
+                exactCages={o.name:exact_cage(o) for g in GROUPS for o in bpy.data.collections[g].objects},
                 slots={o.name:[m.name for m in o.data.materials] for g in GROUPS for o in bpy.data.collections[g].objects},
                 sharp={e.index for e in deck.data.edges if e.use_edge_sharp},
                 tone={k:list(tone(mats[k]).default_value) for k in ("dash","console","rim","boot")},
@@ -47,7 +65,7 @@ def validate():
     assert sha256(SOURCE.read_bytes()).hexdigest()==SOURCE_ID
     bpy.ops.wm.open_mainfile(filepath=str(SOURCE)); c=snapshot()
     bpy.ops.wm.open_mainfile(filepath=dest); c1=snapshot()
-    assert all(c[k]==c1[k] for k in ("inventory","rig","slots"))
+    assert all(c[k]==c1[k] for k in ("inventory","exactCages","rig","slots"))
     m=bpy.data.objects[DECK].data
     edges=rim_edges(m)
     assert len(edges)==336 and c1["sharp"]==c["sharp"].union(edges) and c["sharp"].isdisjoint(edges)
@@ -76,6 +94,8 @@ def validate():
     assert measures==json.loads((C/"checks.json").read_text())["assembly"]
     return {"frozenR7C":SOURCE_ID,"sameObjectStationsAndBaseCages":len(c["slots"]),
             "sameMaterialAssignments":True,"sameStudioAndCameras":True,
+            "baseCoordinatesTopologyUVsAndFaceSmoothingSHA256":sha256(
+                json.dumps(c1["exactCages"],sort_keys=True).encode()).hexdigest(),
             "oneShadingMesh":DECK,"sharpEdgesAdded":edges,"oldProbes":c["probes"],"newProbes":c1["probes"],
             "referenceHideTones":samples,
             "parameterChanges":{k:{s:[c[s][k],c1[s][k]] for s in ("tone","diffuse")} for k in ("dash","console")},

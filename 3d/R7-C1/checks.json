@@ -79,6 +79,7 @@
     "unit": "static model millimetres; not installed or ergonomic fit",
     "unresolvedFrontMountDiscrepancy": 66
   },
+  "baseCoordinatesTopologyUVsAndFaceSmoothingSHA256": "2e9fc24d958d7210f28957e0385a8cbd40d101e725a27a81c142bd1ff05040af",
   "frozenR7C": "5abb852f639357233ff4eea018bb63fbd7ec9b51c1f739262594b8b7d26e546f",
   "materialGraphDigests": {
     "airbag": "7fef4f13c64f271f6ff51c706742a28e415302fe8c96e449a1f4e47b1c662a6e",

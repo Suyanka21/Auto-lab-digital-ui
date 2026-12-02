@@ -20,6 +20,9 @@ VIEWS = ("primary","driver","wheel-oblique","wheel-centre","cluster","stack","co
 def render(out,names,pilot):
     out.mkdir(parents=True,exist_ok=True)
     sc=bpy.context.scene
+    sc.cycles.use_auto_tile=True
+    sc.cycles.tile_size=256
+    sc.cycles.debug_use_compact_bvh=True
     ctx=None
     gray=bpy.data.materials.get("Clay • padded surface") or colour("R7-C inspection grey",.35)
     for name in names:

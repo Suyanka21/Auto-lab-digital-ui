@@ -1,0 +1,2366 @@
+{
+  "passed": true,
+  "blender": "5.2.2 LTS",
+  "source": "R7-C-cockpit.blend",
+  "collection": "R7_C_COCKPIT_MASTER",
+  "meshComponents": 167,
+  "evaluatedTriangles": 963916,
+  "baseVertices": 87768,
+  "objects": [
+    {
+      "name": "Airbag pad \u2022 tapered unbranded shield",
+      "baseVertices": 609,
+      "evaluatedTriangles": 18944,
+      "materials": [
+        "Steering / grained airbag skin"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Armrest +1 \u2022 underside release",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Armrest -1 \u2022 underside release",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Armrest lid +1 \u2022 padded half",
+      "baseVertices": 1120,
+      "evaluatedTriangles": 35328,
+      "materials": [
+        "Console / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Armrest lid -1 \u2022 padded half",
+      "baseVertices": 1120,
+      "evaluatedTriangles": 35328,
+      "materials": [
+        "Console / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Armrest \u2022 supporting bin",
+      "baseVertices": 960,
+      "evaluatedTriangles": 30208,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Audio +1 \u2022 rotary \u2022 annular socket",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Audio +1 \u2022 rotary \u2022 thumb crown",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Audio -1 \u2022 rotary \u2022 annular socket",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Audio -1 \u2022 rotary \u2022 thumb crown",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Binnacle \u2022 instrument well",
+      "baseVertices": 720,
+      "evaluatedTriangles": 5440,
+      "materials": [
+        "Cowl / low-glare black skin",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Centre stack \u2022 tapered carrier",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Cluster \u2022 neutral information window",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Carriers / graphite moulding",
+        "Display / smoked cover glass"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Column sleeve \u2022 upper bell",
+      "baseVertices": 280,
+      "evaluatedTriangles": 8320,
+      "materials": [
+        "Cowl / low-glare black skin"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Column \u2022 telescoping shroud envelope",
+      "baseVertices": 280,
+      "evaluatedTriangles": 8320,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Console deck \u2022 paired cup well floors and selector seat",
+      "baseVertices": 3721,
+      "evaluatedTriangles": 14880,
+      "materials": [
+        "Console / longitudinal walnut",
+        "Hardware / graphite anodised",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SOLIDIFY"
+      ]
+    },
+    {
+      "name": "Controller \u2022 recessed bridge and palm border",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Carriers / graphite moulding",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Controller \u2022 separate shortcut 1",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Controller \u2022 separate shortcut 2",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Controller \u2022 separate shortcut 3",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Controller \u2022 touch surface",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Controller / etched touch surface"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Cup retainer -0.117/+1 \u2022 sprung pad",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Cup retainer -0.117/-1 \u2022 sprung pad",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Cup retainer -0.217/+1 \u2022 sprung pad",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Cup retainer -0.217/-1 \u2022 sprung pad",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Display foot +1 \u2022 socket",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Display foot -1 \u2022 socket",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Display \u2022 blank inset surface",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Display / smoked cover glass"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Display \u2022 freestanding cased bezel",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Cowl / low-glare black skin",
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Display \u2022 tapered mounting saddle",
+      "baseVertices": 259,
+      "evaluatedTriangles": 8176,
+      "materials": [
+        "Cowl / low-glare black skin"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 airfoil 1",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 airfoil 2",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 airfoil 3",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 rear fin 1",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 rear fin 2",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 rear fin 3",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 rear fin 4",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 rear fin 5",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 rear fin 6",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 rear fin 7",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 recessed duct",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Hardware / graphite anodised",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver centre register \u2022 slider saddle",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver knee bolster \u2022 column return",
+      "baseVertices": 370,
+      "evaluatedTriangles": 11680,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 airfoil 1",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 airfoil 2",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 airfoil 3",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 rear fin 1",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 rear fin 2",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 rear fin 3",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 rear fin 4",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 rear fin 5",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 rear fin 6",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 rear fin 7",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 recessed duct",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver outer register \u2022 slider saddle",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Driver \u2022 dashboard end cap",
+      "baseVertices": 90,
+      "evaluatedTriangles": 2720,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Floating padded shelf \u2022 rolled leading edge",
+      "baseVertices": 1100,
+      "evaluatedTriangles": 35024,
+      "materials": [
+        "Dashboard / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Glovebox carrier \u2022 returned door aperture",
+      "baseVertices": 512,
+      "evaluatedTriangles": 3840,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Glovebox lid \u2022 pressed finger well",
+      "baseVertices": 640,
+      "evaluatedTriangles": 4864,
+      "materials": [
+        "Dashboard / cognac hide",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Grip +1 \u2022 swept thumb bridge",
+      "baseVertices": 224,
+      "evaluatedTriangles": 6720,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Grip -1 \u2022 swept thumb bridge",
+      "baseVertices": 224,
+      "evaluatedTriangles": 6720,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Hub coupling \u2022 stepped ring",
+      "baseVertices": 200,
+      "evaluatedTriangles": 5760,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Hub \u2022 dished rear shell",
+      "baseVertices": 448,
+      "evaluatedTriangles": 13312,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Instrument +1 \u2022 pivot",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Instrument +1 \u2022 pointer",
+      "baseVertices": 60,
+      "evaluatedTriangles": 432,
+      "materials": [
+        "Instruments / pale mineral indices"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Instrument +1 \u2022 stepped indices",
+      "baseVertices": 320,
+      "evaluatedTriangles": 480,
+      "materials": [
+        "Instruments / pale mineral indices"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Instrument -1 \u2022 pivot",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Instrument -1 \u2022 pointer",
+      "baseVertices": 60,
+      "evaluatedTriangles": 432,
+      "materials": [
+        "Instruments / pale mineral indices"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Instrument -1 \u2022 stepped indices",
+      "baseVertices": 320,
+      "evaluatedTriangles": 480,
+      "materials": [
+        "Instruments / pale mineral indices"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Instrument carrier \u2022 common moulded backplate",
+      "baseVertices": 448,
+      "evaluatedTriangles": 3328,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Left instrument \u2022 dish",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Instruments / matte dial"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Lower spoke \u2022 saddle and flared heel",
+      "baseVertices": 324,
+      "evaluatedTriangles": 9792,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Lower spoke \u2022 wrapped front insert",
+      "baseVertices": 252,
+      "evaluatedTriangles": 7488,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Mode selector \u2022 fluted rotary crown",
+      "baseVertices": 896,
+      "evaluatedTriangles": 6720,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Mode selector \u2022 socket",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Carriers / graphite moulding",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 airfoil 1",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 airfoil 2",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 airfoil 3",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 rear fin 1",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 rear fin 2",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 rear fin 3",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 rear fin 4",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 rear fin 5",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 rear fin 6",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 rear fin 7",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 recessed duct",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Hardware / graphite anodised",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger centre register \u2022 slider saddle",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger fascia \u2022 inlaid trim field",
+      "baseVertices": 222,
+      "evaluatedTriangles": 7008,
+      "materials": [
+        "Dashboard / cross-car walnut"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger fascia \u2022 recessed trim bed",
+      "baseVertices": 185,
+      "evaluatedTriangles": 5840,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger knee pad \u2022 crown",
+      "baseVertices": 333,
+      "evaluatedTriangles": 10512,
+      "materials": [
+        "Dashboard / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 airfoil 1",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 airfoil 2",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 airfoil 3",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 rear fin 1",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 rear fin 2",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 rear fin 3",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 rear fin 4",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 rear fin 5",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 rear fin 6",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 rear fin 7",
+      "baseVertices": 288,
+      "evaluatedTriangles": 2112,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 recessed duct",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger outer register \u2022 slider saddle",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger trim blade \u2022 tapered vent transition",
+      "baseVertices": 259,
+      "evaluatedTriangles": 8176,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Passenger \u2022 dashboard end cap",
+      "baseVertices": 90,
+      "evaluatedTriangles": 2720,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear fascia \u2022 drawn register throat",
+      "baseVertices": 704,
+      "evaluatedTriangles": 5376,
+      "materials": [
+        "Carriers / graphite moulding",
+        "Details / satin nickel",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register +1 \u2022 adjustment tab",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register +1 \u2022 angled blade 1",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register +1 \u2022 angled blade 2",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register +1 \u2022 angled blade 3",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register -1 \u2022 adjustment tab",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register -1 \u2022 angled blade 1",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register -1 \u2022 angled blade 2",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register -1 \u2022 angled blade 3",
+      "baseVertices": 56,
+      "evaluatedTriangles": 416,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rear register \u2022 central divider",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Right instrument \u2022 dish",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Instruments / matte dial"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Rim \u2022 variable section and thumb swell",
+      "baseVertices": 3456,
+      "evaluatedTriangles": 110592,
+      "materials": [
+        "Steering / espresso-black wrap"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Selector \u2022 collar",
+      "baseVertices": 144,
+      "evaluatedTriangles": 4032,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Selector \u2022 ergonomic palm grip",
+      "baseVertices": 252,
+      "evaluatedTriangles": 7488,
+      "materials": [
+        "Selector / soft black hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Selector \u2022 release trigger",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Selector \u2022 shaped bellows with biased gathers",
+      "baseVertices": 576,
+      "evaluatedTriangles": 17280,
+      "materials": [
+        "Selector / soft black hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Stack heel +1 \u2022 rail return",
+      "baseVertices": 153,
+      "evaluatedTriangles": 4752,
+      "materials": [
+        "Console / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Stack heel -1 \u2022 rail return",
+      "baseVertices": 153,
+      "evaluatedTriangles": 4752,
+      "materials": [
+        "Console / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Stack heel \u2022 structural landing",
+      "baseVertices": 176,
+      "evaluatedTriangles": 1364,
+      "materials": [
+        "Carriers / graphite moulding"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Stack shoulder +1 \u2022 padded downturn",
+      "baseVertices": 192,
+      "evaluatedTriangles": 5760,
+      "materials": [
+        "Dashboard / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Stack shoulder -1 \u2022 padded downturn",
+      "baseVertices": 192,
+      "evaluatedTriangles": 5760,
+      "materials": [
+        "Dashboard / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Stack toe \u2022 open storage bay",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Carriers / graphite moulding",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 1 \u2022 supported rocker 1",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 1 \u2022 supported rocker 2",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 1 \u2022 supported rocker 3",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 1 \u2022 supported rocker 4",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 1 \u2022 supported rocker 5",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 2 \u2022 supported rocker 1",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 2 \u2022 supported rocker 2",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 2 \u2022 supported rocker 3",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 2 \u2022 supported rocker 4",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 2 \u2022 supported rocker 5",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 2 \u2022 supported rocker 6",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 2 \u2022 supported rocker 7",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switch bank 3 \u2022 supported rocker 1",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Switchpack \u2022 one pierced and stepped fascia",
+      "baseVertices": 1485,
+      "evaluatedTriangles": 5936,
+      "materials": [
+        "Controls / anthracite housing",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SOLIDIFY"
+      ]
+    },
+    {
+      "name": "Thumb pod +1 \u2022 fitted switch basket",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Hardware / graphite anodised",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod +1 \u2022 key 1",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod +1 \u2022 key 2",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod +1 \u2022 key 3",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod +1 \u2022 key 4",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod +1 \u2022 key 5",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod -1 \u2022 fitted switch basket",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Hardware / graphite anodised",
+        "Cavities / charcoal lining"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod -1 \u2022 key 1",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod -1 \u2022 key 2",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod -1 \u2022 key 3",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod -1 \u2022 key 4",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Thumb pod -1 \u2022 key 5",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Switches / elastomer"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Timepiece \u2022 bare chapter ring",
+      "baseVertices": 96,
+      "evaluatedTriangles": 144,
+      "materials": [
+        "Details / satin nickel"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Timepiece \u2022 long hand",
+      "baseVertices": 60,
+      "evaluatedTriangles": 432,
+      "materials": [
+        "Instruments / pale mineral indices"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Timepiece \u2022 recessed neutral case",
+      "baseVertices": 432,
+      "evaluatedTriangles": 3264,
+      "materials": [
+        "Details / satin nickel",
+        "Instruments / matte dial"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Timepiece \u2022 short hand",
+      "baseVertices": 60,
+      "evaluatedTriangles": 432,
+      "materials": [
+        "Instruments / pale mineral indices"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Topstitch / console lid +1",
+      "baseVertices": 5280,
+      "evaluatedTriangles": 9856,
+      "materials": [
+        "Console / tonal topstitch"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Topstitch / console lid -1",
+      "baseVertices": 5280,
+      "evaluatedTriangles": 9856,
+      "materials": [
+        "Console / tonal topstitch"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Topstitch / inner grip 1",
+      "baseVertices": 2760,
+      "evaluatedTriangles": 5152,
+      "materials": [
+        "Steering / graphite thread"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Topstitch / inner grip 2",
+      "baseVertices": 870,
+      "evaluatedTriangles": 1624,
+      "materials": [
+        "Steering / graphite thread"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Topstitch / inner grip 3",
+      "baseVertices": 870,
+      "evaluatedTriangles": 1624,
+      "materials": [
+        "Steering / graphite thread"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Topstitch / padded dashboard shelf",
+      "baseVertices": 6690,
+      "evaluatedTriangles": 12488,
+      "materials": [
+        "Dashboard / tonal topstitch"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Tunnel +1 \u2022 drawn side pocket",
+      "baseVertices": 1056,
+      "evaluatedTriangles": 32256,
+      "materials": [
+        "Carriers / graphite moulding",
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Tunnel +1 \u2022 rising deck rail",
+      "baseVertices": 558,
+      "evaluatedTriangles": 17712,
+      "materials": [
+        "Console / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Tunnel -1 \u2022 drawn side pocket",
+      "baseVertices": 1056,
+      "evaluatedTriangles": 32256,
+      "materials": [
+        "Carriers / graphite moulding",
+        "Controls / anthracite housing"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Tunnel -1 \u2022 rising deck rail",
+      "baseVertices": 558,
+      "evaluatedTriangles": 17712,
+      "materials": [
+        "Console / cognac hide"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Windscreen cowl \u2022 extended padded brow",
+      "baseVertices": 1725,
+      "evaluatedTriangles": 54960,
+      "materials": [
+        "Cowl / low-glare black skin"
+      ],
+      "uvLayers": [
+        "Section projection \u2022 metres"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "AUTOLAB_SUV_DASHBOARD_CONSOLE_PRIMARY_01.jpg",
+      "packed": true,
+      "externalFilePresent": true
+    }
+  ],
+  "errors": [],
+  "scope": "Data integrity only; no visual acceptance, manifoldness, cabin fit or runtime equivalence"
+}

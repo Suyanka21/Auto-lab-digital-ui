@@ -10,12 +10,28 @@ The deliverable is a **complete, enclosed, premium five-seat SUV interior**. Thi
 
 | Future work | Required checkpoints / exit evidence |
 |---|---|
-| Both rear doors | Dedicated rear-door reference research and owner-agreed primary; rear-specific form and construction, openings and interfaces on both sides; material development; matched close-ups and five-seat views for owner review. Use the approved R4 front door as the design and craftsmanship benchmark, not a scaled front-door mesh. |
+| Both rear doors | The approved rear-door PRIMARY governs (no new research unless a construction issue requires it); rear-specific form and construction, openings and interfaces on both sides; material development; matched close-ups and five-seat views for owner review. Use the approved R4 front door as the design and craftsmanship benchmark, not a scaled front-door mesh. |
 | Complete roof and premium starlight headliner | Dedicated roof/headliner reference research and primary; editable roof, lining and overhead console, sun visors, grab handles and associated roof details; distinct construction and material/illumination checkpoints. Keep lining finish, fibre-point layout and emission independently editable. Submit lit **and** unlit studies and day/night cabin views for owner review. |
 | Pillars, floor and shell integration | Construct A/B/C pillars, carpeting, floor and door sills. Establish shared shell datums before deciding any fit correction. Verify seat mounts, rear-bench anchorage, trim joins, door openings and pillar/headliner transitions against the assembled geometry. |
 | Final cabin validation | Account for **all** logged assembly discrepancies, including the 322 mm door-trim separation, 66 mm front-seat mount discrepancy and undetermined rear-bench anchorage. Document the supporting datum and before/after measurement for each resolution; never distort a frozen master to close a gap. Review the enclosed five-seat cabin from both rows by day and by night, with fixed cameras and starlight off/on. |
 
 Preserve separate upholstery, decorative trim and starlight-lighting regions through every master checkpoint. Future selection of finishes and star illumination requires a separately authorised runtime mapping, budget and validation pass. These requirements add **no** application controls or production assets. Rear doors and starlight headliner each require their **own** owner-review decision; cockpit approval would not authorise either build.
+
+## Four-door completion — owner clarification, 2026-12-02
+
+AUTOLAB is a **four-door**, five-seat premium SUV interior. Only one door (R4, approved benchmark) is complete. The door stage is **not complete** until all four doors are individually validated and then inspected together in the five-seat cabin.
+
+| Door | Basis | Proposed checkpoints (owner to confirm names) |
+|---|---|---|
+| R4 front door (complete) | Approved front-door PRIMARY; frozen `15bb8cec…` | None; benchmark only |
+| Rear door, primary handing | Approved rear-door PRIMARY; alternate supports depth only | **R8-A** geometry master → **R8-B** detailed construction and refinement → **R8-C** premium materials and stitching |
+| Opposite rear door | Handed derivative of the approved R8 rear-door master, with handed geometry and switch/release placement | **R8-D** opposite rear door and rear pair validation |
+| Opposite front door | Handed derivative of approved R4, with passenger-side adaptations (single passenger switch instead of the driver cluster) | **R9-A** proposed; R4 itself remains frozen |
+| All four doors | Shared shell datums, matched cameras, both sides of the five-seat cabin | **R9-B** proposed four-door inspection before shell integration |
+
+Repository convention: one letter per owner-reviewed stage, `-refined` for a refinement pass of the same stage, a new directory for every checkpoint, and no overwrites. Each checkpoint needs separate owner authorisation.
+
+Every designated PRIMARY in `AUTOLAB_INTERIOR_3D_REFERENCE_PACK` is the mandatory design target for its component (form, silhouette, design language, material zoning and visible architecture). SECONDARY and ALTERNATE images support context only and never override it. The Lexus RX 350 library is supplementary technical evidence, not the governing design. No new design research or replacement references unless a specific unresolved construction issue needs evidence. The `autolab-premium-cabin-modeling` skill governs all remaining components.
 
 ## Phases
 

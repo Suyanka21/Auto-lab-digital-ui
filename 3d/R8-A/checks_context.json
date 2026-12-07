@@ -1,0 +1,42 @@
+{
+ "placement": {
+  "yawDegrees": 90,
+  "location": [
+   -0.905,
+   1.056,
+   0.361
+  ]
+ },
+ "status": "provisional context placement; not an installed fit",
+ "worldBounds": {
+  "x": [
+   -0.9110000133514404,
+   -0.7698649168014526
+  ],
+  "y": [
+   0.5596990585327148,
+   1.574262022972107
+  ],
+  "z": [
+   0.36501002311706543,
+   1.065237283706665
+  ]
+ },
+ "bench": {
+  "intersectingFacePairs": 0,
+  "minVertexToSurfaceMm": 53.3
+ },
+ "pair": {
+  "intersectingFacePairs": 0,
+  "minVertexToSurfaceMm": 271.1
+ },
+ "door": {
+  "intersectingFacePairs": 0,
+  "minVertexToSurfaceMm": 121.0
+ },
+ "cockpit": {
+  "intersectingFacePairs": 0,
+  "minVertexToSurfaceMm": 765.0
+ },
+ "benchInnerX": -0.718683660030365
+}

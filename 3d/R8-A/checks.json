@@ -1,0 +1,74 @@
+{
+ "freshOpenAudit": {
+  "passed": true,
+  "failures": [],
+  "components": 40,
+  "baseVertices": 53374,
+  "evaluatedTriangles": 940500
+ },
+ "rebuildFromSource": {
+  "passed": true,
+  "componentCagesMatchSavedMaster": true
+ },
+ "primaryPacked": [
+  {
+   "bytes": 2271420,
+   "name": "AUTOLAB_SUV_REAR_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "70531b1ed2d7a7f82c7414e126f90500b0d1f1a9722e56f0341c853f4043f728"
+  }
+ ],
+ "frozenMastersUnchanged": {
+  "R4": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true
+ },
+ "contextPlacement": {
+  "placement": {
+   "yawDegrees": 90,
+   "location": [
+    -0.905,
+    1.056,
+    0.361
+   ]
+  },
+  "status": "provisional context placement; not an installed fit",
+  "worldBounds": {
+   "x": [
+    -0.9110000133514404,
+    -0.7698649168014526
+   ],
+   "y": [
+    0.5596990585327148,
+    1.574262022972107
+   ],
+   "z": [
+    0.36501002311706543,
+    1.065237283706665
+   ]
+  },
+  "bench": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 53.3
+  },
+  "pair": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 271.1
+  },
+  "door": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 121.0
+  },
+  "cockpit": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 765.0
+  },
+  "benchInnerX": -0.718683660030365
+ },
+ "openAssemblyIssues": [
+  "322 mm dashboard-to-door-trim gap (R7)",
+  "66 mm front-seat mounting discrepancy",
+  "rear-bench anchorage",
+  "rear-door B/C-pillar, hinge and sill datums undefined"
+ ]
+}

@@ -1,0 +1,883 @@
+{
+ "baseVertices": 53374,
+ "blender": "5.2.2 LTS",
+ "components": 40,
+ "componentsDetail": {
+  "Acoustic_backing": {
+   "baseVertices": 1537,
+   "cage": "6cea87a26f93edb2f95acb635cee7769f864159d6fbe6b214e0dbc4ca94fb65b",
+   "collection": "06 \u2022 Speaker",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2944,
+   "faces": 1536,
+   "modifiers": [],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "recess"
+   ],
+   "uvLayers": 1
+  },
+  "Armrest_rear_support": {
+   "baseVertices": 1368,
+   "cage": "68d84179ae116cf05eedf8cfa05ed0ab63529653072676f7df40e806a78a3589",
+   "collection": "04 \u2022 Armrest and grip",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 83216,
+   "faces": 1278,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_primary"
+   ],
+   "uvLayers": 1
+  },
+  "Armrest_upper_double_stitch_A": {
+   "baseVertices": 2124,
+   "cage": "5c51524b57f0ec3c69960e16421b2904f459b1649f013cd198cd4e9cb941371f",
+   "collection": "08 \u2022 Stitching",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2124,
+   "faces": 1062,
+   "modifiers": [],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "stitching"
+   ],
+   "uvLayers": 1
+  },
+  "Armrest_upper_double_stitch_B": {
+   "baseVertices": 2124,
+   "cage": "a94421e5bc23cdfd769e9116b17c40610d140d21671c67d88d9aaee2d674f57e",
+   "collection": "08 \u2022 Stitching",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2124,
+   "faces": 1062,
+   "modifiers": [],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "stitching"
+   ],
+   "uvLayers": 1
+  },
+  "Continuous_grip_and_armrest_upholstery": {
+   "baseVertices": 5760,
+   "cage": "c9dc3ae469bfd0d5a757c6a3675759cd7cb8396eb7fc896d8548dcb954ad4c9e",
+   "collection": "04 \u2022 Armrest and grip",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 45952,
+   "faces": 5730,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_primary"
+   ],
+   "uvLayers": 1
+  },
+  "Courtesy_lamp_lens": {
+   "baseVertices": 192,
+   "cage": "98116cb0a53612c1c4df25c833969595fbb042f0a8b65f39cd755ca10bced3c2",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 1532,
+   "faces": 98,
+   "modifiers": [
+    "BEVEL",
+    "WEIGHTED_NORMAL"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "lens"
+   ],
+   "uvLayers": 1
+  },
+  "Courtesy_lamp_recess": {
+   "baseVertices": 192,
+   "cage": "70674aeaae18eeb9f2e14cdb52a7a970fa5825278a4a84671f3ff41e706e13ca",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 1532,
+   "faces": 98,
+   "modifiers": [
+    "BEVEL",
+    "WEIGHTED_NORMAL"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "recess"
+   ],
+   "uvLayers": 1
+  },
+  "Insert_double_stitch_A": {
+   "baseVertices": 2664,
+   "cage": "db9b8e0317f9bdb0a492141a5e1a2459fc7fe1c1493d40634d3df120b37343b8",
+   "collection": "08 \u2022 Stitching",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2664,
+   "faces": 1332,
+   "modifiers": [],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "stitching"
+   ],
+   "uvLayers": 1
+  },
+  "Insert_double_stitch_B": {
+   "baseVertices": 2664,
+   "cage": "fb6bd2a16d2c59e53684aa186ff3e40608da83596cd12f1796f4ae64c421ef18",
+   "collection": "08 \u2022 Stitching",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2664,
+   "faces": 1332,
+   "modifiers": [],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "stitching"
+   ],
+   "uvLayers": 1
+  },
+  "Insert_top_rolled_seam": {
+   "baseVertices": 1800,
+   "cage": "fa6644383c0a1ee06aff58aad9a343e1c953d3369cb7597c5d9f435c1d341f52",
+   "collection": "03 \u2022 Upholstery",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 14360,
+   "faces": 1792,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_primary"
+   ],
+   "uvLayers": 1
+  },
+  "Integrated_fascia_base": {
+   "baseVertices": 1200,
+   "cage": "72b47447eca20be67153c4bca8cdfe93c8d21a25cfe5a1e7abae7df7f53028d9",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 18440,
+   "faces": 1106,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_secondary"
+   ],
+   "uvLayers": 1
+  },
+  "Integrated_speaker_shoulder": {
+   "baseVertices": 640,
+   "cage": "57a8ee6d2c6a33226a2b07b1a98007622b5b1b331de5024c6aad0f55dd0cbcec",
+   "collection": "06 \u2022 Speaker",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 16384,
+   "faces": 512,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Leading_side_sculpted_molding": {
+   "baseVertices": 1368,
+   "cage": "729d4dad3bda52d4af744943489d6bb0a8f3d553cbb048079ef9524e83fc4a8d",
+   "collection": "01 \u2022 Carrier and structure",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 21160,
+   "faces": 1278,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Lower_rear_panel": {
+   "baseVertices": 1400,
+   "cage": "92eead7108de121afb706b1576bdf766d953541ac5d1f44e3ae59c5c99dd6a5c",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 21752,
+   "faces": 1320,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Passenger_switch_tray": {
+   "baseVertices": 192,
+   "cage": "c3e0eddde7ebc9d6af2ab269e6746c193f8f69202d686699263179c1a08dc9ac",
+   "collection": "05 \u2022 Switchgear",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 1532,
+   "faces": 98,
+   "modifiers": [
+    "BEVEL",
+    "WEIGHTED_NORMAL"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "recess"
+   ],
+   "uvLayers": 1
+  },
+  "Passenger_window_switch": {
+   "baseVertices": 192,
+   "cage": "0693272ddab20bb1a378c4effbd674095152ab9792a288efc4b9723edc0ccd7d",
+   "collection": "05 \u2022 Switchgear",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 1532,
+   "faces": 98,
+   "modifiers": [
+    "BEVEL",
+    "WEIGHTED_NORMAL"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "switchgear"
+   ],
+   "uvLayers": 1
+  },
+  "Passenger_window_switch_mark": {
+   "baseVertices": 16,
+   "cage": "a6c59f90fd2846df746894ce58c2381efad33f50bb04e13b59b428154c48ac4d",
+   "collection": "05 \u2022 Switchgear",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 112,
+   "faces": 14,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "metal"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_Leading_end_wall": {
+   "baseVertices": 64,
+   "cage": "a6fe91d4b096dbf51a8703550da1170260d3af6b6fef1ca6a6bf1cef1dbbd770",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 752,
+   "faces": 31,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_Trailing_end_wall": {
+   "baseVertices": 64,
+   "cage": "dc84c5f9d196dd417bbb474d12ac11c596103e039685d57864ae509615de4f76",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 752,
+   "faces": 31,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_bottle_divider": {
+   "baseVertices": 192,
+   "cage": "9807c026fc5cb78f4c7ffcc76da45ca5d661046bef14989dca59c3b8aca3d191",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 1532,
+   "faces": 98,
+   "modifiers": [
+    "BEVEL",
+    "WEIGHTED_NORMAL"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_front_moulded_wall": {
+   "baseVertices": 2700,
+   "cage": "6032c78a6c6b4e9b4eb965c1bd4ae09e13c2d5117a134e7b8b2ae449a9322727",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 166736,
+   "faces": 2574,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_inner_floor_and_front_return": {
+   "baseVertices": 152,
+   "cage": "27d761b8416f192aade5d20d8f349cbcae227381c631a241cc1b8827ebb73ffc",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 1808,
+   "faces": 75,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "recess"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_interior_back": {
+   "baseVertices": 1080,
+   "cage": "bd3592c007a4bb9b82816417b4bdb259ae00e48ac1f9e6d06e0d58d8952fca2a",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 16584,
+   "faces": 994,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "recess"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_open_mouth_lip": {
+   "baseVertices": 2080,
+   "cage": "e7c5750208ca12a9c80b8d6fdfc2e16b5fb1c9c75eff36448da5bf121626b157",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 16576,
+   "faces": 2066,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Pocket_trailing_return": {
+   "baseVertices": 520,
+   "cage": "6f84471a9d6660c2e1fe1a744315442df178a535b9d432b07bc6329e666acff6",
+   "collection": "07 \u2022 Pocket and lower panel",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 7896,
+   "faces": 468,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Rear_edge_flange": {
+   "baseVertices": 224,
+   "cage": "d1dff765b29c4beb52d3a5f31df5e0b450af8c3f6e08cbd0dc30afb94e9d2f5c",
+   "collection": "01 \u2022 Carrier and structure",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 3272,
+   "faces": 186,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Release_housing_satin_bezel": {
+   "baseVertices": 168,
+   "cage": "7dc45dc9cdd4b5ac8a6618abff5a7816110863930cfe108d88dfa9ab23240370",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2016,
+   "faces": 84,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "metal"
+   ],
+   "uvLayers": 1
+  },
+  "Release_recess_walls_and_back": {
+   "baseVertices": 168,
+   "cage": "78ee974f878722db55383e69b7418b0335c104f34e5ae73dd326889e6a246e5e",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 840,
+   "faces": 85,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "recess"
+   ],
+   "uvLayers": 1
+  },
+  "Sculpted_release_lever": {
+   "baseVertices": 192,
+   "cage": "ed962624de6186e346925bca3f8399752260761b4679896b86451a167d90ef60",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 1532,
+   "faces": 98,
+   "modifiers": [
+    "BEVEL",
+    "WEIGHTED_NORMAL"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "metal"
+   ],
+   "uvLayers": 1
+  },
+  "Sculpted_upholstery_insert": {
+   "baseVertices": 2800,
+   "cage": "536b38a175b34b02a2ca2789390df75fd08148562f1a001e4a4d9467a295c2f5",
+   "collection": "03 \u2022 Upholstery",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 172656,
+   "faces": 2664,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_primary"
+   ],
+   "uvLayers": 1
+  },
+  "Speaker_perforated_screen": {
+   "baseVertices": 1537,
+   "cage": "7669a2f4a75ad53e491933a1cbcea56627deda1920c8f4670a477fb12ec2b7c8",
+   "collection": "06 \u2022 Speaker",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2944,
+   "faces": 1536,
+   "modifiers": [],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "speaker"
+   ],
+   "uvLayers": 1
+  },
+  "Speaker_satin_ring": {
+   "baseVertices": 3072,
+   "cage": "8a9f4d14d86a8dee270a937500cf04b00ce9e789b0aca2fa09394645af43107c",
+   "collection": "06 \u2022 Speaker",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 24528,
+   "faces": 3062,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "metal"
+   ],
+   "uvLayers": 1
+  },
+  "Speaker_seal": {
+   "baseVertices": 3072,
+   "cage": "cb7d6e575f386a70266a372fb7b7b24553f084638fb4ff361dccbbedf0361db4",
+   "collection": "06 \u2022 Speaker",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 24528,
+   "faces": 3062,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "recess"
+   ],
+   "uvLayers": 1
+  },
+  "Structural_carrier": {
+   "baseVertices": 192,
+   "cage": "bb53e3540d774699f716436c472de35a124d9346ff2e6f3a2d1e9457d94281d7",
+   "collection": "01 \u2022 Carrier and structure",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 2108,
+   "faces": 98,
+   "modifiers": [
+    "BEVEL",
+    "WEIGHTED_NORMAL"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  },
+  "Supported_under_grip_return": {
+   "baseVertices": 2688,
+   "cage": "4d18d50b6c85dbf744ba65a5e9623c01ad85024f98dad08d829af7867603aa2d",
+   "collection": "04 \u2022 Armrest and grip",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 21408,
+   "faces": 2666,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_primary"
+   ],
+   "uvLayers": 1
+  },
+  "Thin_decorative_reveal": {
+   "baseVertices": 1400,
+   "cage": "3658dbdf0f14367d7719e9dda11efe2f4b890895025e83dec3eaa0aacbcc9bf8",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 11160,
+   "faces": 1392,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "metal"
+   ],
+   "uvLayers": 1
+  },
+  "Upper_cap_lower_welt": {
+   "baseVertices": 800,
+   "cage": "bdd10ebbad2c148ce96e734a45a007aa5ff83fd0e90ebc0546928976f50d802f",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 6368,
+   "faces": 794,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_secondary"
+   ],
+   "uvLayers": 1
+  },
+  "Upper_padded_cap": {
+   "baseVertices": 2016,
+   "cage": "2935c1e3e05a6e35219589fb39cfce8a57c0196de525f9e3e5110df17ce1fbe8",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 123440,
+   "faces": 1900,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "upholstery_secondary"
+   ],
+   "uvLayers": 1
+  },
+  "Walnut_decorative_insert": {
+   "baseVertices": 1320,
+   "cage": "1b9fd702a8a1fcb2b8b2adf38df4294f6465ce27a9a429cce85ef8a231f8f120",
+   "collection": "02 \u2022 Upper cap and trim",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 79568,
+   "faces": 1218,
+   "modifiers": [
+    "SUBSURF",
+    "SOLIDIFY"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "trim"
+   ],
+   "uvLayers": 1
+  },
+  "Wheel_arch_edge_return": {
+   "baseVertices": 1440,
+   "cage": "fbfab07a6ac2050da6fecde098e7bb9acc0c6cfbae87005bbc89dc119686288e",
+   "collection": "01 \u2022 Carrier and structure",
+   "dimensionStatus": "Provisional isotropic image scale; inferred depth",
+   "evaluatedTriangles": 11472,
+   "faces": 1430,
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "provenance": "approved rear-door PRIMARY",
+   "regions": [
+    "structure"
+   ],
+   "uvLayers": 1
+  }
+ },
+ "evaluatedTriangles": 940500,
+ "failures": [],
+ "frozenMasters": {
+  "R4": {
+   "expected": "15bb8cecfdc0fff9d011bb159792a2076d24bfa67318a4f9198f992b64ec85e2",
+   "path": "3d/workspace/working_models/R4-front-door-refined.blend",
+   "sha256": "15bb8cecfdc0fff9d011bb159792a2076d24bfa67318a4f9198f992b64ec85e2"
+  },
+  "R5-D": {
+   "expected": "821b2a5695caad7dc71e7e80124c8984f77ac5298f912d4c11c524dae2d1d619",
+   "path": "3d/R5-D/R5-D-front-seat-pair.blend",
+   "sha256": "821b2a5695caad7dc71e7e80124c8984f77ac5298f912d4c11c524dae2d1d619"
+  },
+  "R6-B-refined": {
+   "expected": "ba624e0c43720c2d842ad62b7432686eaca6d233fe487ac115b5b5fdf0b10434",
+   "path": "3d/R6-B-refined/R6-B-refined-rear-bench.blend",
+   "sha256": "ba624e0c43720c2d842ad62b7432686eaca6d233fe487ac115b5b5fdf0b10434"
+  },
+  "R7-C1": {
+   "expected": "02a308194b0c52bbf49451dafd7a15defae87b0fabd2ade13d9566459d186250",
+   "path": "3d/R7-C1/R7-C1-cockpit.blend",
+   "sha256": "02a308194b0c52bbf49451dafd7a15defae87b0fabd2ade13d9566459d186250"
+  }
+ },
+ "groups": [
+  "01 \u2022 Carrier and structure",
+  "02 \u2022 Upper cap and trim",
+  "03 \u2022 Upholstery",
+  "04 \u2022 Armrest and grip",
+  "05 \u2022 Switchgear",
+  "06 \u2022 Speaker",
+  "07 \u2022 Pocket and lower panel",
+  "08 \u2022 Stitching",
+  "09 \u2022 Landmarks (not rendered)"
+ ],
+ "landmarks": {
+  "REF_Arch_bottom": {
+   "location": [
+    0.234,
+    -0.018,
+    0.0264
+   ],
+   "referencePixel": [
+    815,
+    610
+   ]
+  },
+  "REF_Arch_mid": {
+   "location": [
+    0.348,
+    -0.018,
+    0.2244
+   ],
+   "referencePixel": [
+    910,
+    445
+   ]
+  },
+  "REF_Arch_top_notch": {
+   "location": [
+    0.4596,
+    -0.018,
+    0.3996
+   ],
+   "referencePixel": [
+    1003,
+    299
+   ]
+  },
+  "REF_Armrest_rear_end": {
+   "location": [
+    0.378,
+    -0.044,
+    0.3396
+   ],
+   "referencePixel": [
+    935,
+    349
+   ]
+  },
+  "REF_Front_flange_top": {
+   "location": [
+    -0.492,
+    -0.018,
+    0.6144
+   ],
+   "referencePixel": [
+    210,
+    120
+   ]
+  },
+  "REF_Grip_upper_attachment": {
+   "location": [
+    -0.2256,
+    -0.05,
+    0.444
+   ],
+   "referencePixel": [
+    432,
+    262
+   ]
+  },
+  "REF_Pocket_lip_low": {
+   "location": [
+    -0.072,
+    -0.088,
+    0.1272
+   ],
+   "referencePixel": [
+    560,
+    526
+   ]
+  },
+  "REF_Release_centre": {
+   "location": [
+    -0.18,
+    -0.046,
+    0.5484
+   ],
+   "referencePixel": [
+    470,
+    175
+   ]
+  },
+  "REF_Speaker_centre": {
+   "location": [
+    -0.336,
+    -0.065,
+    0.144
+   ],
+   "referencePixel": [
+    340,
+    512
+   ]
+  },
+  "REF_Top_front": {
+   "location": [
+    -0.4248,
+    -0.044,
+    0.6744
+   ],
+   "referencePixel": [
+    266,
+    70
+   ]
+  },
+  "REF_Top_rear": {
+   "location": [
+    0.4992,
+    -0.044,
+    0.696
+   ],
+   "referencePixel": [
+    1036,
+    52
+   ]
+  },
+  "REF_Window_switch": {
+   "location": [
+    -0.0456,
+    -0.103,
+    0.3552
+   ],
+   "referencePixel": [
+    582,
+    336
+   ]
+  }
+ },
+ "materials": {
+  "R8A \u2022 Courtesy lens": "lens",
+  "R8A \u2022 Decorative trim \u2022 walnut placeholder": "trim",
+  "R8A \u2022 Metallic details": "metal",
+  "R8A \u2022 Primary upholstery \u2022 cognac": "upholstery_primary",
+  "R8A \u2022 Secondary upholstery \u2022 black": "upholstery_secondary",
+  "R8A \u2022 Soft black recess": "recess",
+  "R8A \u2022 Speaker treatment": "speaker",
+  "R8A \u2022 Stitching": "stitching",
+  "R8A \u2022 Structural plastics": "structure",
+  "R8A \u2022 Switchgear": "switchgear"
+ },
+ "mode": "fresh-open",
+ "packedReferences": [
+  {
+   "bytes": 2271420,
+   "name": "AUTOLAB_SUV_REAR_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "70531b1ed2d7a7f82c7414e126f90500b0d1f1a9722e56f0341c853f4043f728"
+  }
+ ],
+ "passed": true,
+ "regionsUsed": [
+  "lens",
+  "metal",
+  "recess",
+  "speaker",
+  "stitching",
+  "structure",
+  "switchgear",
+  "trim",
+  "upholstery_primary",
+  "upholstery_secondary"
+ ],
+ "root": "R8_A_REAR_DOOR_MASTER",
+ "rootProperties": {
+  "metres_per_reference_pixel": 0.0012,
+  "provisional_installed_transform": "{\"yawDegrees\": 90, \"location\": [-0.905, 1.056, 0.361]}",
+  "reference_frame": "1200x670 resize of AUTOLAB_SUV_REAR_DOOR_PANEL_PRIMARY_01.jpg"
+ },
+ "stitching": {
+  "Armrest_upper_double_stitch_A": {
+   "hits": 177,
+   "skipped": 0
+  },
+  "Armrest_upper_double_stitch_B": {
+   "hits": 177,
+   "skipped": 0
+  },
+  "Insert_double_stitch_A": {
+   "hits": 222,
+   "skipped": 0
+  },
+  "Insert_double_stitch_B": {
+   "hits": 222,
+   "skipped": 0
+  }
+ }
+}

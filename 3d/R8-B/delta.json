@@ -1,0 +1,1122 @@
+{
+ "source": {
+  "checkpoint": "R8-A",
+  "sha256": "09291cee4cebe546cd478b2678b02456596bce0fda2bfb41c95cc94f198d05a7"
+ },
+ "objects": {
+  "Armrest_rear_support": {
+   "action": "replaced",
+   "reason": "Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel",
+   "R8-A": {
+    "baseVertices": 1368,
+    "faces": 1278,
+    "evaluatedTriangles": 83216,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "04 \u2022 Armrest and grip",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 1368,
+    "faces": 1278,
+    "evaluatedTriangles": 83216,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "04 \u2022 Armrest and grip",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Armrest_upper_double_stitch_A": {
+   "action": "replaced",
+   "reason": "Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel",
+   "R8-A": {
+    "baseVertices": 2124,
+    "faces": 1062,
+    "evaluatedTriangles": 2124,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 2124,
+    "faces": 1062,
+    "evaluatedTriangles": 2124,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Armrest_upper_double_stitch_B": {
+   "action": "replaced",
+   "reason": "Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel",
+   "R8-A": {
+    "baseVertices": 2124,
+    "faces": 1062,
+    "evaluatedTriangles": 2124,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 2124,
+    "faces": 1062,
+    "evaluatedTriangles": 2124,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Continuous_grip_and_armrest_upholstery": {
+   "action": "replaced",
+   "reason": "Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel",
+   "R8-A": {
+    "baseVertices": 5760,
+    "faces": 5730,
+    "evaluatedTriangles": 45952,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "04 \u2022 Armrest and grip",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 6400,
+    "faces": 6370,
+    "evaluatedTriangles": 51072,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "04 \u2022 Armrest and grip",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Courtesy_lamp_lens": {
+   "action": "replaced",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 192,
+    "faces": 98,
+    "evaluatedTriangles": 1532,
+    "modifiers": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ],
+    "regions": [
+     "lens"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "BEVEL"
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 192,
+    "faces": 98,
+    "evaluatedTriangles": 1532,
+    "modifiers": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ],
+    "regions": [
+     "lens"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "BEVEL"
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Courtesy_lamp_recess": {
+   "action": "replaced",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 192,
+    "faces": 98,
+    "evaluatedTriangles": 1532,
+    "modifiers": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ],
+    "regions": [
+     "recess"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "BEVEL"
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 192,
+    "faces": 98,
+    "evaluatedTriangles": 1532,
+    "modifiers": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ],
+    "regions": [
+     "recess"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "BEVEL"
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Insert_double_stitch_A": {
+   "action": "replaced",
+   "reason": "Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip",
+   "R8-A": {
+    "baseVertices": 2664,
+    "faces": 1332,
+    "evaluatedTriangles": 2664,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 2688,
+    "faces": 1344,
+    "evaluatedTriangles": 2688,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Insert_double_stitch_B": {
+   "action": "replaced",
+   "reason": "Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip",
+   "R8-A": {
+    "baseVertices": 2664,
+    "faces": 1332,
+    "evaluatedTriangles": 2664,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 2688,
+    "faces": 1344,
+    "evaluatedTriangles": 2688,
+    "modifiers": [],
+    "regions": [
+     "stitching"
+    ],
+    "collection": "08 \u2022 Stitching",
+    "modifierSettings": [],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Insert_top_rolled_seam": {
+   "action": "replaced",
+   "reason": "Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip",
+   "R8-A": {
+    "baseVertices": 1800,
+    "faces": 1792,
+    "evaluatedTriangles": 14360,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "03 \u2022 Upholstery",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 1800,
+    "faces": 1792,
+    "evaluatedTriangles": 14360,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "03 \u2022 Upholstery",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Lower_door_panel": {
+   "action": "added",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-B": {
+    "baseVertices": 7350,
+    "faces": 7152,
+    "evaluatedTriangles": 116008,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Lower_rear_panel": {
+   "action": "removed",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 1400,
+    "faces": 1320,
+    "evaluatedTriangles": 21752,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Pocket_Leading_end_wall": {
+   "action": "removed",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 64,
+    "faces": 31,
+    "evaluatedTriangles": 752,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Pocket_Trailing_end_wall": {
+   "action": "removed",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 64,
+    "faces": 31,
+    "evaluatedTriangles": 752,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Pocket_bottle_divider": {
+   "action": "replaced",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 192,
+    "faces": 98,
+    "evaluatedTriangles": 1532,
+    "modifiers": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "BEVEL"
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 192,
+    "faces": 98,
+    "evaluatedTriangles": 1532,
+    "modifiers": [
+     "BEVEL",
+     "WEIGHTED_NORMAL"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "BEVEL"
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Pocket_front_moulded_wall": {
+   "action": "replaced",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 2700,
+    "faces": 2574,
+    "evaluatedTriangles": 166736,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 4340,
+    "faces": 4170,
+    "evaluatedTriangles": 269584,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.004000000189989805,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Pocket_inner_floor_and_front_return": {
+   "action": "removed",
+   "reason": "merged into the single continuous Pocket_inner_skin_and_floor",
+   "R8-A": {
+    "baseVertices": 152,
+    "faces": 75,
+    "evaluatedTriangles": 1808,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "recess"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.0020000000949949026,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Pocket_inner_skin_and_floor": {
+   "action": "added",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-B": {
+    "baseVertices": 560,
+    "faces": 417,
+    "evaluatedTriangles": 7808,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "recess"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.0020000000949949026,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Pocket_interior_back": {
+   "action": "removed",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 1080,
+    "faces": 994,
+    "evaluatedTriangles": 16584,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "recess"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Pocket_open_mouth_lip": {
+   "action": "replaced",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 2080,
+    "faces": 2066,
+    "evaluatedTriangles": 16576,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 2880,
+    "faces": 2866,
+    "evaluatedTriangles": 22976,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Pocket_trailing_return": {
+   "action": "removed",
+   "reason": "Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor",
+   "R8-A": {
+    "baseVertices": 520,
+    "faces": 468,
+    "evaluatedTriangles": 7896,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "structure"
+    ],
+    "collection": "07 \u2022 Pocket and lower panel",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   }
+  },
+  "Release_housing_satin_bezel": {
+   "action": "replaced",
+   "reason": "Release bezel rear end follows the walnut front edge; reveal starts tangent from the bezel lower rail (no diagonal reveal leg)",
+   "R8-A": {
+    "baseVertices": 168,
+    "faces": 84,
+    "evaluatedTriangles": 2016,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "metal"
+    ],
+    "collection": "02 \u2022 Upper cap and trim",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.0020000000949949026,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 168,
+    "faces": 84,
+    "evaluatedTriangles": 2016,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "metal"
+    ],
+    "collection": "02 \u2022 Upper cap and trim",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.0020000000949949026,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Sculpted_upholstery_insert": {
+   "action": "replaced",
+   "reason": "Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip",
+   "R8-A": {
+    "baseVertices": 2800,
+    "faces": 2664,
+    "evaluatedTriangles": 172656,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "03 \u2022 Upholstery",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 2800,
+    "faces": 2664,
+    "evaluatedTriangles": 172656,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "upholstery_primary"
+    ],
+    "collection": "03 \u2022 Upholstery",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Thin_decorative_reveal": {
+   "action": "replaced",
+   "reason": "Release bezel rear end follows the walnut front edge; reveal starts tangent from the bezel lower rail (no diagonal reveal leg)",
+   "R8-A": {
+    "baseVertices": 1400,
+    "faces": 1392,
+    "evaluatedTriangles": 11160,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "metal"
+    ],
+    "collection": "02 \u2022 Upper cap and trim",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 1680,
+    "faces": 1670,
+    "evaluatedTriangles": 13392,
+    "modifiers": [
+     "SUBSURF"
+    ],
+    "regions": [
+     "metal"
+    ],
+    "collection": "02 \u2022 Upper cap and trim",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  },
+  "Walnut_decorative_insert": {
+   "action": "replaced",
+   "reason": "Release bezel rear end follows the walnut front edge; reveal starts tangent from the bezel lower rail (no diagonal reveal leg)",
+   "R8-A": {
+    "baseVertices": 1320,
+    "faces": 1218,
+    "evaluatedTriangles": 79568,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "trim"
+    ],
+    "collection": "02 \u2022 Upper cap and trim",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "R8-B": {
+    "baseVertices": 1320,
+    "faces": 1218,
+    "evaluatedTriangles": 79568,
+    "modifiers": [
+     "SUBSURF",
+     "SOLIDIFY"
+    ],
+    "regions": [
+     "trim"
+    ],
+    "collection": "02 \u2022 Upper cap and trim",
+    "modifierSettings": [
+     {
+      "type": "SUBSURF",
+      "levels": 2,
+      "render_levels": 2
+     },
+     {
+      "type": "SOLIDIFY",
+      "thickness": 0.003000000026077032,
+      "offset": -1.0,
+      "use_even_offset": false
+     }
+    ],
+    "allFacesSmooth": true,
+    "sharpEdges": 0,
+    "customNormals": false
+   },
+   "cageChanged": true,
+   "modifiersChanged": false
+  }
+ },
+ "unchangedObjects": [
+  "Acoustic_backing",
+  "Integrated_fascia_base",
+  "Integrated_speaker_shoulder",
+  "Leading_side_sculpted_molding",
+  "Passenger_switch_tray",
+  "Passenger_window_switch",
+  "Passenger_window_switch_mark",
+  "Rear_edge_flange",
+  "Release_recess_walls_and_back",
+  "Sculpted_release_lever",
+  "Speaker_perforated_screen",
+  "Speaker_satin_ring",
+  "Speaker_seal",
+  "Structural_carrier",
+  "Supported_under_grip_return",
+  "Upper_cap_lower_welt",
+  "Upper_padded_cap",
+  "Wheel_arch_edge_return"
+ ],
+ "totals": {
+  "R8-A": {
+   "components": 40,
+   "baseVertices": 53374,
+   "evaluatedTriangles": 940500
+  },
+  "R8-B": {
+   "components": 36,
+   "baseVertices": 61412,
+   "evaluatedTriangles": 1131420
+  }
+ }
+}

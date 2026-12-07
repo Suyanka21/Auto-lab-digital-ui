@@ -1,0 +1,106 @@
+{
+ "freshOpenAudit": {
+  "passed": true,
+  "failures": [],
+  "components": 36,
+  "baseVertices": 61412,
+  "evaluatedTriangles": 1131420
+ },
+ "rebuildFromSource": {
+  "passed": true,
+  "componentCagesMatchSavedMaster": true
+ },
+ "derivedFrom": {
+  "checkpoint": "R8-A",
+  "sha256": "09291cee4cebe546cd478b2678b02456596bce0fda2bfb41c95cc94f198d05a7"
+ },
+ "deltaVsR8A": {
+  "added": 2,
+  "changedCage": 16,
+  "removed": 6,
+  "unchanged": 18
+ },
+ "primaryPacked": [
+  {
+   "bytes": 2271420,
+   "name": "AUTOLAB_SUV_REAR_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "70531b1ed2d7a7f82c7414e126f90500b0d1f1a9722e56f0341c853f4043f728"
+  }
+ ],
+ "stitching": {
+  "Armrest_upper_double_stitch_A": {
+   "hits": 177,
+   "skipped": 0
+  },
+  "Armrest_upper_double_stitch_B": {
+   "hits": 177,
+   "skipped": 0
+  },
+  "Insert_double_stitch_A": {
+   "hits": 224,
+   "skipped": 0
+  },
+  "Insert_double_stitch_B": {
+   "hits": 224,
+   "skipped": 0
+  }
+ },
+ "frozenMastersUnchanged": {
+  "R4": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true,
+  "R8-A": true
+ },
+ "matchedRig": {
+  "R8-A front re-rendered with R8-B review.py": "pixel-identical to archived R8-A front.png"
+ },
+ "contextPlacement": {
+  "placement": {
+   "yawDegrees": 90,
+   "location": [
+    -0.905,
+    1.056,
+    0.361
+   ]
+  },
+  "status": "provisional context placement; not an installed fit",
+  "worldBounds": {
+   "x": [
+    -0.9110000133514404,
+    -0.7698783278465271
+   ],
+   "y": [
+    0.5596990585327148,
+    1.574262022972107
+   ],
+   "z": [
+    0.36501002311706543,
+    1.065237283706665
+   ]
+  },
+  "bench": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 54.5
+  },
+  "pair": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 270.0
+  },
+  "door": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 121.3
+  },
+  "cockpit": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 765.0
+  },
+  "benchInnerX": -0.718683660030365
+ },
+ "openIssues": [
+  "rear-door hinge, pillar, sill, glass-line and mounting datums undefined",
+  "322 mm dashboard-to-door-trim gap",
+  "66 mm front-seat mounting discrepancy",
+  "rear-bench anchorage"
+ ]
+}

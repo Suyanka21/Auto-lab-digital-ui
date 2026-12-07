@@ -20,3 +20,5 @@ R5-A is approved for overall form and proportions. The owner accepted [R5-B's 14
 The owner approved [R6-A](R6-A/README.md) for overall form, proportions and three-seat arrangement. [R6-B](R6-B/README.md) adds editable upholstery; visual review is pending. R5-D is used only for static positioning. Rear floor anchorage remains unresolved.
 
 2026-12-02: the owner visually approved [R7-C1](handover/R7-C1-APPROVAL.md) as the final premium cockpit master and authorised [R8-A](R8-A/README.md), the first rear-door geometry master. The interior must contain four doors; see the [roadmap](../docs/3d-roadmap/FULL_CABIN_EXPANSION_ROADMAP.md).
+
+2026-12-07: the owner approved [R8-A](handover/R8-A-APPROVAL.md) for progression to [R8-B](R8-B/README.md), a refinement of the same rear-door master. R8-B awaits owner visual review.

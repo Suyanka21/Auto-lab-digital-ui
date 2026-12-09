@@ -1,0 +1,2072 @@
+{
+ "baseVertices": 66208,
+ "blender": "5.2.2 LTS",
+ "components": 36,
+ "componentsDetail": {
+  "Acoustic_backing": {
+   "baseVertices": 1537,
+   "customNormals": false,
+   "evaluatedTriangles": 2944,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1536,
+   "finishes": [
+    "acoustic"
+   ],
+   "finite": true,
+   "materials": [
+    "Speaker / black acoustic cloth"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "speaker"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 1537,
+    "stableMinDot": 1.0
+   }
+  },
+  "Armrest_rear_support": {
+   "baseVertices": 1368,
+   "customNormals": false,
+   "evaluatedTriangles": 83216,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1278,
+   "finishes": [
+    "cognac"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / cognac hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000668,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "upholstery_primary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 41610,
+    "stableMinDot": 1.0
+   }
+  },
+  "Armrest_upper_double_stitch_A": {
+   "baseVertices": 2124,
+   "customNormals": false,
+   "evaluatedTriangles": 2124,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1062,
+   "finishes": [
+    "thread"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / tonal double stitch"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "stitching"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 2124,
+    "stableMinDot": 1.0
+   }
+  },
+  "Armrest_upper_double_stitch_B": {
+   "baseVertices": 2124,
+   "customNormals": false,
+   "evaluatedTriangles": 2124,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1062,
+   "finishes": [
+    "thread"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / tonal double stitch"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "stitching"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 2124,
+    "stableMinDot": 1.0
+   }
+  },
+  "Continuous_grip_and_armrest_upholstery": {
+   "baseVertices": 6400,
+   "customNormals": false,
+   "evaluatedTriangles": 51072,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 6370,
+   "finishes": [
+    "cognac"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / cognac hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000119,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "upholstery_primary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 25538,
+    "stableMinDot": 1.0
+   }
+  },
+  "Courtesy_lamp_lens": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "lens"
+   ],
+   "finite": true,
+   "materials": [
+    "Courtesy lamp / frosted diffuser"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 8e-06,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0013,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "lens"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Courtesy_lamp_recess": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "recess"
+   ],
+   "finite": true,
+   "materials": [
+    "Cavities / door charcoal lining"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 8e-06,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0018,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Insert_double_stitch_A": {
+   "baseVertices": 2688,
+   "customNormals": false,
+   "evaluatedTriangles": 2688,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1344,
+   "finishes": [
+    "thread"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / tonal double stitch"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "stitching"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 2688,
+    "stableMinDot": 1.0
+   }
+  },
+  "Insert_double_stitch_B": {
+   "baseVertices": 2688,
+   "customNormals": false,
+   "evaluatedTriangles": 2688,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1344,
+   "finishes": [
+    "thread"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / tonal double stitch"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "stitching"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 2688,
+    "stableMinDot": 1.0
+   }
+  },
+  "Insert_top_rolled_seam": {
+   "baseVertices": 1800,
+   "customNormals": false,
+   "evaluatedTriangles": 14360,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1792,
+   "finishes": [
+    "cognac"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / cognac hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 9.4e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "upholstery_primary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 7182,
+    "stableMinDot": 1.0
+   }
+  },
+  "Integrated_fascia_base": {
+   "baseVertices": 1200,
+   "customNormals": false,
+   "evaluatedTriangles": 18440,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1106,
+   "finishes": [
+    "black_hide"
+   ],
+   "finite": true,
+   "materials": [
+    "Door upper / black hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000181,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "upholstery_secondary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 9222,
+    "stableMinDot": 1.0
+   }
+  },
+  "Integrated_speaker_shoulder": {
+   "baseVertices": 2048,
+   "customNormals": false,
+   "evaluatedTriangles": 61440,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1920,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000119,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 31232,
+    "stableMinDot": 1.0
+   }
+  },
+  "Leading_side_sculpted_molding": {
+   "baseVertices": 1368,
+   "customNormals": false,
+   "evaluatedTriangles": 21160,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1278,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000423,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 10582,
+    "stableMinDot": 1.0
+   }
+  },
+  "Lower_door_panel": {
+   "baseVertices": 7350,
+   "customNormals": false,
+   "evaluatedTriangles": 116008,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 7152,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000763,
+   "minFaceNormalDot": 0.999818,
+   "minVertexNormalDot": 0.999921,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 58006,
+    "stableMinDot": 0.9999
+   }
+  },
+  "Passenger_switch_tray": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "switch_housing"
+   ],
+   "finite": true,
+   "materials": [
+    "Switch housing / gloss black"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000281,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0035,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "switchgear"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Passenger_window_switch": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "switch"
+   ],
+   "finite": true,
+   "materials": [
+    "Window switch / satin elastomer"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 3.4e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "switchgear"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Passenger_window_switch_mark": {
+   "baseVertices": 16,
+   "customNormals": false,
+   "evaluatedTriangles": 112,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 14,
+   "finishes": [
+    "metal"
+   ],
+   "finite": true,
+   "materials": [
+    "Door trim / satin nickel"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 3.3e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "metal"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 58,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_bottle_divider": {
+   "baseVertices": 1440,
+   "customNormals": false,
+   "evaluatedTriangles": 11424,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1418,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 9e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 5714,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_front_moulded_wall": {
+   "baseVertices": 4340,
+   "customNormals": false,
+   "evaluatedTriangles": 269584,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 4170,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.002752,
+   "minFaceNormalDot": 0.999413,
+   "minVertexNormalDot": -0.99975,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.004,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 3.2851,
+    "belowDot0999": 77,
+    "count": 684,
+    "minDot": -0.9983
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 36,
+    "below0999": 138,
+    "below09Locations": [
+     [
+      0.2171,
+      -0.0483,
+      0.2113
+     ],
+     [
+      0.2176,
+      -0.0455,
+      0.2118
+     ],
+     [
+      0.2165,
+      -0.0518,
+      0.2106
+     ],
+     [
+      0.2163,
+      -0.0529,
+      0.2104
+     ],
+     [
+      0.2178,
+      -0.0442,
+      0.212
+     ],
+     [
+      0.2166,
+      -0.0514,
+      0.2107
+     ],
+     [
+      0.2186,
+      -0.0403,
+      0.2126
+     ],
+     [
+      0.2181,
+      -0.0427,
+      0.2122
+     ],
+     [
+      0.2169,
+      -0.0498,
+      0.211
+     ],
+     [
+      0.2167,
+      -0.0503,
+      0.2109
+     ],
+     [
+      0.2175,
+      -0.0459,
+      0.2117
+     ],
+     [
+      0.2175,
+      -0.0457,
+      0.2117
+     ],
+     [
+      0.2173,
+      -0.0468,
+      0.2115
+     ],
+     [
+      0.2171,
+      -0.0481,
+      0.2113
+     ],
+     [
+      0.2176,
+      -0.0453,
+      0.2118
+     ],
+     [
+      -0.1003,
+      -0.0277,
+      0.2469
+     ],
+     [
+      0.2169,
+      -0.0498,
+      0.211
+     ],
+     [
+      0.2163,
+      -0.0533,
+      0.2103
+     ],
+     [
+      0.2161,
+      -0.0544,
+      0.2101
+     ],
+     [
+      0.2177,
+      -0.0447,
+      0.2119
+     ],
+     [
+      0.217,
+      -0.0486,
+      0.2113
+     ],
+     [
+      0.2173,
+      -0.047,
+      0.2115
+     ],
+     [
+      0.2168,
+      -0.0497,
+      0.211
+     ],
+     [
+      0.2174,
+      -0.0466,
+      0.2116
+     ],
+     [
+      0.2174,
+      -0.0464,
+      0.2116
+     ],
+     [
+      0.2183,
+      -0.0419,
+      0.2124
+     ],
+     [
+      0.2181,
+      -0.0429,
+      0.2122
+     ],
+     [
+      -0.0993,
+      -0.0304,
+      0.2456
+     ],
+     [
+      0.2184,
+      -0.0413,
+      0.2124
+     ],
+     [
+      0.2184,
+      -0.0411,
+      0.2125
+     ],
+     [
+      0.2182,
+      -0.0423,
+      0.2123
+     ],
+     [
+      0.2182,
+      -0.0421,
+      0.2123
+     ],
+     [
+      -0.0988,
+      -0.0315,
+      0.2453
+     ],
+     [
+      -0.0984,
+      -0.0327,
+      0.245
+     ],
+     [
+      -0.099,
+      -0.0309,
+      0.2455
+     ],
+     [
+      -0.0986,
+      -0.032,
+      0.2452
+     ]
+    ],
+    "below09MaxAdjacentFaceMm2": 0.2735,
+    "below09OnFacesOver01mm2": 1,
+    "of": 134794,
+    "stableMinDot": 0.7315
+   }
+  },
+  "Pocket_inner_skin_and_floor": {
+   "baseVertices": 560,
+   "customNormals": false,
+   "evaluatedTriangles": 7808,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 417,
+   "finishes": [
+    "pocket"
+   ],
+   "finite": true,
+   "materials": [
+    "Pocket / flocked lining"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000146,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.002,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3906,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_open_mouth_lip": {
+   "baseVertices": 2880,
+   "customNormals": false,
+   "evaluatedTriangles": 22976,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 2866,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 6e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 11490,
+    "stableMinDot": 1.0
+   }
+  },
+  "REF_Arch_bottom": {},
+  "REF_Arch_mid": {},
+  "REF_Arch_top_notch": {},
+  "REF_Armrest_rear_end": {},
+  "REF_Front_flange_top": {},
+  "REF_Grip_upper_attachment": {},
+  "REF_Pocket_lip_low": {},
+  "REF_Release_centre": {},
+  "REF_Speaker_centre": {},
+  "REF_Top_front": {},
+  "REF_Top_rear": {},
+  "REF_Window_switch": {},
+  "Rear_edge_flange": {
+   "baseVertices": 224,
+   "customNormals": false,
+   "evaluatedTriangles": 3272,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 186,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000134,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 1638,
+    "stableMinDot": 1.0
+   }
+  },
+  "Release_housing_satin_bezel": {
+   "baseVertices": 928,
+   "customNormals": false,
+   "evaluatedTriangles": 13416,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 749,
+   "finishes": [
+    "metal"
+   ],
+   "finite": true,
+   "materials": [
+    "Door trim / satin nickel"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000412,
+   "minFaceNormalDot": 0.999999,
+   "minVertexNormalDot": 0.999996,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.002,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "metal"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 6708,
+    "stableMinDot": 1.0
+   }
+  },
+  "Release_lever_pivot_boss": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "recess"
+   ],
+   "finite": true,
+   "materials": [
+    "Cavities / door charcoal lining"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0016,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Release_recess_walls_and_back": {
+   "baseVertices": 588,
+   "customNormals": false,
+   "evaluatedTriangles": 4200,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 505,
+   "finishes": [
+    "recess"
+   ],
+   "finite": true,
+   "materials": [
+    "Cavities / door charcoal lining"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000243,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 2185,
+    "stableMinDot": 1.0
+   }
+  },
+  "Sculpted_release_lever": {
+   "baseVertices": 2640,
+   "customNormals": false,
+   "evaluatedTriangles": 21024,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 2618,
+   "finishes": [
+    "metal"
+   ],
+   "finite": true,
+   "materials": [
+    "Door trim / satin nickel"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.00018,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "metal"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0281,
+    "belowDot0999": 0,
+    "count": 3,
+    "minDot": 1.0
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 10514,
+    "stableMinDot": 1.0
+   }
+  },
+  "Sculpted_upholstery_insert": {
+   "baseVertices": 2800,
+   "customNormals": false,
+   "evaluatedTriangles": 172656,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 2664,
+   "finishes": [
+    "cognac"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / cognac hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000587,
+   "minFaceNormalDot": 0.999999,
+   "minVertexNormalDot": 0.997657,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "upholstery_primary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.2537,
+    "belowDot0999": 0,
+    "count": 50,
+    "minDot": 0.9991
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 1,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 86330,
+    "stableMinDot": 1.0
+   }
+  },
+  "Speaker_perforated_screen": {
+   "baseVertices": 1537,
+   "customNormals": false,
+   "evaluatedTriangles": 2944,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1536,
+   "finishes": [
+    "grille"
+   ],
+   "finite": true,
+   "materials": [
+    "Speaker / perforated graphite grille"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "speaker"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 1537,
+    "stableMinDot": 1.0
+   }
+  },
+  "Speaker_satin_ring": {
+   "baseVertices": 3072,
+   "customNormals": false,
+   "evaluatedTriangles": 24528,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 3062,
+   "finishes": [
+    "metal"
+   ],
+   "finite": true,
+   "materials": [
+    "Door trim / satin nickel"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.00012,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "metal"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 12266,
+    "stableMinDot": 1.0
+   }
+  },
+  "Speaker_seal": {
+   "baseVertices": 3072,
+   "customNormals": false,
+   "evaluatedTriangles": 24528,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 3062,
+   "finishes": [
+    "recess"
+   ],
+   "finite": true,
+   "materials": [
+    "Cavities / door charcoal lining"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 9.2e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 12266,
+    "stableMinDot": 1.0
+   }
+  },
+  "Structural_carrier": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 2108,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000133,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.006,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.233,
+    "belowDot0999": 0,
+    "count": 42,
+    "minDot": 1.0
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 1056,
+    "stableMinDot": 1.0
+   }
+  },
+  "Supported_under_grip_return": {
+   "baseVertices": 2688,
+   "customNormals": false,
+   "evaluatedTriangles": 21408,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 2666,
+   "finishes": [
+    "cognac"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / cognac hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000119,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "upholstery_primary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 10706,
+    "stableMinDot": 1.0
+   }
+  },
+  "Upper_cap_lower_welt": {
+   "baseVertices": 800,
+   "customNormals": false,
+   "evaluatedTriangles": 6368,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 794,
+   "finishes": [
+    "black_hide"
+   ],
+   "finite": true,
+   "materials": [
+    "Door upper / black hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000181,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "upholstery_secondary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0299,
+    "belowDot0999": 0,
+    "count": 4,
+    "minDot": 1.0
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3186,
+    "stableMinDot": 1.0
+   }
+  },
+  "Upper_padded_cap": {
+   "baseVertices": 2016,
+   "customNormals": false,
+   "evaluatedTriangles": 123440,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1900,
+   "finishes": [
+    "black_hide"
+   ],
+   "finite": true,
+   "materials": [
+    "Door upper / black hide"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.006982,
+   "minFaceNormalDot": 0.999896,
+   "minVertexNormalDot": 0.946634,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "upholstery_secondary"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.1299,
+    "belowDot0999": 12,
+    "count": 29,
+    "minDot": 0.7879
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 27,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 61722,
+    "stableMinDot": 0.9479
+   }
+  },
+  "Walnut_decorative_insert": {
+   "baseVertices": 1320,
+   "customNormals": false,
+   "evaluatedTriangles": 79568,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1218,
+   "finishes": [
+    "walnut"
+   ],
+   "finite": true,
+   "materials": [
+    "Door / walnut along the door"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000498,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "trim"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 39786,
+    "stableMinDot": 1.0
+   }
+  },
+  "Wheel_arch_edge_return": {
+   "baseVertices": 1440,
+   "customNormals": false,
+   "evaluatedTriangles": 11472,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1430,
+   "finishes": [
+    "moulding"
+   ],
+   "finite": true,
+   "materials": [
+    "Door carrier / graphite moulding"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000123,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "structure"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 5738,
+    "stableMinDot": 1.0
+   }
+  }
+ },
+ "empties": 12,
+ "evaluatedTriangles": 1208760,
+ "failures": [],
+ "frozenMasters": {
+  "R4": true,
+  "R5-C-refined": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true,
+  "R8-A": true,
+  "R8-B": true,
+  "R8-C": true
+ },
+ "materialGraphsIdenticalToR8C": true,
+ "materials": [
+  "Cavities / door charcoal lining",
+  "Courtesy lamp / frosted diffuser",
+  "Door / cognac hide",
+  "Door / tonal double stitch",
+  "Door / walnut along the door",
+  "Door carrier / graphite moulding",
+  "Door trim / satin nickel",
+  "Door upper / black hide",
+  "Pocket / flocked lining",
+  "Speaker / black acoustic cloth",
+  "Speaker / perforated graphite grille",
+  "Switch housing / gloss black",
+  "Window switch / satin elastomer"
+ ],
+ "mode": "fresh-open",
+ "packedReferences": [
+  {
+   "bytes": 2271420,
+   "name": "AUTOLAB_SUV_REAR_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "70531b1ed2d7a7f82c7414e126f90500b0d1f1a9722e56f0341c853f4043f728"
+  }
+ ],
+ "passed": true,
+ "root": "R8_D_REAR_DOOR_MASTER",
+ "rootProperties": {
+  "R8B_changes": "{\"Armrest_rear_support\": {\"action\": \"replaced\", \"reason\": \"Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel\"}, \"Armrest_upper_double_stitch_A\": {\"action\": \"replaced\", \"reason\": \"Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel\"}, \"Armrest_upper_double_stitch_B\": {\"action\": \"replaced\", \"reason\": \"Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel\"}, \"Continuous_grip_and_armrest_upholstery\": {\"action\": \"replaced\", \"reason\": \"Armrest rear: back face held at 26 mm, quarter-round end; support ends on the PRIMARY diagonal and tapers into the lower panel\"}, \"Courtesy_lamp_lens\": {\"action\": \"replaced\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Courtesy_lamp_recess\": {\"action\": \"replaced\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Insert_double_stitch_A\": {\"action\": \"replaced\", \"reason\": \"Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip\"}, \"Insert_double_stitch_B\": {\"action\": \"replaced\", \"reason\": \"Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip\"}, \"Insert_top_rolled_seam\": {\"action\": \"replaced\", \"reason\": \"Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip\"}, \"Lower_door_panel\": {\"action\": \"added\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Lower_rear_panel\": {\"action\": \"removed\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_Leading_end_wall\": {\"action\": \"removed\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_Trailing_end_wall\": {\"action\": \"removed\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_bottle_divider\": {\"action\": \"replaced\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_front_moulded_wall\": {\"action\": \"replaced\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_inner_floor_and_front_return\": {\"action\": \"removed\", \"reason\": \"merged into the single continuous Pocket_inner_skin_and_floor\"}, \"Pocket_inner_skin_and_floor\": {\"action\": \"added\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_interior_back\": {\"action\": \"removed\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_open_mouth_lip\": {\"action\": \"replaced\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Pocket_trailing_return\": {\"action\": \"removed\", \"reason\": \"Pocket rebuilt: continuous lower panel with recessed back, front wall that rises tangentially from the panel and fades at both arms, one inner skin and floor\"}, \"Release_housing_satin_bezel\": {\"action\": \"replaced\", \"reason\": \"Release bezel rear end follows the walnut front edge; reveal starts tangent from the bezel lower rail (no diagonal reveal leg)\"}, \"Sculpted_upholstery_insert\": {\"action\": \"replaced\", \"reason\": \"Cognac insert tip: front end moved to the PRIMARY tip (x 350, y 348-361); lower edge no longer drops below the grip\"}, \"Thin_decorative_reveal\": {\"action\": \"replaced\", \"reason\": \"Release bezel rear end follows the walnut front edge; reveal starts tangent from the bezel lower rail (no diagonal reveal leg)\"}, \"Walnut_decorative_insert\": {\"action\": \"replaced\", \"reason\": \"Release bezel rear end follows the walnut front edge; reveal starts tangent from the bezel lower rail (no diagonal reveal leg)\"}}",
+  "R8C_changes": "{\"Armrest_rear_support\": {\"action\": \"replaced\", \"reason\": \"Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected\"}, \"Armrest_upper_double_stitch_A\": {\"action\": \"replaced\", \"reason\": \"Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected\"}, \"Armrest_upper_double_stitch_B\": {\"action\": \"replaced\", \"reason\": \"Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected\"}, \"Continuous_grip_and_armrest_upholstery\": {\"action\": \"replaced\", \"reason\": \"Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected\"}, \"Integrated_speaker_shoulder\": {\"action\": \"replaced\", \"reason\": \"Speaker shoulder re-surfaced: same ring position and crown, but its foot blends tangentially into the lower panel and pocket wall instead of ending as a separate boss\"}, \"Lower_door_panel\": {\"action\": \"replaced\", \"reason\": \"Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\\u2248438 px), clear of the speaker; wall foot follows the panel surface\"}, \"Pocket_bottle_divider\": {\"action\": \"replaced\", \"reason\": \"Bottle divider rebuilt as a tapered fin with a rounded top and flared base\"}, \"Pocket_front_moulded_wall\": {\"action\": \"replaced\", \"reason\": \"Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\\u2248438 px), clear of the speaker; wall foot follows the panel surface\"}, \"Pocket_inner_skin_and_floor\": {\"action\": \"replaced\", \"reason\": \"Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\\u2248438 px), clear of the speaker; wall foot follows the panel surface\"}, \"Pocket_open_mouth_lip\": {\"action\": \"replaced\", \"reason\": \"Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\\u2248438 px), clear of the speaker; wall foot follows the panel surface\"}, \"Release_housing_satin_bezel\": {\"action\": \"replaced\", \"reason\": \"Release bezel and reveal rebuilt as one continuous satin trim; the reveal is a tail grown from the bezel's rear-bottom corner vertices (no overlapping step)\"}, \"Release_lever_pivot_boss\": {\"action\": \"added\", \"reason\": \"Release recess rebuilt as a filleted bowl; flat lever slab replaced by a sculpted satin lever that thickens and rises toward the finger end, entering a dark pivot boss\"}, \"Release_recess_walls_and_back\": {\"action\": \"replaced\", \"reason\": \"Release recess rebuilt as a filleted bowl; flat lever slab replaced by a sculpted satin lever that thickens and rises toward the finger end, entering a dark pivot boss\"}, \"Sculpted_release_lever\": {\"action\": \"replaced\", \"reason\": \"Release recess rebuilt as a filleted bowl; flat lever slab replaced by a sculpted satin lever that thickens and rises toward the finger end, entering a dark pivot boss\"}, \"Thin_decorative_reveal\": {\"action\": \"removed\", \"reason\": \"merged into Release_housing_satin_bezel as a continuous tail\"}}",
+  "R8C_finishes": "{\"leatherSource\": {\"file\": \"R5-C-refined/R5-front-seat-refined.blend\", \"material\": \"Cognac \\u2022 surrounds\", \"sha256\": \"c2674a427043db534e2408c447a7800dc3718a36aa40d33fff6ed7a3695c00f8\"}, \"materials\": {\"acoustic\": {\"material\": \"Speaker / black acoustic cloth\", \"objects\": [\"Acoustic_backing\"], \"region\": \"speaker\"}, \"black_hide\": {\"material\": \"Door upper / black hide\", \"objects\": [\"Integrated_fascia_base\", \"Upper_cap_lower_welt\", \"Upper_padded_cap\"], \"region\": \"upholstery_secondary\"}, \"cognac\": {\"material\": \"Door / cognac hide\", \"objects\": [\"Armrest_rear_support\", \"Continuous_grip_and_armrest_upholstery\", \"Insert_top_rolled_seam\", \"Sculpted_upholstery_insert\", \"Supported_under_grip_return\"], \"region\": \"upholstery_primary\"}, \"grille\": {\"material\": \"Speaker / perforated graphite grille\", \"objects\": [\"Speaker_perforated_screen\"], \"region\": \"speaker\"}, \"lens\": {\"material\": \"Courtesy lamp / frosted diffuser\", \"objects\": [\"Courtesy_lamp_lens\"], \"region\": \"lens\"}, \"metal\": {\"material\": \"Door trim / satin nickel\", \"objects\": [\"Passenger_window_switch_mark\", \"Release_housing_satin_bezel\", \"Sculpted_release_lever\", \"Speaker_satin_ring\"], \"region\": \"metal\"}, \"moulding\": {\"material\": \"Door carrier / graphite moulding\", \"objects\": [\"Integrated_speaker_shoulder\", \"Leading_side_sculpted_molding\", \"Lower_door_panel\", \"Pocket_bottle_divider\", \"Pocket_front_moulded_wall\", \"Pocket_open_mouth_lip\", \"Rear_edge_flange\", \"Structural_carrier\", \"Wheel_arch_edge_return\"], \"region\": \"structure\"}, \"pocket\": {\"material\": \"Pocket / flocked lining\", \"objects\": [\"Pocket_inner_skin_and_floor\"], \"region\": \"recess\"}, \"recess\": {\"material\": \"Cavities / door charcoal lining\", \"objects\": [\"Courtesy_lamp_recess\", \"Release_lever_pivot_boss\", \"Release_recess_walls_and_back\", \"Speaker_seal\"], \"region\": \"recess\"}, \"switch\": {\"material\": \"Window switch / satin elastomer\", \"objects\": [\"Passenger_window_switch\"], \"region\": \"switchgear\"}, \"switch_housing\": {\"material\": \"Switch housing / gloss black\", \"objects\": [\"Passenger_switch_tray\"], \"region\": \"switchgear\"}, \"thread\": {\"material\": \"Door / tonal double stitch\", \"objects\": [\"Armrest_upper_double_stitch_A\", \"Armrest_upper_double_stitch_B\", \"Insert_double_stitch_A\", \"Insert_double_stitch_B\"], \"region\": \"stitching\"}, \"walnut\": {\"material\": \"Door / walnut along the door\", \"objects\": [\"Walnut_decorative_insert\"], \"region\": \"trim\"}}, \"retagged\": {\"Acoustic_backing\": [\"recess\", \"speaker\"], \"Passenger_switch_tray\": [\"recess\", \"switchgear\"]}}",
+  "checkpoint": "R8-D \u2022 handed opposite rear door derived from approved R8-C; owner visual review pending",
+  "derived_from": "{\"checkpoint\": \"R8-C\", \"sha256\": \"13e524eccf0d95f13d1fc7af1823d93c13370b0f0a3dd25ffbed2e429d2c9a1d\", \"operation\": \"reflect local X (diag -1,1,1); flip_normals per mesh; transforms conjugated\"}",
+  "handedness": "opposite rear door (driver side, +X) of the R8-C passenger-side master; front edge at local +X",
+  "metres_per_reference_pixel": 0.0012,
+  "provisional_installed_transform": "{\"yawDegrees\": -90, \"location\": [0.905, 1.056, 0.361]}",
+  "reference_frame": "1200x670 resize of AUTOLAB_SUV_REAR_DOOR_PANEL_PRIMARY_01.jpg, mirrored horizontally (local x = -(px-620)*0.0012)"
+ },
+ "switchCentroidsLocal": {
+  "Passenger_switch_tray": [
+   0.0447,
+   -0.091,
+   0.3552
+  ],
+  "Passenger_window_switch": [
+   0.0447,
+   -0.1,
+   0.3558
+  ],
+  "Passenger_window_switch_mark": [
+   0.045,
+   -0.1035,
+   0.3564
+  ]
+ },
+ "switchCentroidsR8C": {
+  "Passenger_switch_tray": [
+   -0.0447,
+   -0.091,
+   0.3552
+  ],
+  "Passenger_window_switch": [
+   -0.0447,
+   -0.1,
+   0.3558
+  ],
+  "Passenger_window_switch_mark": [
+   -0.045,
+   -0.1035,
+   0.3564
+  ]
+ },
+ "worst": {
+  "baseMm": 0,
+  "evalMm": 0.006982,
+  "faceNormalDot": 0.999413,
+  "vertexNormalDot": -0.99975
+ }
+}

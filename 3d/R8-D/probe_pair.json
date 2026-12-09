@@ -1,0 +1,27 @@
+{
+ "neighbour": "pair",
+ "placement": {
+  "yawDegrees": -90,
+  "location": [
+   0.905,
+   1.056,
+   0.361
+  ]
+ },
+ "intersectingFacePairs": 0,
+ "minVertexToSurfaceMm": 270.0,
+ "rearDWorldBounds": {
+  "x": [
+   0.7698783278465271,
+   0.9110000133514404
+  ],
+  "y": [
+   0.5596990585327148,
+   1.574262022972107
+  ],
+  "z": [
+   0.36501002311706543,
+   1.065237283706665
+  ]
+ }
+}

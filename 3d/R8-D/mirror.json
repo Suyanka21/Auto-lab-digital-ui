@@ -1,0 +1,132 @@
+{
+ "armrear": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 2.008,
+  "p99Levels": 17,
+  "max8x8BlockMeanLevels": 11.39,
+  "pixelsOver24Levels": 0.0988
+ },
+ "bezel": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 3.785,
+  "p99Levels": 19,
+  "max8x8BlockMeanLevels": 28.44,
+  "pixelsOver24Levels": 0.1621
+ },
+ "edge": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 0.731,
+  "p99Levels": 6,
+  "max8x8BlockMeanLevels": 10.2,
+  "pixelsOver24Levels": 0.0035
+ },
+ "front": {
+  "size": [
+   1200,
+   670
+  ],
+  "meanAbsLevels": 0.919,
+  "p99Levels": 8,
+  "max8x8BlockMeanLevels": 22.41,
+  "pixelsOver24Levels": 0.0277
+ },
+ "front_clay": {
+  "size": [
+   1200,
+   670
+  ],
+  "meanAbsLevels": 0.554,
+  "p99Levels": 4,
+  "max8x8BlockMeanLevels": 4.8,
+  "pixelsOver24Levels": 0.0007
+ },
+ "grain": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 4.375,
+  "p99Levels": 24,
+  "max8x8BlockMeanLevels": 21.67,
+  "pixelsOver24Levels": 0.9552
+ },
+ "handle": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 3.742,
+  "p99Levels": 19,
+  "max8x8BlockMeanLevels": 25.27,
+  "pixelsOver24Levels": 0.2428
+ },
+ "pocket": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 0.928,
+  "p99Levels": 7,
+  "max8x8BlockMeanLevels": 7.61,
+  "pixelsOver24Levels": 0.0002
+ },
+ "speaker": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 1.218,
+  "p99Levels": 7,
+  "max8x8BlockMeanLevels": 16.22,
+  "pixelsOver24Levels": 0.0
+ },
+ "switch": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 4.354,
+  "p99Levels": 23,
+  "max8x8BlockMeanLevels": 21.81,
+  "pixelsOver24Levels": 0.6867
+ },
+ "threequarter": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 0.713,
+  "p99Levels": 6,
+  "max8x8BlockMeanLevels": 19.5,
+  "pixelsOver24Levels": 0.0149
+ },
+ "threequarter_clay": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 0.474,
+  "p99Levels": 3,
+  "max8x8BlockMeanLevels": 4.91,
+  "pixelsOver24Levels": 0.0001
+ },
+ "walnut": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 5.4,
+  "p99Levels": 22,
+  "max8x8BlockMeanLevels": 33.66,
+  "pixelsOver24Levels": 0.3752
+ }
+}

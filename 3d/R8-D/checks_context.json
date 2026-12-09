@@ -1,0 +1,52 @@
+{
+ "status": "provisional context placement; not an installed fit",
+ "rearD": {
+  "bench": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 54.4
+  },
+  "pair": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 270.0
+  },
+  "door": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 1586.9
+  },
+  "cockpit": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 765.0
+  },
+  "rearC": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 1539.8
+  }
+ },
+ "placement": {
+  "yawDegrees": -90,
+  "location": [
+   0.905,
+   1.056,
+   0.361
+  ]
+ },
+ "rearDWorldBounds": {
+  "x": [
+   0.7698783278465271,
+   0.9110000133514404
+  ],
+  "y": [
+   0.5596990585327148,
+   1.574262022972107
+  ],
+  "z": [
+   0.36501002311706543,
+   1.065237283706665
+  ]
+ },
+ "benchX": [
+  -0.718683660030365,
+  0.718683660030365
+ ],
+ "pairWorldMirrorMaxDeviationMm": 0.0015
+}

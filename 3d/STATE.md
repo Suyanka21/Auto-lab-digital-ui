@@ -23,4 +23,6 @@ The owner approved [R6-A](R6-A/README.md) for overall form, proportions and thre
 
 2026-12-07: the owner approved [R8-A](handover/R8-A-APPROVAL.md) for progression to [R8-B](R8-B/README.md), a refinement of the same rear-door master.
 
-2026-12-07: the owner approved [R8-B](handover/R8-B-APPROVAL.md) for progression to [R8-C](R8-C/README.md), localized refinements and premium materials on the same rear-door master. R8-C awaits owner visual review. Remaining door stages: R8-D, R8-E, R8-F.
+2026-12-07: the owner approved [R8-B](handover/R8-B-APPROVAL.md) for progression to [R8-C](R8-C/README.md), localized refinements and premium materials on the same rear-door master. Remaining door stages: R8-D, R8-E, R8-F.
+
+2026-12-09: the owner visually approved [R8-C](handover/R8-C-APPROVAL.md) as the premium rear-door master, with four carried-forward limitations, and authorised [R8-D](R8-D/README.md), its handed opposite rear door. R8-D awaits owner visual review. Next: R8-E (opposite front door), then R8-F (four-door validation); neither has started.

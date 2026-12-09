@@ -21,13 +21,15 @@ Preserve separate upholstery, decorative trim and starlight-lighting regions thr
 
 AUTOLAB is a **four-door**, five-seat premium SUV interior. Only one door (R4, approved benchmark) is complete. The door stage is **not complete** until all four doors are individually validated and then inspected together in the five-seat cabin.
 
-| Door | Basis | Proposed checkpoints (owner to confirm names) |
+| Door | Basis | Checkpoints |
 |---|---|---|
 | R4 front door (complete) | Approved front-door PRIMARY; frozen `15bb8cec…` | None; benchmark only |
 | Rear door, primary handing | Approved rear-door PRIMARY; alternate supports depth only | **R8-A** geometry master → **R8-B** detailed construction and refinement → **R8-C** premium materials and stitching |
-| Opposite rear door | Handed derivative of the approved R8 rear-door master, with handed geometry and switch/release placement | **R8-D** opposite rear door and rear pair validation |
-| Opposite front door | Handed derivative of approved R4, with passenger-side adaptations (single passenger switch instead of the driver cluster) | **R9-A** proposed; R4 itself remains frozen |
-| All four doors | Shared shell datums, matched cameras, both sides of the five-seat cabin | **R9-B** proposed four-door inspection before shell integration |
+| Opposite rear door | Handed derivative of the approved R8-C rear-door master, with handed geometry and switch/release placement | **R8-D** opposite rear door |
+| Opposite front door | Handed derivative of approved R4, with passenger-side adaptations (single passenger switch instead of the driver cluster) | **R8-E**; R4 itself remains frozen |
+| All four doors | Shared shell datums, matched cameras, both sides of the five-seat cabin | **R8-F** complete four-door assembly validation before shell integration |
+
+Owner naming, 2026-12-07: R8-D, R8-E and R8-F replace the earlier proposed R8-D pair validation, R9-A and R9-B. Each requires its own authorisation after R8-C approval. Cabin shell, roof and starlight headliner remain mandatory later stages governed by their approved PRIMARY references.
 
 Repository convention: one letter per owner-reviewed stage, `-refined` for a refinement pass of the same stage, a new directory for every checkpoint, and no overwrites. Each checkpoint needs separate owner authorisation.
 

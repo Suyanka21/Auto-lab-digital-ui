@@ -1,0 +1,229 @@
+{
+ "freshOpenAudit": {
+  "passed": true,
+  "failures": [],
+  "components": 36,
+  "baseVertices": 66208,
+  "evaluatedTriangles": 1208760
+ },
+ "rebuildFromSource": {
+  "passed": true,
+  "componentCagesMatchSavedMaster": true
+ },
+ "derivedFrom": {
+  "checkpoint": "R8-B",
+  "sha256": "634fc8fce9636522d716fb013f0ab244ef8ce791ccc8f44536d2ab806f872a06"
+ },
+ "deltaVsR8B": {
+  "added": 1,
+  "changedCage": 13,
+  "removed": 1,
+  "unchanged": 22
+ },
+ "primaryPacked": [
+  {
+   "bytes": 2271420,
+   "name": "AUTOLAB_SUV_REAR_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "70531b1ed2d7a7f82c7414e126f90500b0d1f1a9722e56f0341c853f4043f728"
+  }
+ ],
+ "stitching": {
+  "Armrest_upper_double_stitch_A": {
+   "hits": 177,
+   "skipped": 0
+  },
+  "Armrest_upper_double_stitch_B": {
+   "hits": 177,
+   "skipped": 0
+  },
+  "Insert_double_stitch_A": {
+   "hits": 224,
+   "skipped": 0
+  },
+  "Insert_double_stitch_B": {
+   "hits": 224,
+   "skipped": 0
+  }
+ },
+ "finishKeys": {
+  "acoustic": [
+   "Speaker / black acoustic cloth"
+  ],
+  "black_hide": [
+   "Door upper / black hide"
+  ],
+  "cognac": [
+   "Door / cognac hide"
+  ],
+  "grille": [
+   "Speaker / perforated graphite grille"
+  ],
+  "lens": [
+   "Courtesy lamp / frosted diffuser"
+  ],
+  "metal": [
+   "Door trim / satin nickel"
+  ],
+  "moulding": [
+   "Door carrier / graphite moulding"
+  ],
+  "pocket": [
+   "Pocket / flocked lining"
+  ],
+  "recess": [
+   "Cavities / door charcoal lining"
+  ],
+  "switch": [
+   "Window switch / satin elastomer"
+  ],
+  "switch_housing": [
+   "Switch housing / gloss black"
+  ],
+  "thread": [
+   "Door / tonal double stitch"
+  ],
+  "walnut": [
+   "Door / walnut along the door"
+  ]
+ },
+ "cognacTone": {
+  "Door / cognac hide": [
+   0.15,
+   0.066,
+   0.023
+  ],
+  "Door upper / black hide": [
+   0.019,
+   0.018,
+   0.018
+  ]
+ },
+ "frozenMastersUnchanged": {
+  "R4": true,
+  "R5-C-refined": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true,
+  "R8-A": true,
+  "R8-B": true
+ },
+ "matchedRig": {
+  "R8-B clay views re-rendered with R8-C review.py": "pixel-identical to the archived R8-B armrear_clay, front_clay and pocket_clay renders (bezel, handle and speaker clay views are new cameras rendered for both masters)",
+  "finish views": "exposure -1.3 for both masters; differs from archived R8-B exposure-0 renders by design"
+ },
+ "cognacCoupons": {
+  "r8c-door": {
+   "centreMeanRGB8": [
+    173.6,
+    124.3,
+    83.8
+   ],
+   "hideTone": [
+    0.15,
+    0.066,
+    0.023
+   ],
+   "source": "R8-C/R8-C-rear-door.blend"
+  },
+  "r5c-surround": {
+   "centreMeanRGB8": [
+    173.6,
+    124.3,
+    83.8
+   ],
+   "hideTone": [
+    0.15,
+    0.066,
+    0.023
+   ],
+   "source": "R5-C-refined/R5-front-seat-refined.blend"
+  },
+  "r5d-surround": {
+   "centreMeanRGB8": [
+    173.6,
+    124.3,
+    83.8
+   ],
+   "hideTone": [
+    0.15,
+    0.066,
+    0.023
+   ],
+   "source": "R5-D/R5-D-front-seat-pair.blend"
+  },
+  "r7c1-dashboard": {
+   "centreMeanRGB8": [
+    173.6,
+    124.3,
+    83.8
+   ],
+   "hideTone": [
+    0.15,
+    0.066,
+    0.023
+   ],
+   "source": "R7-C1/R7-C1-cockpit.blend"
+  },
+  "r7c1-console": {
+   "centreMeanRGB8": [
+    173.6,
+    124.3,
+    83.8
+   ],
+   "hideTone": [
+    0.15,
+    0.066,
+    0.023
+   ],
+   "source": "R7-C1/R7-C1-cockpit.blend"
+  }
+ },
+ "contextPlacement": {
+  "placement": {
+   "yawDegrees": 90,
+   "location": [
+    -0.905,
+    1.056,
+    0.361
+   ]
+  },
+  "status": "provisional context placement; not an installed fit",
+  "worldBounds": {
+   "x": [
+    -0.9110000133514404,
+    -0.7698783278465271
+   ],
+   "y": [
+    0.5596990585327148,
+    1.574262022972107
+   ],
+   "z": [
+    0.36501002311706543,
+    1.065237283706665
+   ]
+  },
+  "bench": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 54.4
+  },
+  "pair": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 270.0
+  },
+  "door": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 121.3
+  },
+  "cockpit": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 765.0
+  },
+  "benchInnerX": -0.718683660030365
+ },
+ "openIssues": [
+  "rear-door hinge, pillar, sill, glass-line and mounting datums undefined",
+  "322 mm dashboard-to-door-trim gap",
+  "66 mm front-seat mounting discrepancy",
+  "rear-bench anchorage"
+ ]
+}

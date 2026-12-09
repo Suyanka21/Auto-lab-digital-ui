@@ -1,0 +1,67 @@
+{
+ "r8c-door": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "hideTone": [
+   0.15,
+   0.066,
+   0.023
+  ],
+  "source": "R8-C/R8-C-rear-door.blend"
+ },
+ "r5c-surround": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "hideTone": [
+   0.15,
+   0.066,
+   0.023
+  ],
+  "source": "R5-C-refined/R5-front-seat-refined.blend"
+ },
+ "r5d-surround": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "hideTone": [
+   0.15,
+   0.066,
+   0.023
+  ],
+  "source": "R5-D/R5-D-front-seat-pair.blend"
+ },
+ "r7c1-dashboard": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "hideTone": [
+   0.15,
+   0.066,
+   0.023
+  ],
+  "source": "R7-C1/R7-C1-cockpit.blend"
+ },
+ "r7c1-console": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "hideTone": [
+   0.15,
+   0.066,
+   0.023
+  ],
+  "source": "R7-C1/R7-C1-cockpit.blend"
+ }
+}

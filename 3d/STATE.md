@@ -21,4 +21,6 @@ The owner approved [R6-A](R6-A/README.md) for overall form, proportions and thre
 
 2026-12-02: the owner visually approved [R7-C1](handover/R7-C1-APPROVAL.md) as the final premium cockpit master and authorised [R8-A](R8-A/README.md), the first rear-door geometry master. The interior must contain four doors; see the [roadmap](../docs/3d-roadmap/FULL_CABIN_EXPANSION_ROADMAP.md).
 
-2026-12-07: the owner approved [R8-A](handover/R8-A-APPROVAL.md) for progression to [R8-B](R8-B/README.md), a refinement of the same rear-door master. R8-B awaits owner visual review.
+2026-12-07: the owner approved [R8-A](handover/R8-A-APPROVAL.md) for progression to [R8-B](R8-B/README.md), a refinement of the same rear-door master.
+
+2026-12-07: the owner approved [R8-B](handover/R8-B-APPROVAL.md) for progression to [R8-C](R8-C/README.md), localized refinements and premium materials on the same rear-door master. R8-C awaits owner visual review. Remaining door stages: R8-D, R8-E, R8-F.

@@ -1,0 +1,1182 @@
+{
+ "geometryChanges": {
+  "Armrest_rear_support": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 1368,
+    "collection": "04 \u2022 Armrest and grip",
+    "customNormals": false,
+    "evaluatedTriangles": 83216,
+    "faces": 1278,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Primary upholstery \u2022 cognac"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 2,
+      "render_levels": 2,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.003,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 1368,
+    "collection": "04 \u2022 Armrest and grip",
+    "customNormals": false,
+    "evaluatedTriangles": 83216,
+    "faces": 1278,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door / cognac hide"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 2,
+      "render_levels": 2,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.003,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected"
+  },
+  "Armrest_upper_double_stitch_A": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 2124,
+    "collection": "08 \u2022 Stitching",
+    "customNormals": false,
+    "evaluatedTriangles": 2124,
+    "faces": 1062,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Stitching"
+    ],
+    "modifierSettings": [],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 2124,
+    "collection": "08 \u2022 Stitching",
+    "customNormals": false,
+    "evaluatedTriangles": 2124,
+    "faces": 1062,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door / tonal double stitch"
+    ],
+    "modifierSettings": [],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected"
+  },
+  "Armrest_upper_double_stitch_B": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 2124,
+    "collection": "08 \u2022 Stitching",
+    "customNormals": false,
+    "evaluatedTriangles": 2124,
+    "faces": 1062,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Stitching"
+    ],
+    "modifierSettings": [],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 2124,
+    "collection": "08 \u2022 Stitching",
+    "customNormals": false,
+    "evaluatedTriangles": 2124,
+    "faces": 1062,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door / tonal double stitch"
+    ],
+    "modifierSettings": [],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected"
+  },
+  "Continuous_grip_and_armrest_upholstery": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 6400,
+    "collection": "04 \u2022 Armrest and grip",
+    "customNormals": false,
+    "evaluatedTriangles": 51072,
+    "faces": 6370,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Primary upholstery \u2022 cognac"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 6400,
+    "collection": "04 \u2022 Armrest and grip",
+    "customNormals": false,
+    "evaluatedTriangles": 51072,
+    "faces": 6370,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door / cognac hide"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Armrest rear termination: final three sweep sections close in height and depth into a rounded end (no flat end disc or underside crease); support trailing edge sinks behind the lower panel; stitching re-projected"
+  },
+  "Integrated_speaker_shoulder": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 640,
+    "collection": "06 \u2022 Speaker",
+    "customNormals": false,
+    "evaluatedTriangles": 16384,
+    "faces": 512,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Structural plastics"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 2,
+      "render_levels": 2,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 2048,
+    "collection": "06 \u2022 Speaker",
+    "customNormals": false,
+    "evaluatedTriangles": 61440,
+    "faces": 1920,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door carrier / graphite moulding"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 2,
+      "render_levels": 2,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Speaker shoulder re-surfaced: same ring position and crown, but its foot blends tangentially into the lower panel and pocket wall instead of ending as a separate boss"
+  },
+  "Lower_door_panel": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 7350,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 116008,
+    "faces": 7152,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Structural plastics"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.003,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 7350,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 116008,
+    "faces": 7152,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door carrier / graphite moulding"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.003,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\u2248438 px), clear of the speaker; wall foot follows the panel surface"
+  },
+  "Pocket_bottle_divider": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 192,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 1532,
+    "faces": 98,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Structural plastics"
+    ],
+    "modifierSettings": [
+     {
+      "angle_limit": 0.523599,
+      "limit_method": "ANGLE",
+      "segments": 3,
+      "type": "BEVEL",
+      "width": 0.002
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 1440,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 11424,
+    "faces": 1418,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door carrier / graphite moulding"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": true,
+   "reason": "Bottle divider rebuilt as a tapered fin with a rounded top and flared base"
+  },
+  "Pocket_front_moulded_wall": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 4340,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 269584,
+    "faces": 4170,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Structural plastics"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 2,
+      "render_levels": 2,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.004,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 4340,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 269584,
+    "faces": 4170,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door carrier / graphite moulding"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 2,
+      "render_levels": 2,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.004,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\u2248438 px), clear of the speaker; wall foot follows the panel surface"
+  },
+  "Pocket_inner_skin_and_floor": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 560,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 7808,
+    "faces": 417,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Soft black recess"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.002,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 560,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 7808,
+    "faces": 417,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Pocket / flocked lining"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.002,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\u2248438 px), clear of the speaker; wall foot follows the panel surface"
+  },
+  "Pocket_open_mouth_lip": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 2880,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 22976,
+    "faces": 2866,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Structural plastics"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 2880,
+    "collection": "07 \u2022 Pocket and lower panel",
+    "customNormals": false,
+    "evaluatedTriangles": 22976,
+    "faces": 2866,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door carrier / graphite moulding"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Pocket mouth lip roll thickened from 6.8 to 9 mm diameter; leading arm moved to the PRIMARY mouth start (x\u2248438 px), clear of the speaker; wall foot follows the panel surface"
+  },
+  "Release_housing_satin_bezel": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 168,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 2016,
+    "faces": 84,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Metallic details"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.002,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 928,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 13416,
+    "faces": 749,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door trim / satin nickel"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     },
+     {
+      "offset": -1.0,
+      "thickness": 0.002,
+      "type": "SOLIDIFY",
+      "use_even_offset": false
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Release bezel and reveal rebuilt as one continuous satin trim; the reveal is a tail grown from the bezel's rear-bottom corner vertices (no overlapping step)"
+  },
+  "Release_lever_pivot_boss": {
+   "R8-B": null,
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 192,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 1532,
+    "faces": 98,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Cavities / door charcoal lining"
+    ],
+    "modifierSettings": [
+     {
+      "angle_limit": 0.523599,
+      "limit_method": "ANGLE",
+      "segments": 3,
+      "type": "BEVEL",
+      "width": 0.0016
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "added",
+   "cageChanged": false,
+   "modifiersChanged": false,
+   "reason": "Release recess rebuilt as a filleted bowl; flat lever slab replaced by a sculpted satin lever that thickens and rises toward the finger end, entering a dark pivot boss"
+  },
+  "Release_recess_walls_and_back": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 168,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 840,
+    "faces": 85,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Soft black recess"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 588,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 4200,
+    "faces": 505,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Cavities / door charcoal lining"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": false,
+   "reason": "Release recess rebuilt as a filleted bowl; flat lever slab replaced by a sculpted satin lever that thickens and rises toward the finger end, entering a dark pivot boss"
+  },
+  "Sculpted_release_lever": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 192,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 1532,
+    "faces": 98,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Metallic details"
+    ],
+    "modifierSettings": [
+     {
+      "angle_limit": 0.523599,
+      "limit_method": "ANGLE",
+      "segments": 3,
+      "type": "BEVEL",
+      "width": 0.0022
+     },
+     {
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": {
+    "allFacesSmooth": true,
+    "baseVertices": 2640,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 21024,
+    "faces": 2618,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "Door trim / satin nickel"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "action": "replaced",
+   "cageChanged": true,
+   "modifiersChanged": true,
+   "reason": "Release recess rebuilt as a filleted bowl; flat lever slab replaced by a sculpted satin lever that thickens and rises toward the finger end, entering a dark pivot boss"
+  },
+  "Thin_decorative_reveal": {
+   "R8-B": {
+    "allFacesSmooth": true,
+    "baseVertices": 1680,
+    "collection": "02 \u2022 Upper cap and trim",
+    "customNormals": false,
+    "evaluatedTriangles": 13392,
+    "faces": 1670,
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "materials": [
+     "R8A \u2022 Metallic details"
+    ],
+    "modifierSettings": [
+     {
+      "levels": 1,
+      "render_levels": 1,
+      "type": "SUBSURF"
+     }
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sharpEdges": 0
+   },
+   "R8-C": null,
+   "action": "removed",
+   "cageChanged": false,
+   "modifiersChanged": false,
+   "reason": "merged into Release_housing_satin_bezel as a continuous tail"
+  }
+ },
+ "geometryUnchanged": [
+  {
+   "materialR8B": [
+    "R8A \u2022 Soft black recess"
+   ],
+   "materialR8C": [
+    "Speaker / black acoustic cloth"
+   ],
+   "object": "Acoustic_backing"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Courtesy lens"
+   ],
+   "materialR8C": [
+    "Courtesy lamp / frosted diffuser"
+   ],
+   "object": "Courtesy_lamp_lens"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Soft black recess"
+   ],
+   "materialR8C": [
+    "Cavities / door charcoal lining"
+   ],
+   "object": "Courtesy_lamp_recess"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Stitching"
+   ],
+   "materialR8C": [
+    "Door / tonal double stitch"
+   ],
+   "object": "Insert_double_stitch_A"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Stitching"
+   ],
+   "materialR8C": [
+    "Door / tonal double stitch"
+   ],
+   "object": "Insert_double_stitch_B"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Primary upholstery \u2022 cognac"
+   ],
+   "materialR8C": [
+    "Door / cognac hide"
+   ],
+   "object": "Insert_top_rolled_seam"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Secondary upholstery \u2022 black"
+   ],
+   "materialR8C": [
+    "Door upper / black hide"
+   ],
+   "object": "Integrated_fascia_base"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Structural plastics"
+   ],
+   "materialR8C": [
+    "Door carrier / graphite moulding"
+   ],
+   "object": "Leading_side_sculpted_molding"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Soft black recess"
+   ],
+   "materialR8C": [
+    "Switch housing / gloss black"
+   ],
+   "object": "Passenger_switch_tray"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Switchgear"
+   ],
+   "materialR8C": [
+    "Window switch / satin elastomer"
+   ],
+   "object": "Passenger_window_switch"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Metallic details"
+   ],
+   "materialR8C": [
+    "Door trim / satin nickel"
+   ],
+   "object": "Passenger_window_switch_mark"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Structural plastics"
+   ],
+   "materialR8C": [
+    "Door carrier / graphite moulding"
+   ],
+   "object": "Rear_edge_flange"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Primary upholstery \u2022 cognac"
+   ],
+   "materialR8C": [
+    "Door / cognac hide"
+   ],
+   "object": "Sculpted_upholstery_insert"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Speaker treatment"
+   ],
+   "materialR8C": [
+    "Speaker / perforated graphite grille"
+   ],
+   "object": "Speaker_perforated_screen"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Metallic details"
+   ],
+   "materialR8C": [
+    "Door trim / satin nickel"
+   ],
+   "object": "Speaker_satin_ring"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Soft black recess"
+   ],
+   "materialR8C": [
+    "Cavities / door charcoal lining"
+   ],
+   "object": "Speaker_seal"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Structural plastics"
+   ],
+   "materialR8C": [
+    "Door carrier / graphite moulding"
+   ],
+   "object": "Structural_carrier"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Primary upholstery \u2022 cognac"
+   ],
+   "materialR8C": [
+    "Door / cognac hide"
+   ],
+   "object": "Supported_under_grip_return"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Secondary upholstery \u2022 black"
+   ],
+   "materialR8C": [
+    "Door upper / black hide"
+   ],
+   "object": "Upper_cap_lower_welt"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Secondary upholstery \u2022 black"
+   ],
+   "materialR8C": [
+    "Door upper / black hide"
+   ],
+   "object": "Upper_padded_cap"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Decorative trim \u2022 walnut placeholder"
+   ],
+   "materialR8C": [
+    "Door / walnut along the door"
+   ],
+   "object": "Walnut_decorative_insert"
+  },
+  {
+   "materialR8B": [
+    "R8A \u2022 Structural plastics"
+   ],
+   "materialR8C": [
+    "Door carrier / graphite moulding"
+   ],
+   "object": "Wheel_arch_edge_return"
+  }
+ ],
+ "materialsReplaced": "every R8-B zoning placeholder material is replaced by an R8-C finish; see MATERIALS.md and audit.json finishKeys",
+ "source": {
+  "checkpoint": "R8-B",
+  "sha256": "634fc8fce9636522d716fb013f0ab244ef8ce791ccc8f44536d2ab806f872a06"
+ },
+ "totals": {
+  "baseVertices": {
+   "R8-B": 61412,
+   "R8-C": 66208
+  },
+  "components": {
+   "R8-B": 36,
+   "R8-C": 36
+  },
+  "evaluatedTriangles": {
+   "R8-B": 1131420,
+   "R8-C": 1208760
+  },
+  "faces": {
+   "R8-B": 54346,
+   "R8-C": 59107
+  }
+ }
+}

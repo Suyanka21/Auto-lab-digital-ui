@@ -25,4 +25,6 @@ The owner approved [R6-A](R6-A/README.md) for overall form, proportions and thre
 
 2026-12-07: the owner approved [R8-B](handover/R8-B-APPROVAL.md) for progression to [R8-C](R8-C/README.md), localized refinements and premium materials on the same rear-door master. Remaining door stages: R8-D, R8-E, R8-F.
 
-2026-12-09: the owner visually approved [R8-C](handover/R8-C-APPROVAL.md) as the premium rear-door master, with four carried-forward limitations, and authorised [R8-D](R8-D/README.md), its handed opposite rear door. R8-D awaits owner visual review. Next: R8-E (opposite front door), then R8-F (four-door validation); neither has started.
+2026-12-09: the owner visually approved [R8-C](handover/R8-C-APPROVAL.md) as the premium rear-door master, with four carried-forward limitations, and authorised [R8-D](R8-D/README.md), its handed opposite rear door. R8-D was published for owner visual review.
+
+2026-12-14: the owner visually approved [R8-D](handover/R8-D-APPROVAL.md) as the opposite rear-door master and authorised [R8-E](R8-E/README.md), the handed opposite front door derived from R4. The owner then decided the switchgear ([decision](handover/R8-E-SWITCHGEAR-DECISION.md)): R8-E (+X, driver) keeps the mirrored four-switch cluster and memory buttons; R4's same cluster on the −X passenger door is a recorded mismatch for a separate passenger-side derivative in R8-F. R8-E was published for owner visual review. Next: R8-F, not started.

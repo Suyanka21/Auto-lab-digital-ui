@@ -1,0 +1,102 @@
+{
+ "armrest": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 1.022,
+  "p99Levels": 6,
+  "max8x8BlockMeanLevels": 7.16,
+  "pixelsOver24Levels": 0.0032
+ },
+ "front-reference": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 0.605,
+  "p99Levels": 5,
+  "max8x8BlockMeanLevels": 20.62,
+  "pixelsOver24Levels": 0.0093
+ },
+ "front-reference_clay": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 0.501,
+  "p99Levels": 4,
+  "max8x8BlockMeanLevels": 19.17,
+  "pixelsOver24Levels": 0.002
+ },
+ "handle-release-closeup": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 1.012,
+  "p99Levels": 7,
+  "max8x8BlockMeanLevels": 8.17,
+  "pixelsOver24Levels": 0.0121
+ },
+ "pocket-speaker-closeup": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 0.897,
+  "p99Levels": 6,
+  "max8x8BlockMeanLevels": 8.17,
+  "pixelsOver24Levels": 0.0106
+ },
+ "realistic-material": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 0.654,
+  "p99Levels": 5,
+  "max8x8BlockMeanLevels": 8.86,
+  "pixelsOver24Levels": 0.0085
+ },
+ "release-trim-closeup": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 0.883,
+  "p99Levels": 6,
+  "max8x8BlockMeanLevels": 8.61,
+  "pixelsOver24Levels": 0.0109
+ },
+ "switch": {
+  "size": [
+   1400,
+   900
+  ],
+  "meanAbsLevels": 0.962,
+  "p99Levels": 5,
+  "max8x8BlockMeanLevels": 5.92,
+  "pixelsOver24Levels": 0.0026
+ },
+ "three-quarter": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 0.625,
+  "p99Levels": 5,
+  "max8x8BlockMeanLevels": 9.39,
+  "pixelsOver24Levels": 0.0042
+ },
+ "three-quarter_clay": {
+  "size": [
+   1440,
+   1000
+  ],
+  "meanAbsLevels": 0.551,
+  "p99Levels": 4,
+  "max8x8BlockMeanLevels": 5.19,
+  "pixelsOver24Levels": 0.0006
+ }
+}

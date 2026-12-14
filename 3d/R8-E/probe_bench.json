@@ -1,0 +1,27 @@
+{
+ "neighbour": "bench",
+ "placement": {
+  "yawDegrees": -90,
+  "location": [
+   0.848,
+   -0.117,
+   0.19
+  ]
+ },
+ "intersectingFacePairs": 0,
+ "minVertexToSurfaceMm": 432.1,
+ "frontEWorldBounds": {
+  "x": [
+   0.676792562007904,
+   0.8540000319480896
+  ],
+  "y": [
+   -0.7085851430892944,
+   0.46084487438201904
+  ],
+  "z": [
+   0.19358156621456146,
+   1.0660386085510254
+  ]
+ }
+}

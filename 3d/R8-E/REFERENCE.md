@@ -1,0 +1,13 @@
+# R8-E · reference and handing record
+
+**Design authority:** the FRONT DOOR [PRIMARY](../../AUTOLAB_INTERIOR_3D_REFERENCE_PACK/01_FRONT_DOOR_PANELS/PRIMARY/AUTOLAB_SUV_FRONT_DOOR_PANEL_PRIMARY_01.jpg) (SHA-256 `3b7e1262…8bc5`, packed into the master) that governed R4. R8-E is R4's opposite hand, so it is compared with the PRIMARY flipped horizontally. The front-door alternate was not needed: R8-E adds no new depth or hidden construction. No new research, replacement reference, Lexus image, logo or emblem was used.
+
+**Geometry and craftsmanship authority:** the approved R4 refined master, `workspace/working_models/R4-front-door-refined.blend` (SHA-256 `15bb8cec…5e2`), opened read-only and never saved.
+
+**Transformation.** `build.py` reflects every R4 object in the master's local X axis (the door's front/rear direction). Local −Y remains the trim face and +Z remains up; the front edge changes side. For meshes the reflection is applied to mesh data, then `flip_normals` reverses each face's winding together with its corner UVs, so the reflected faces point to the cabin again and every Solidify, Bevel, Weighted Normal and Subdivision modifier keeps R4's settings. Empties, the seven R4 review cameras, the review lights and the ground are reflected with conjugated transforms (`M·W·M`, a proper rotation), so every R4 review view has an exact mirror. No vertex, modifier, material, region or stitch was edited individually.
+
+**Handed details.** The speaker, storage pocket, grab handle, armrest, release lever and bezel, walnut insert, courtesy lamp and switch tray follow the reflection as a mirrored pair would. The finishes are UV-mapped, so the walnut figure and leather pebbling on R8-E are an exact mirror image (book-matched) of R4's; the walnut grain still runs along the door.
+
+**Switchgear.** R4 carries the driver equipment from the PRIMARY: a tray of four window switches (`Window_switch_1…4` with satin marks) and three memory buttons in a recess beside the release. They carry no legend or arrow, so their reflection reads correctly. R8-E is the driver's door (+X), so, as the owner approved on 2026-12-14, it keeps all of them unchanged in mirror image. R4's same cluster on the passenger door is a recorded functional mismatch for R8-F; see [MODIFICATIONS.md](MODIFICATIONS.md).
+
+**Placement.** Context only: yaw −90° at `(+0.848, −0.117, 0.190)` m, the reflection in world X of R4's yaw 90° at `(−0.848, −0.117, 0.190)` m (+X is the driver side). Seats, bench, cockpit, R4, R8-C and R8-D keep their frozen transforms. This is not an installed fit: there is no A/B pillar, sill, hinge line, glass line or shell datum.

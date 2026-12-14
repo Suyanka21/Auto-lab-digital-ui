@@ -1,0 +1,498 @@
+{
+ "checkpoint": "R8-E",
+ "status": "owner visual review pending",
+ "derivedFrom": {
+  "checkpoint": "R4-front-door-refined",
+  "sha256": "15bb8cecfdc0fff9d011bb159792a2076d24bfa67318a4f9198f992b64ec85e2",
+  "operation": "reflect local X (diag -1,1,1) for every object; flip_normals per mesh; transforms conjugated"
+ },
+ "freshOpen": {
+  "passed": true,
+  "failures": []
+ },
+ "rebuild": {
+  "passed": true,
+  "failures": [],
+  "identicalToSavedMaster": true
+ },
+ "counts": {
+  "components": 48,
+  "empties": 8,
+  "baseVertices": 50916,
+  "evaluatedTriangles": 719424
+ },
+ "worst": {
+  "baseMm": 0,
+  "evalMm": 0.002657,
+  "faceNormalDot": 0.999757,
+  "vertexNormalDot": 0.984648
+ },
+ "reviewRigReflected": true,
+ "normals": {
+  "Memory_button_1": {
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 2,
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 0.9988
+   }
+  },
+  "Memory_button_2": {
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 2,
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 0.9846
+   }
+  },
+  "Sculpted_release_lever": {
+   "sliverFaces": {
+    "areaMm2": 0.0278,
+    "belowDot0999": 0,
+    "count": 5,
+    "minDot": 0.9999
+   },
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 1,
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 6350,
+    "stableMinDot": 0.9969
+   }
+  }
+ },
+ "materialGraphsIdenticalToR4": true,
+ "materials": [
+  "R4_MASTER_Black_Padded_Leather",
+  "R4_MASTER_Cognac_Padded_Leather",
+  "R4_MASTER_Cognac_Thread",
+  "R4_MASTER_Courtesy_Diffuser",
+  "R4_MASTER_Perforated_Speaker_Metal",
+  "R4_MASTER_Satin_Aluminium",
+  "R4_MASTER_Soft_Black_Recess",
+  "R4_MASTER_Studio_Background",
+  "R4_MASTER_Textured_Structural_Plastic",
+  "R4_MASTER_Walnut_Trim"
+ ],
+ "packedReferences": [
+  {
+   "bytes": 2205797,
+   "name": "AUTOLAB_SUV_FRONT_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "3b7e1262e0e91150a48c7baa8acecc217d70f52de2249b5336b48ea488cb8bc5"
+  }
+ ],
+ "frozenMasters": {
+  "R4": true,
+  "R5-C-refined": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true,
+  "R8-A": true,
+  "R8-B": true,
+  "R8-C": true,
+  "R8-D": true
+ },
+ "switchgear": {
+  "R8E": {
+   "Driver_switch_tray": [
+    0.0832,
+    -0.099,
+    0.4398
+   ],
+   "Memory_button_1": [
+    0.3285,
+    -0.0485,
+    0.6862
+   ],
+   "Memory_button_2": [
+    0.3212,
+    -0.0485,
+    0.6731
+   ],
+   "Memory_button_3": [
+    0.3139,
+    -0.0485,
+    0.6599
+   ],
+   "Memory_control_recess": [
+    0.3066,
+    -0.045,
+    0.6709
+   ],
+   "Pocket_open_mouth_lip": [
+    0.0664,
+    -0.1281,
+    0.1778
+   ],
+   "Sculpted_release_lever": [
+    0.1455,
+    -0.0447,
+    0.6541
+   ],
+   "Speaker_satin_ring": [
+    0.4186,
+    -0.076,
+    0.165
+   ],
+   "Switch_deck": [
+    0.1038,
+    -0.0862,
+    0.4389
+   ],
+   "Window_switch_1": [
+    0.146,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_2": [
+    0.1124,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_3": [
+    0.0788,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_4": [
+    0.0453,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_mark_1": [
+    0.146,
+    -0.11,
+    0.4438
+   ],
+   "Window_switch_mark_2": [
+    0.1124,
+    -0.11,
+    0.4438
+   ],
+   "Window_switch_mark_3": [
+    0.0788,
+    -0.11,
+    0.4438
+   ],
+   "Window_switch_mark_4": [
+    0.0453,
+    -0.11,
+    0.4438
+   ]
+  },
+  "R4": {
+   "Driver_switch_tray": [
+    -0.0832,
+    -0.099,
+    0.4398
+   ],
+   "Memory_button_1": [
+    -0.3285,
+    -0.0485,
+    0.6862
+   ],
+   "Memory_button_2": [
+    -0.3212,
+    -0.0485,
+    0.6731
+   ],
+   "Memory_button_3": [
+    -0.3139,
+    -0.0485,
+    0.6599
+   ],
+   "Memory_control_recess": [
+    -0.3066,
+    -0.045,
+    0.6709
+   ],
+   "Pocket_open_mouth_lip": [
+    -0.0664,
+    -0.1281,
+    0.1778
+   ],
+   "Sculpted_release_lever": [
+    -0.1455,
+    -0.0447,
+    0.6541
+   ],
+   "Speaker_satin_ring": [
+    -0.4186,
+    -0.076,
+    0.165
+   ],
+   "Switch_deck": [
+    -0.1038,
+    -0.0862,
+    0.4389
+   ],
+   "Window_switch_1": [
+    -0.146,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_2": [
+    -0.1124,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_3": [
+    -0.0788,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_4": [
+    -0.0453,
+    -0.106,
+    0.442
+   ],
+   "Window_switch_mark_1": [
+    -0.146,
+    -0.11,
+    0.4438
+   ],
+   "Window_switch_mark_2": [
+    -0.1124,
+    -0.11,
+    0.4438
+   ],
+   "Window_switch_mark_3": [
+    -0.0788,
+    -0.11,
+    0.4438
+   ],
+   "Window_switch_mark_4": [
+    -0.0453,
+    -0.11,
+    0.4438
+   ]
+  }
+ },
+ "mirrorRenders": {
+  "armrest": {
+   "size": [
+    1400,
+    900
+   ],
+   "meanAbsLevels": 1.022,
+   "p99Levels": 6,
+   "max8x8BlockMeanLevels": 7.16,
+   "pixelsOver24Levels": 0.0032
+  },
+  "front-reference": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 0.605,
+   "p99Levels": 5,
+   "max8x8BlockMeanLevels": 20.62,
+   "pixelsOver24Levels": 0.0093
+  },
+  "front-reference_clay": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 0.501,
+   "p99Levels": 4,
+   "max8x8BlockMeanLevels": 19.17,
+   "pixelsOver24Levels": 0.002
+  },
+  "handle-release-closeup": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 1.012,
+   "p99Levels": 7,
+   "max8x8BlockMeanLevels": 8.17,
+   "pixelsOver24Levels": 0.0121
+  },
+  "pocket-speaker-closeup": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 0.897,
+   "p99Levels": 6,
+   "max8x8BlockMeanLevels": 8.17,
+   "pixelsOver24Levels": 0.0106
+  },
+  "realistic-material": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 0.654,
+   "p99Levels": 5,
+   "max8x8BlockMeanLevels": 8.86,
+   "pixelsOver24Levels": 0.0085
+  },
+  "release-trim-closeup": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 0.883,
+   "p99Levels": 6,
+   "max8x8BlockMeanLevels": 8.61,
+   "pixelsOver24Levels": 0.0109
+  },
+  "switch": {
+   "size": [
+    1400,
+    900
+   ],
+   "meanAbsLevels": 0.962,
+   "p99Levels": 5,
+   "max8x8BlockMeanLevels": 5.92,
+   "pixelsOver24Levels": 0.0026
+  },
+  "three-quarter": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 0.625,
+   "p99Levels": 5,
+   "max8x8BlockMeanLevels": 9.39,
+   "pixelsOver24Levels": 0.0042
+  },
+  "three-quarter_clay": {
+   "size": [
+    1440,
+    1000
+   ],
+   "meanAbsLevels": 0.551,
+   "p99Levels": 4,
+   "max8x8BlockMeanLevels": 5.19,
+   "pixelsOver24Levels": 0.0006
+  }
+ },
+ "context": {
+  "status": "provisional context placement; not an installed fit",
+  "frontE": {
+   "pair": {
+    "intersectingFacePairs": 16,
+    "minVertexToSurfaceMm": 0.5
+   },
+   "bench": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 432.1
+   },
+   "door": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 1353.6
+   },
+   "cockpit": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 32.4
+   },
+   "rearC": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 1587.3
+   },
+   "rearD": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 121.3
+   }
+  },
+  "placement": {
+   "yawDegrees": -90,
+   "location": [
+    0.848,
+    -0.117,
+    0.19
+   ]
+  },
+  "frontEWorldBounds": {
+   "x": [
+    0.676792562007904,
+    0.8540000319480896
+   ],
+   "y": [
+    -0.7085851430892944,
+    0.46084487438201904
+   ],
+   "z": [
+    0.19358156621456146,
+    1.0660386085510254
+   ]
+  },
+  "pairWorldBounds": {
+   "x": [
+    -0.706960916519165,
+    0.706960916519165
+   ],
+   "y": [
+    -0.32100000977516174,
+    0.5014298558235168
+   ],
+   "z": [
+    0.24400000274181366,
+    1.3049397468566895
+   ]
+  },
+  "pairWorldMirrorMaxDeviationMm": 0.0008,
+  "doorWorldBounds": {
+   "x": [
+    -0.8540000319480896,
+    -0.676792562007904
+   ],
+   "y": [
+    -0.7085851430892944,
+    0.4608449339866638
+   ],
+   "z": [
+    0.19358156621456146,
+    1.0660384893417358
+   ]
+  },
+  "cockpitWorldBounds": {
+   "x": [
+    -0.7698797583580017,
+    0.7698797583580017
+   ],
+   "y": [
+    -0.9751196503639221,
+    0.4073638617992401
+   ],
+   "z": [
+    0.2802879214286804,
+    1.1168651580810547
+   ]
+  },
+  "rearDWorldBounds": {
+   "x": [
+    0.7698783278465271,
+    0.9110000133514404
+   ],
+   "y": [
+    0.5596990585327148,
+    1.574262022972107
+   ],
+   "z": [
+    0.36501002311706543,
+    1.065237283706665
+   ]
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "status": "provisional context placement; not an installed fit",
+ "frontE": {
+  "pair": {
+   "intersectingFacePairs": 16,
+   "minVertexToSurfaceMm": 0.5
+  },
+  "bench": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 432.1
+  },
+  "door": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 1353.6
+  },
+  "cockpit": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 32.4
+  },
+  "rearC": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 1587.3
+  },
+  "rearD": {
+   "intersectingFacePairs": 0,
+   "minVertexToSurfaceMm": 121.3
+  }
+ },
+ "placement": {
+  "yawDegrees": -90,
+  "location": [
+   0.848,
+   -0.117,
+   0.19
+  ]
+ },
+ "frontEWorldBounds": {
+  "x": [
+   0.676792562007904,
+   0.8540000319480896
+  ],
+  "y": [
+   -0.7085851430892944,
+   0.46084487438201904
+  ],
+  "z": [
+   0.19358156621456146,
+   1.0660386085510254
+  ]
+ },
+ "pairWorldBounds": {
+  "x": [
+   -0.706960916519165,
+   0.706960916519165
+  ],
+  "y": [
+   -0.32100000977516174,
+   0.5014298558235168
+  ],
+  "z": [
+   0.24400000274181366,
+   1.3049397468566895
+  ]
+ },
+ "pairWorldMirrorMaxDeviationMm": 0.0008,
+ "doorWorldBounds": {
+  "x": [
+   -0.8540000319480896,
+   -0.676792562007904
+  ],
+  "y": [
+   -0.7085851430892944,
+   0.4608449339866638
+  ],
+  "z": [
+   0.19358156621456146,
+   1.0660384893417358
+  ]
+ },
+ "cockpitWorldBounds": {
+  "x": [
+   -0.7698797583580017,
+   0.7698797583580017
+  ],
+  "y": [
+   -0.9751196503639221,
+   0.4073638617992401
+  ],
+  "z": [
+   0.2802879214286804,
+   1.1168651580810547
+  ]
+ },
+ "rearDWorldBounds": {
+  "x": [
+   0.7698783278465271,
+   0.9110000133514404
+  ],
+  "y": [
+   0.5596990585327148,
+   1.574262022972107
+  ],
+  "z": [
+   0.36501002311706543,
+   1.065237283706665
+  ]
+ }
+}

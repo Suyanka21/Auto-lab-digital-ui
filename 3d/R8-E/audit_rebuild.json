@@ -1,0 +1,2658 @@
+{
+ "baseVertices": 50916,
+ "blender": "5.2.2 LTS",
+ "components": 48,
+ "componentsDetail": {
+  "Acoustic_backing": {
+   "baseVertices": 1537,
+   "customNormals": false,
+   "evaluatedTriangles": 2944,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1536,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 1537,
+    "stableMinDot": 1.0
+   }
+  },
+  "Armrest_front_join": {
+   "baseVertices": 144,
+   "customNormals": false,
+   "evaluatedTriangles": 1128,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 140,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 9.1e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 566,
+    "stableMinDot": 1.0
+   }
+  },
+  "Armrest_rear_support": {
+   "baseVertices": 522,
+   "customNormals": false,
+   "evaluatedTriangles": 7816,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 456,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000193,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3910,
+    "stableMinDot": 1.0
+   }
+  },
+  "Armrest_upper_double_stitch_A": {
+   "baseVertices": 2676,
+   "customNormals": false,
+   "evaluatedTriangles": 2676,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1338,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 2676,
+    "stableMinDot": 1.0
+   }
+  },
+  "Armrest_upper_double_stitch_B": {
+   "baseVertices": 2676,
+   "customNormals": false,
+   "evaluatedTriangles": 2676,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1338,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 2676,
+    "stableMinDot": 1.0
+   }
+  },
+  "Continuous_grip_and_armrest_upholstery": {
+   "baseVertices": 3552,
+   "customNormals": false,
+   "evaluatedTriangles": 28320,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 3530,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000123,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 14162,
+    "stableMinDot": 1.0
+   }
+  },
+  "Courtesy_lamp_lens": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Courtesy_Diffuser"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 4e-06,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0015,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Courtesy_Diffuser"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Courtesy_lamp_recess": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 1.1e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.002,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Driver_switch_tray": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 1.5e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 0.999999,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.004,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Insert_double_stitch_A": {
+   "baseVertices": 3060,
+   "customNormals": false,
+   "evaluatedTriangles": 3060,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1530,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3060,
+    "stableMinDot": 1.0
+   }
+  },
+  "Insert_double_stitch_B": {
+   "baseVertices": 3060,
+   "customNormals": false,
+   "evaluatedTriangles": 3060,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1530,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "R4_MASTER_Cognac_Thread"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3060,
+    "stableMinDot": 1.0
+   }
+  },
+  "Insert_top_rolled_seam": {
+   "baseVertices": 1800,
+   "customNormals": false,
+   "evaluatedTriangles": 14360,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1792,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000179,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 7182,
+    "stableMinDot": 1.0
+   }
+  },
+  "Integrated_fascia_base": {
+   "baseVertices": 1200,
+   "customNormals": false,
+   "evaluatedTriangles": 18440,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1106,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Black_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000179,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Black_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 9222,
+    "stableMinDot": 1.0
+   }
+  },
+  "Integrated_speaker_shoulder": {
+   "baseVertices": 960,
+   "customNormals": false,
+   "evaluatedTriangles": 6400,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 800,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000123,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3520,
+    "stableMinDot": 1.0
+   }
+  },
+  "Leading_side_sculpted_molding": {
+   "baseVertices": 1368,
+   "customNormals": false,
+   "evaluatedTriangles": 21160,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1278,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000412,
+   "minFaceNormalDot": 0.999998,
+   "minVertexNormalDot": 0.999995,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 10582,
+    "stableMinDot": 1.0
+   }
+  },
+  "Memory_button_1": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 0.998767,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0008,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 2,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 0.9988
+   }
+  },
+  "Memory_button_2": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 4e-06,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 0.984648,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0008,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 2,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 0.9846
+   }
+  },
+  "Memory_button_3": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.0008,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Memory_control_recess": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.001503,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_Leading_end_wall": {
+   "baseVertices": 72,
+   "customNormals": false,
+   "evaluatedTriangles": 848,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 35,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000189,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 426,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_Trailing_end_wall": {
+   "baseVertices": 1122,
+   "customNormals": false,
+   "evaluatedTriangles": 17288,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1040,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.00011,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.004,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 8646,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_front_moulded_wall": {
+   "baseVertices": 2610,
+   "customNormals": false,
+   "evaluatedTriangles": 40808,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 2492,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.002657,
+   "minFaceNormalDot": 0.999757,
+   "minVertexNormalDot": 0.999897,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 20406,
+    "stableMinDot": 0.9999
+   }
+  },
+  "Pocket_inner_floor_and_front_return": {
+   "baseVertices": 120,
+   "customNormals": false,
+   "evaluatedTriangles": 1424,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 59,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 8.7e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 714,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_interior_back": {
+   "baseVertices": 780,
+   "customNormals": false,
+   "evaluatedTriangles": 11896,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 708,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 8.9e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 5950,
+    "stableMinDot": 1.0
+   }
+  },
+  "Pocket_open_mouth_lip": {
+   "baseVertices": 1200,
+   "customNormals": false,
+   "evaluatedTriangles": 9552,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1190,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 8.5e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 4778,
+    "stableMinDot": 1.0
+   }
+  },
+  "REF_Grip_to_armrest": {},
+  "REF_Grip_upper_attachment": {},
+  "REF_Lower_rear_corner": {},
+  "REF_Pocket_lip_low": {},
+  "REF_Release_centre": {},
+  "REF_Speaker_centre": {},
+  "REF_Top_front": {},
+  "REF_Top_rear": {},
+  "Release_housing_satin_bezel": {
+   "baseVertices": 480,
+   "customNormals": false,
+   "evaluatedTriangles": 6720,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 360,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.001323,
+   "minFaceNormalDot": 0.999994,
+   "minVertexNormalDot": 0.999992,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.0015,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0154,
+    "belowDot0999": 0,
+    "count": 2,
+    "minDot": 1.0
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3360,
+    "stableMinDot": 1.0
+   }
+  },
+  "Release_recess_walls_and_back": {
+   "baseVertices": 240,
+   "customNormals": false,
+   "evaluatedTriangles": 1200,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 121,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000418,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 0.999717,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 721,
+    "stableMinDot": 0.9997
+   }
+  },
+  "Sculpted_release_lever": {
+   "baseVertices": 832,
+   "customNormals": false,
+   "evaluatedTriangles": 12696,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 756,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.001247,
+   "minFaceNormalDot": 0.999971,
+   "minVertexNormalDot": 0.996912,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.005,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0278,
+    "belowDot0999": 0,
+    "count": 5,
+    "minDot": 0.9999
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 1,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 6350,
+    "stableMinDot": 0.9969
+   }
+  },
+  "Sculpted_upholstery_insert": {
+   "baseVertices": 2800,
+   "customNormals": false,
+   "evaluatedTriangles": 172656,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 2664,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000627,
+   "minFaceNormalDot": 0.999999,
+   "minVertexNormalDot": 0.99958,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.2712,
+    "belowDot0999": 0,
+    "count": 54,
+    "minDot": 0.9993
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 86330,
+    "stableMinDot": 0.9996
+   }
+  },
+  "Speaker_perforated_screen": {
+   "baseVertices": 1537,
+   "customNormals": false,
+   "evaluatedTriangles": 2944,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1536,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Perforated_Speaker_Metal"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [],
+   "regions": [
+    "R4_MASTER_Perforated_Speaker_Metal"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 1537,
+    "stableMinDot": 1.0
+   }
+  },
+  "Speaker_satin_ring": {
+   "baseVertices": 3072,
+   "customNormals": false,
+   "evaluatedTriangles": 24528,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 3062,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000123,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 12266,
+    "stableMinDot": 1.0
+   }
+  },
+  "Speaker_seal": {
+   "baseVertices": 3072,
+   "customNormals": false,
+   "evaluatedTriangles": 24528,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 3062,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000123,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 12266,
+    "stableMinDot": 1.0
+   }
+  },
+  "Structural_carrier": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1852,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000169,
+   "minFaceNormalDot": 0.999999,
+   "minVertexNormalDot": 0.999998,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.006,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 928,
+    "stableMinDot": 1.0
+   }
+  },
+  "Supported_under_grip_return": {
+   "baseVertices": 792,
+   "customNormals": false,
+   "evaluatedTriangles": 12008,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 710,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000289,
+   "minFaceNormalDot": 0.999999,
+   "minVertexNormalDot": 0.999925,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.005,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0365,
+    "belowDot0999": 0,
+    "count": 6,
+    "minDot": 1.0
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 6006,
+    "stableMinDot": 1.0
+   }
+  },
+  "Switch_deck": {
+   "baseVertices": 528,
+   "customNormals": false,
+   "evaluatedTriangles": 7976,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 470,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000102,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Cognac_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3990,
+    "stableMinDot": 1.0
+   }
+  },
+  "Thin_decorative_reveal": {
+   "baseVertices": 1400,
+   "customNormals": false,
+   "evaluatedTriangles": 11160,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1392,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000181,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 5582,
+    "stableMinDot": 1.0
+   }
+  },
+  "Upper_padded_roll": {
+   "baseVertices": 2016,
+   "customNormals": false,
+   "evaluatedTriangles": 134512,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1900,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Black_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000358,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ],
+    [
+     "BEVEL",
+     "Refined terminal edge radius",
+     0.0016,
+     3
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Black_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 67258,
+    "stableMinDot": 1.0
+   }
+  },
+  "Upper_roll_lower_welt": {
+   "baseVertices": 800,
+   "customNormals": false,
+   "evaluatedTriangles": 6368,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 794,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Black_Padded_Leather"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000179,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Black_Padded_Leather"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 3186,
+    "stableMinDot": 1.0
+   }
+  },
+  "Walnut_decorative_insert": {
+   "baseVertices": 1320,
+   "customNormals": false,
+   "evaluatedTriangles": 79568,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1218,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Walnut_Trim"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000328,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     2,
+     2
+    ],
+    [
+     "SOLIDIFY",
+     "Real component wall thickness",
+     0.003,
+     -1.0
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Walnut_Trim"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 39786,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_1": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.0,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_2": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 3.3e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_3": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 3.3e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_4": {
+   "baseVertices": 192,
+   "customNormals": false,
+   "evaluatedTriangles": 1532,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 98,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 6.1e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 768,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_mark_1": {
+   "baseVertices": 16,
+   "customNormals": false,
+   "evaluatedTriangles": 112,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 14,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 6.2e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 58,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_mark_2": {
+   "baseVertices": 16,
+   "customNormals": false,
+   "evaluatedTriangles": 112,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 14,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 6.1e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 58,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_mark_3": {
+   "baseVertices": 16,
+   "customNormals": false,
+   "evaluatedTriangles": 112,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 14,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 6.1e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 58,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_switch_mark_4": {
+   "baseVertices": 16,
+   "customNormals": false,
+   "evaluatedTriangles": 112,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 14,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 6e-05,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 58,
+    "stableMinDot": 1.0
+   }
+  },
+  "Window_weatherseal": {
+   "baseVertices": 1200,
+   "customNormals": false,
+   "evaluatedTriangles": 9552,
+   "faceCornerUVsAndMaterialIndexPreserved": true,
+   "faces": 1190,
+   "finishes": [
+    "DATA"
+   ],
+   "finite": true,
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "maxBaseDeviationMm": 0.0,
+   "maxEvaluatedDeviationMm": 0.000246,
+   "minFaceNormalDot": 1.0,
+   "minVertexNormalDot": 1.0,
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "regions": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "sliverFaces": {
+    "areaMm2": 0.0,
+    "belowDot0999": 0,
+    "count": 0,
+    "minDot": null
+   },
+   "smoothShaded": true,
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "vertexNormals": {
+    "below09": 0,
+    "below0999": 0,
+    "below09Locations": [],
+    "below09MaxAdjacentFaceMm2": null,
+    "below09OnFacesOver01mm2": 0,
+    "of": 4778,
+    "stableMinDot": 1.0
+   }
+  }
+ },
+ "empties": 8,
+ "evaluatedTriangles": 719424,
+ "failures": [],
+ "frozenMasters": {
+  "R4": true,
+  "R5-C-refined": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true,
+  "R8-A": true,
+  "R8-B": true,
+  "R8-C": true,
+  "R8-D": true
+ },
+ "materialGraphsIdenticalToR4": true,
+ "materials": [
+  "R4_MASTER_Black_Padded_Leather",
+  "R4_MASTER_Cognac_Padded_Leather",
+  "R4_MASTER_Cognac_Thread",
+  "R4_MASTER_Courtesy_Diffuser",
+  "R4_MASTER_Perforated_Speaker_Metal",
+  "R4_MASTER_Satin_Aluminium",
+  "R4_MASTER_Soft_Black_Recess",
+  "R4_MASTER_Studio_Background",
+  "R4_MASTER_Textured_Structural_Plastic",
+  "R4_MASTER_Walnut_Trim"
+ ],
+ "mode": "rebuild",
+ "packedReferences": [
+  {
+   "bytes": 2205797,
+   "name": "AUTOLAB_SUV_FRONT_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "3b7e1262e0e91150a48c7baa8acecc217d70f52de2249b5336b48ea488cb8bc5"
+  }
+ ],
+ "passed": true,
+ "reviewRigReflected": true,
+ "root": "R8_E_FRONT_DOOR_MASTER",
+ "rootProperties": {
+  "checkpoint": "R8-E \u2022 handed opposite front door derived from approved R4 refined; owner visual review pending",
+  "derived_from": "{\"checkpoint\": \"R4-front-door-refined\", \"sha256\": \"15bb8cecfdc0fff9d011bb159792a2076d24bfa67318a4f9198f992b64ec85e2\", \"operation\": \"reflect local X (diag -1,1,1) for every object; flip_normals per mesh; transforms conjugated\"}",
+  "handedness": "opposite front door (+X, driver side of the provisional cabin) of the R4 master placed at -X; front edge on the opposite local-x side",
+  "provisional_installed_transform": "{\"yawDegrees\": -90, \"location\": [0.848, -0.117, 0.19]}",
+  "reference_frame": "AUTOLAB_SUV_FRONT_DOOR_PANEL_PRIMARY_01.jpg mirrored horizontally (R4 analytical frame reflected in local x)"
+ },
+ "switchCentroidsLocal": {
+  "Driver_switch_tray": [
+   0.0832,
+   -0.099,
+   0.4398
+  ],
+  "Memory_button_1": [
+   0.3285,
+   -0.0485,
+   0.6862
+  ],
+  "Memory_button_2": [
+   0.3212,
+   -0.0485,
+   0.6731
+  ],
+  "Memory_button_3": [
+   0.3139,
+   -0.0485,
+   0.6599
+  ],
+  "Memory_control_recess": [
+   0.3066,
+   -0.045,
+   0.6709
+  ],
+  "Pocket_open_mouth_lip": [
+   0.0664,
+   -0.1281,
+   0.1778
+  ],
+  "Sculpted_release_lever": [
+   0.1455,
+   -0.0447,
+   0.6541
+  ],
+  "Speaker_satin_ring": [
+   0.4186,
+   -0.076,
+   0.165
+  ],
+  "Switch_deck": [
+   0.1038,
+   -0.0862,
+   0.4389
+  ],
+  "Window_switch_1": [
+   0.146,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_2": [
+   0.1124,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_3": [
+   0.0788,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_4": [
+   0.0453,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_mark_1": [
+   0.146,
+   -0.11,
+   0.4438
+  ],
+  "Window_switch_mark_2": [
+   0.1124,
+   -0.11,
+   0.4438
+  ],
+  "Window_switch_mark_3": [
+   0.0788,
+   -0.11,
+   0.4438
+  ],
+  "Window_switch_mark_4": [
+   0.0453,
+   -0.11,
+   0.4438
+  ]
+ },
+ "switchCentroidsR4": {
+  "Driver_switch_tray": [
+   -0.0832,
+   -0.099,
+   0.4398
+  ],
+  "Memory_button_1": [
+   -0.3285,
+   -0.0485,
+   0.6862
+  ],
+  "Memory_button_2": [
+   -0.3212,
+   -0.0485,
+   0.6731
+  ],
+  "Memory_button_3": [
+   -0.3139,
+   -0.0485,
+   0.6599
+  ],
+  "Memory_control_recess": [
+   -0.3066,
+   -0.045,
+   0.6709
+  ],
+  "Pocket_open_mouth_lip": [
+   -0.0664,
+   -0.1281,
+   0.1778
+  ],
+  "Sculpted_release_lever": [
+   -0.1455,
+   -0.0447,
+   0.6541
+  ],
+  "Speaker_satin_ring": [
+   -0.4186,
+   -0.076,
+   0.165
+  ],
+  "Switch_deck": [
+   -0.1038,
+   -0.0862,
+   0.4389
+  ],
+  "Window_switch_1": [
+   -0.146,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_2": [
+   -0.1124,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_3": [
+   -0.0788,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_4": [
+   -0.0453,
+   -0.106,
+   0.442
+  ],
+  "Window_switch_mark_1": [
+   -0.146,
+   -0.11,
+   0.4438
+  ],
+  "Window_switch_mark_2": [
+   -0.1124,
+   -0.11,
+   0.4438
+  ],
+  "Window_switch_mark_3": [
+   -0.0788,
+   -0.11,
+   0.4438
+  ],
+  "Window_switch_mark_4": [
+   -0.0453,
+   -0.11,
+   0.4438
+  ]
+ },
+ "worst": {
+  "baseMm": 0,
+  "evalMm": 0.002657,
+  "faceNormalDot": 0.999757,
+  "vertexNormalDot": 0.984648
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "R4": [
+  {
+   "door": "Pocket_open_mouth_lip",
+   "seat": "P \u2022 Recline paddle",
+   "facePairs": 16,
+   "doorVertsWithin3mm": 31,
+   "where": [
+    -0.705,
+    0.035,
+    0.353
+   ]
+  }
+ ],
+ "R8E": [
+  {
+   "door": "Pocket_open_mouth_lip.001",
+   "seat": "Recline paddle",
+   "facePairs": 16,
+   "doorVertsWithin3mm": 31,
+   "where": [
+    0.705,
+    0.035,
+    0.353
+   ]
+  }
+ ]
+}

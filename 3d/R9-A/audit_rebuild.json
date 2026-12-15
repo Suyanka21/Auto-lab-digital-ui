@@ -1,0 +1,3267 @@
+{
+ "passed": true,
+ "blender": "5.2.2 LTS",
+ "collection": "R9_A_HEADLINER_MASTER",
+ "meshComponents": 92,
+ "evaluatedTriangles": 1364584,
+ "baseVertices": 157850,
+ "objects": [
+  {
+   "name": "Aperture • inner gasket",
+   "baseVertices": 1700,
+   "evaluatedTriangles": 13600,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "00dba905c2906e2ac95b57b588b5e8212e6cf4452bfb4640d80a74b84a404d9f",
+   "evaluatedHash": "c6a877db753caaed51bb79bdc24f99422170088e4f0e2bf6abbd70771b6d900c"
+  },
+  {
+   "name": "Aperture • pinch seal",
+   "baseVertices": 2380,
+   "evaluatedTriangles": 19040,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "29c3f7064dd99ad81c0ced085efb32f48c1ee1c65444f0df1b42c0bf0b401f63",
+   "evaluatedHash": "5832d21cd55b776bcc860fb94bfe8ee4d47e18ebe0c723922d5cee70e978746a"
+  },
+  {
+   "name": "Aperture • stepped cassette lip",
+   "baseVertices": 2720,
+   "evaluatedTriangles": 21760,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "ec86e4a2090b9cae0c0da97b28163e3aa3c9cc50b5a156aa3a51311ba654d707",
+   "evaluatedHash": "a802a940b967fb9977510623c3bae458a9f805c4ca33911f6098ac6e966cadba"
+  },
+  {
+   "name": "Canopy • wrapped aperture and returns",
+   "baseVertices": 61128,
+   "evaluatedTriangles": 489024,
+   "materials": [
+    "R9A • Graphite nap study"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "d2335b917bba69371fca82c98d20283e3788c2439bbb57becfdbb8e1816b8eca",
+   "evaluatedHash": "cbedc54c15fda0c182f0da58d74fe100d8980434305f3109f4c75fe6acddb2b0"
+  },
+  {
+   "name": "Console • central hatch",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "4e9f622b1146e9986fe41630f3c8a83cb46baed795966875cca967a9b7be0df2",
+   "evaluatedHash": "5a5a92d06fb576eaf957f36d3144cd75c6f492f3ad2c0296f3bfd3d7249d7cc4"
+  },
+  {
+   "name": "Console • hatch face",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "8c212fda2762101d1a06c15c7c49ab5a5ab027ade0e512141a43e92a6bc48fc1",
+   "evaluatedHash": "acb499921d6669937eb956e6d93c9f4719b65364e956ea88beabb2f5cd0af94a"
+  },
+  {
+   "name": "Console • reveal",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "9244d4de03b3201a23c6a26c469862fcb08b37f2ede8931281cb5df6923c636c",
+   "evaluatedHash": "55b5c8c3ececbef37f04bba4741aee800f992faf69012534329e4ccd5d46548e"
+  },
+  {
+   "name": "Console • sculpted pocket",
+   "baseVertices": 1088,
+   "evaluatedTriangles": 8704,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "18ccb2ececc5391e22e99ded5b703f11d3f1759e0ee8afa954e1baf8e416a6d2",
+   "evaluatedHash": "290661c1763d9bfb2cafb89f702470c3d8dfbdf8cfccaea3f175e9b2e0b48533"
+  },
+  {
+   "name": "Console • sunken back",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "1c46821b4771ed978d834e3efa99f1f83ceddf108e28ad23fa0fca21c02efc7e",
+   "evaluatedHash": "5fac29624eb35087b9a8b40d4ef157139a97d011777e26f883eef7aa5c4a2c5d"
+  },
+  {
+   "name": "Console • switch plate",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "e23a6e58d38712e66df30d0048c12e44f5cf24c9c06c0769a22d10607365a487",
+   "evaluatedHash": "10841aebaea090bd62f062f4619d14a9654ea6ec4ba24be9397162fa8221a29f"
+  },
+  {
+   "name": "Console • thumb recess",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "3a5c74221257a4271b0ccb275277782e6ae04c0aaf2860f7158457cd86b857a8",
+   "evaluatedHash": "b3089a65e03c36db6857a118026873288e93368a6caa71c3365cd49a56d7be40"
+  },
+  {
+   "name": "Driver • folded visor",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Graphite nap study"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "2f940d140503502b031748c3b06d6de7de1879eab437636672c3705ad0696f01",
+   "evaluatedHash": "7de20b8d0f9bcd6a19c24218e6cbcc8e7b4fe2fc87e25a76c4fdb32ed994a280"
+  },
+  {
+   "name": "Driver • keeper cap",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "4f9e611e8db5ec9289680aad1a87d46837df21ec6b9ffd7429aa5a59e9305121",
+   "evaluatedHash": "f97694534e2927c24cedec7f09198b2f1fb7176c7e82f8b0e710cc6f6c132ac2"
+  },
+  {
+   "name": "Driver • keeper pad",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "d63268eb73e16ba3348ae5c0a13bb562a781275211c7c0840b45839a141da609",
+   "evaluatedHash": "386d5d9239193b2d1f9023b5a7d93e479e8a0431e384d543819c417cf7237a15"
+  },
+  {
+   "name": "Driver • pivot cap",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "a05d3aff5dec21b4bee357d293e1ba2aea9370073cdef718a7729879c3cab4c1",
+   "evaluatedHash": "ee3ec1ab7f2626a25d3c998529f149d215e50bc0d8ed015e1671c250be640a35"
+  },
+  {
+   "name": "Driver • pivot pad",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "59e3def892fa2845b81ca8cb7717e77e57da9f41bfb09e0d2e59939439367664",
+   "evaluatedHash": "8bcd5e22a44d8b688a4c022ec5f5300e4d91c08898bd85eef45d9401d8d8f27f"
+  },
+  {
+   "name": "Driver • placard",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "9f8aa8721eb03f2e6b01a9442bf44063d35c5224322fffd5a3ba596643bc2580",
+   "evaluatedHash": "ee376431fe9d98a26742359464b8455f4e428a711ea8575d6aa7fe651b9e6581"
+  },
+  {
+   "name": "Driver • placard header",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Driver • ochre"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "b220b5060e9b9bcdd9d7b6b228ceaac461e315d7db0c8ca6cbe94e744e183336",
+   "evaluatedHash": "463401f7fc2251816091da3f9edeca0966366764ba36b95ccf18aa11c78254f7"
+  },
+  {
+   "name": "Driver • slide land",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "3c6a4c65b7ea90ff8a9a7c13025a1e3044cb28f30b3a3edf4c112e26fe7c6f0b",
+   "evaluatedHash": "a0ae84766bcc47ee04b4b0971bf0716dbb1878cb845b24af09702d95cdbf2778"
+  },
+  {
+   "name": "Driver • slide pull",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "a51308ec624edd4e70fd0ad55d97cd987c1434b8e45a45e4b4b4f3c34c0cd103",
+   "evaluatedHash": "e37c04b9e7f11cf3a0d3b2b872c0b9a0fc7f8ce5709fccbe2151998612de42f3"
+  },
+  {
+   "name": "Driver • vanity inset",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Graphite nap study"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "edf2b73afa363e0469d6b987097ec07ddd892bb0e0c2e62dd62d5a9793abb5b0",
+   "evaluatedHash": "52186186b2f17d0fca16a00bf1afb6280b876f1d84953f4e83d7b26891d196a5"
+  },
+  {
+   "name": "Fibre tips • edit loose islands",
+   "baseVertices": 9630,
+   "evaluatedTriangles": 17976,
+   "materials": [
+    "R9A • Fibre • position markers"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [],
+   "baseHash": "5633e69636432c6d57c263d137afddd927e1a92b5af0890942ddbb2da5db229c",
+   "evaluatedHash": "5633e69636432c6d57c263d137afddd927e1a92b5af0890942ddbb2da5db229c"
+  },
+  {
+   "name": "Front Driver foot -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "ff416f1e0df10ec05c20fe39606b63263352d802eae1f4fc7787cbf35f5fd068",
+   "evaluatedHash": "e29c7ef97004ceea15c4d599bfcf5d036abe35fdf11a05fe23362c5272c4f045"
+  },
+  {
+   "name": "Front Driver foot 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "8de2561c3ca846f7af2ac8bc1d08f548b2fd8381a280aea2af03ac3d44465d15",
+   "evaluatedHash": "c2e0b1c3c8419310689f8337f5c9546c5bb0381133030a6d22e28b8de862724e"
+  },
+  {
+   "name": "Front Driver hinge -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "39b627255b8ba32f6996502068cb889543887bbb3bcf4e517781ad8deac364cf",
+   "evaluatedHash": "25de917f2fdef5bb375416f5be76a82c61ceceabdf3bcb62f3c224f26b7eb83f"
+  },
+  {
+   "name": "Front Driver hinge 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "d21f137a357d12c4f5086575fbf0e87017ae2414b2c95fd0a8743f12b7bc86f5",
+   "evaluatedHash": "818ff8ee7e8d9724b7f7fe7796dcc2c8eac719f00445c732fd583b66d81bf26f"
+  },
+  {
+   "name": "Front Driver • swept grip",
+   "baseVertices": 1976,
+   "evaluatedTriangles": 62400,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "d4a068aeeb869fd9e5f69225222e14bb49ccf7242e7d16fbd88f795e98dc42b2",
+   "evaluatedHash": "73696f967f2c5ad1f3d71f5d62c9c8a6e326f96a4eaaf3d04a9f0ba3c6893497"
+  },
+  {
+   "name": "Front Passenger foot -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "66cf22e43663617c8f3b6b466cf3c87fbbe6e6209a1785727f9842f151629e45",
+   "evaluatedHash": "e9a82473caa87bf94006e26c8f7c9659579d0c21108450320bd7796b93c21e62"
+  },
+  {
+   "name": "Front Passenger foot 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "2bd7e9111c8648506c023cd00a94d4e6978dc5cae1925caa78ee89593ccf3756",
+   "evaluatedHash": "613fbcf5034aa4ecac1f84c86be203b8ae292be90779322e4a1b2d9bf88f5b73"
+  },
+  {
+   "name": "Front Passenger hinge -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "c4029a70d9cf2b63f80e5ed77744a3fb5d60108d6e0a89bf85bf53de7ed869c0",
+   "evaluatedHash": "1c4ce6576641d761ebd85d4d037b386c1893b0ac163f0202ed8276532b08aaa9"
+  },
+  {
+   "name": "Front Passenger hinge 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "50a6659397d2a6f47a145d9b5e43ebc0eefa33c7645ea3ad03daaeb9fe1f1306",
+   "evaluatedHash": "6d2df6cc12d3ce77eb7b77eb26f1f72e8054dc27708dd8693f1dfaa41b637d3d"
+  },
+  {
+   "name": "Front Passenger • swept grip",
+   "baseVertices": 1976,
+   "evaluatedTriangles": 62400,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "43d7ab03e1a8f925b17a16cc3c32cfe1b585cd0ae82cd306f46d624d1ed3a114",
+   "evaluatedHash": "4fa38424efe8d42664802e840d3e9ebc89375a4512445f8d21e486cf37faab91"
+  },
+  {
+   "name": "L key 0 • index",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "782a01ecf47f079491c876a1484358dbf61fb46dd90e349a852c662a7c3f63ac",
+   "evaluatedHash": "dc82b6215548d82c3bf7191c7623651192dcf0d948bf25dcb579c4e949a545c8"
+  },
+  {
+   "name": "L key 0 • rocker",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "b6ea22f0b696e4c25be087f471746f4b2f06dd5b1597739ac2ac937cbd5be94d",
+   "evaluatedHash": "7713d42464993a98e1e9502e79cbead664d36e7dafecf8bc25b4e05a9f952d93"
+  },
+  {
+   "name": "L key 0 • socket",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "6a4756410c2e57fdd317479e3ea42ffee2ed17760dc1101d3bb98649bb03b676",
+   "evaluatedHash": "cb21d5b4770a108fbafb784bc8ae9c06da10f92217b48db7a8e4686a5b5836f7"
+  },
+  {
+   "name": "L key 1 • index",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "b8eab922452a78e71e135496039319a60394d0f7842ed12431ac7120f65297fc",
+   "evaluatedHash": "f46297dc0f94dbc33af5f64af54706a252df68ffb98b1eb98e083d13e461e2e9"
+  },
+  {
+   "name": "L key 1 • rocker",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "1579ae97a111270f76c944617d00df736dcad48d1842e4d00341d6ef3d0c6908",
+   "evaluatedHash": "0fb26db39f0ad839e654e7f4d3aa2d30a9621c1d1602a724e2eed89e43dd631f"
+  },
+  {
+   "name": "L key 1 • socket",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "9d6d15d70bfbfe0545397124283b610c844fc206a37cafa9bc70df99717e00a1",
+   "evaluatedHash": "e2f4512c6f86f05328962404cfa37e592eee9a8b68e919cf3c66e87941fb4073"
+  },
+  {
+   "name": "L lamp • cup",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "1e5361907005cdf3c9efe5672ce59ab981365913e54499014134a28e0041e780",
+   "evaluatedHash": "2f9f7f2fd9b8ee75997007d894247900c1b6097d3b21c2d88b9c43885979c0d3"
+  },
+  {
+   "name": "L lamp • fluting -12",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "37adfb3e85d12b0db6c3e2827564d07d100d34562631ce037e3b47097934ade5",
+   "evaluatedHash": "c6e4d752f2d44fa298855bb7b7a254f260e9e295540c4a21d364b9bf0253aadf"
+  },
+  {
+   "name": "L lamp • fluting -4",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "36bffac52a263061328a94286ed070737313c6380dcb8ff729c4d104fa165706",
+   "evaluatedHash": "4d6fb34312bcb94c6f2a05384f8b70862a1bb5cbf555fa39f8697f08ca65f350"
+  },
+  {
+   "name": "L lamp • fluting -8",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "7508f2297b353d330929486b036d715d38c944b9e1ffe1b62788bcd2e61055cf",
+   "evaluatedHash": "327e6ca39d6b60e771ec4bbac997b518ced09c4455daf5cadfd4c9e4955497bb"
+  },
+  {
+   "name": "L lamp • fluting 0",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "7b6a138c6ee85badb3be4bbbd1f2348b59be1ea14cf78927cc1acb81446f3caa",
+   "evaluatedHash": "a38ca23194cd3baf9269041672f89506e64025761eadfe56f3cf9f3ea8da3e48"
+  },
+  {
+   "name": "L lamp • fluting 12",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "787e52f4ebd140d19c7cf6e5535cb05259bfb8740f39e41ea872d8af03599b65",
+   "evaluatedHash": "1d82ddf647ec4b1f384a914a4ac23b4172dda580cba6af5ad3ac49b2fb83bb39"
+  },
+  {
+   "name": "L lamp • fluting 4",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "d9a45932cec912594d0d57fcafbf9da7224c8bbde48e29ad9989620d18a2a2fd",
+   "evaluatedHash": "6d38e8a5b71a6757babac7924d089652639e75fafac763722aab9f36c59e36a8"
+  },
+  {
+   "name": "L lamp • fluting 8",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "8fe7f5fe1d9cf539686ad8eb8a3eb44807b88f5e97c39edaea0aed6e00240398",
+   "evaluatedHash": "f3334b5928c104d34721a75d7bc5c6a73c8032e317270a73e7473e2873133dfc"
+  },
+  {
+   "name": "L lamp • lens",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "44dca5f641ffbbe84d3095608b5440075e6d257ca16a544d0e4070eb16c8caa7",
+   "evaluatedHash": "7c2a0cd00218b97e7653d9450c5284ecf115546d2e0af13d480f616b3b3fc3e7"
+  },
+  {
+   "name": "Mid lamp • cup",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "51847a885a8b3737a111da27ef53f4c91f0a50f41f79a9d8c40e494dd176fb0e",
+   "evaluatedHash": "5477c64d9cce9803a86da6a96c99b4ecd2ed56d79e97d4ff18b44d94da4618ee"
+  },
+  {
+   "name": "Mid lamp • fluting -12",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "93ec9c2aad0e6c7bb75264644c080d7a94ef922bf7ee06eb5c5b1a87a77193bd",
+   "evaluatedHash": "9fccbabca83e94ddea3199a34d392df7a158e47ceaabe00d8554c11bc6ee642f"
+  },
+  {
+   "name": "Mid lamp • fluting -4",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "b8c15d842df31495006bc8f5bc7ef14ea334d87cd40d2eddc372aa8d42a23c93",
+   "evaluatedHash": "cd9bac77be0cb8171361f2fbe0b2cd2aaf000a16cd2c4c8fb26345d6aa058cd1"
+  },
+  {
+   "name": "Mid lamp • fluting -8",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "43c9f4b42cc31ca5bd5c9d7ee701f9effd1b439a5ce996c3775235c26101dde0",
+   "evaluatedHash": "c0a577958b7626a3787e7f95ca1e15ef7d8723022d17ab6d4a96b88794155429"
+  },
+  {
+   "name": "Mid lamp • fluting 0",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "2299174fe0585bd4f4aa87e439d83481d11fa304b4cc229750e88f15b3e64823",
+   "evaluatedHash": "876c1b1aee43b857716697bf887f35a9b7c0094a15a2c08632aa995048bdb40b"
+  },
+  {
+   "name": "Mid lamp • fluting 12",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "2a28fadc0ba18bf928fd932a660604e5c7d262d0adc4f50c3104ded754a989a6",
+   "evaluatedHash": "cf29beaf2b5ee8bdbda7e33d2c9599944ac388f52c835dbd08213df5de2804f8"
+  },
+  {
+   "name": "Mid lamp • fluting 4",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "2f8df99998803731bf4f108af02c2206dcd7f7a100e99389b5ff4a3ae3fcf66a",
+   "evaluatedHash": "5eaad1008cb6fe66d6af848bf7814cfabae370958cf482a38fa9b8542e0b342c"
+  },
+  {
+   "name": "Mid lamp • fluting 8",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "ba370d627b92e5d0316e32b175d40aa0c0d0e27e2e20066beeaf61fb95da9c37",
+   "evaluatedHash": "7c42adde03c14a427940876dcb0788d0bf48db4955f7b7773035077335e61726"
+  },
+  {
+   "name": "Mid lamp • lens",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "82766a3db8c8ac68e0622b6980dea9d159d5ee16c22856bfb013ff96ff43f7d6",
+   "evaluatedHash": "b0d3b76b1aae3d67f0b85c68b0640dd0a0765aed592ca2915f35c703db08a5cf"
+  },
+  {
+   "name": "Moonroof • inset smoke panel",
+   "baseVertices": 3584,
+   "evaluatedTriangles": 27776,
+   "materials": [
+    "R9A • Smoke • opaque study"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "a757183ebe8157b9a49c332776abef1d1e2b44946d8a2344da1003827ee692d7",
+   "evaluatedHash": "74b9ffc8464aa458df50ab69e5a99e6b2361ee752f7380e51e20408d78bcb08d"
+  },
+  {
+   "name": "Passenger • folded visor",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Graphite nap study"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "c9c303b749d24fd9904be06390e5a4588d5c900c4552d467f01ae2a0a06f854e",
+   "evaluatedHash": "84914ec274eb1edf6a163fff6d3e883234e521d039112aa527127ad4519bcd1c"
+  },
+  {
+   "name": "Passenger • keeper cap",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "859803278b0052358d82a9d5bdf13e4e6cee5094466376b6e7a1ccd6c3104829",
+   "evaluatedHash": "a9ea92d4db004f0316610d83ffedef9b29452492993aa9443e9fa772fefc2089"
+  },
+  {
+   "name": "Passenger • keeper pad",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "10b7b944686782727921084ffd44562f0bc8738e9f179ed82d937191996b4c64",
+   "evaluatedHash": "f4faa8c3da9b7bd89513ad0b4efe95c2c4ff9acee77909760150ccb47ec0a53d"
+  },
+  {
+   "name": "Passenger • pivot cap",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "a4ceda6471db58441ff4a2da6d3f8ebdf19a7d450c0d4057122354d97995ab7f",
+   "evaluatedHash": "3bc8a15b159e1bdb75dfed07e1cfb3568f9f7da519771e931c6b0af06559815a"
+  },
+  {
+   "name": "Passenger • pivot pad",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "64ea3bf78ea52fadab5ddd3e5cb3fc9cbca49d9eeea2ed8ec3b8105767c5c279",
+   "evaluatedHash": "3fb0ef8d5d04aa7f5bc29f9b6f460c35d9e95fae4b2f49bda5fd309867fa9e5f"
+  },
+  {
+   "name": "Passenger • placard",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "ff620b21185a8daedc5a31797bda6869dfbda8575734bb97d30a4293213e1e96",
+   "evaluatedHash": "257515ca1c1c1c298c1c4b7c2b4c82c469a1bb4fb6266ac89d98a4c7751fdbe4"
+  },
+  {
+   "name": "Passenger • placard header",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Passenger • ochre"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "d6d233ecef43165565a6abd65d67b7d76e6fb3a8347f1e28f4c1a6cf927fc269",
+   "evaluatedHash": "1c96f6cc02204267dc41d395bf235c470aaff48a3b6830860d432b4e580db17b"
+  },
+  {
+   "name": "Passenger • slide land",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "90fac47db170e97debd89f8c021f53c46e11a7deccd7a164df8ea746367db000",
+   "evaluatedHash": "21345097812feeb0c097d3c2d43b4de990892c80840302fa7d4bbadd38dbf577"
+  },
+  {
+   "name": "Passenger • slide pull",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "2280f1137a67119bf10c852fe53c2480fd629bdda1b8a0a1bf59d8fabf3608b3",
+   "evaluatedHash": "a6b442df3be27efb5ddcc17fee68f3c8a180053b614b534a2e0ac5b2a6e5f022"
+  },
+  {
+   "name": "Passenger • vanity inset",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Graphite nap study"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "3475dd90f38ae7d2f2f61ba921afb33a95ce60992619a649ecd30e3ac60fae8a",
+   "evaluatedHash": "7badaa6527ca653f25e51cd03aebbb9fd539996913989603d28cf6e784da5e26"
+  },
+  {
+   "name": "R key 0 • index",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "bb8e75af17748bb5a2cff9c10a9291e6eb7a1c723a6fe61bf332416e2c161104",
+   "evaluatedHash": "9668f8b929614684e5069825ac51bda0174550292656eb00eabdf6b0c30ce240"
+  },
+  {
+   "name": "R key 0 • rocker",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "dc3fc2b3a3de68c28b5c24f9488dfe55a0824b7c0758072905c3d9cec7e5b11a",
+   "evaluatedHash": "cbbb17df663a50c80c78dc26f0adb951532b4c902d40351f61f491dc2245359f"
+  },
+  {
+   "name": "R key 0 • socket",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "faa88aac32cb53218e840639e2057fa1d33728948322a69475f89e6e4cac1478",
+   "evaluatedHash": "b6d74cf761096bed58725a907a4afa2ebd5b56b93f3a994f4eee33c6db909de5"
+  },
+  {
+   "name": "R key 1 • index",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "86dd4408abcae1e9056e670e9baf940de65f797a2d8132315b4d05ea3a8dd22b",
+   "evaluatedHash": "6ac5d3547f77cd1b3a66b35ea574f50a3c333ff8bb9eeba0b8720102fc27f39b"
+  },
+  {
+   "name": "R key 1 • rocker",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "bf79276ee825a7cfee40f61ca3d3f158263252a3c010278e5cb48b6617707562",
+   "evaluatedHash": "4e124b1f878dd7233d327b4da5810f53e81b2dda9a9fc74dd6db47548f57969c"
+  },
+  {
+   "name": "R key 1 • socket",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "933ef6551ca57c9d1a5b40bb2a421e2584866763517a221b4e742ecaea6c9c7c",
+   "evaluatedHash": "77b457b6b3ba2b347ae9e86ae1b31fc58e091568505fb454dc92700d182b95c5"
+  },
+  {
+   "name": "R lamp • cup",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "f1fc1a5759b5f6cbe982dd7ee8d58fee492ec98396290241e85f2b5fc7eb06a9",
+   "evaluatedHash": "3ddec1786a80c4433010bee00c480cd7a032cd138d4dd599cd863ea28fcec808"
+  },
+  {
+   "name": "R lamp • fluting -12",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "06a9f227e9e04e47ca4736604afa03645302ce34fc9bab0507c5e7793aa2b7c1",
+   "evaluatedHash": "05d3539db4b975fc3b0ccbd2b0ee80740b19bb295562f435507208cdf31157ec"
+  },
+  {
+   "name": "R lamp • fluting -4",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "697aa65a6765a64996e39f1d646d7bf3b6028e124ed68e822ca77c485126f800",
+   "evaluatedHash": "3ce29cc4145d034a1f9e91062d5aaeacc6dceb853bfeafa5ed4e7d1294e4de4d"
+  },
+  {
+   "name": "R lamp • fluting -8",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "5fabe5877e9c9ee4ee1786a8db2d5a1fc0af1aba4f33b2cc0db7346c60620952",
+   "evaluatedHash": "1d8a2b8757bb6901e2102540efd398319a8579a7ae33a2c70dfa58e848ecf335"
+  },
+  {
+   "name": "R lamp • fluting 0",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "f2c3b451b9123fb9de1b617bc12cc6d55ef289ae803e8c611eebe768db1ea6f5",
+   "evaluatedHash": "e25d96cf384aad3a71268d56b485a4de620e4d715c78f941b91c289a087eaa8d"
+  },
+  {
+   "name": "R lamp • fluting 12",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "8372da4c39a73c67a5c7b2886b7339b507450437ca35fd733ee33a432faadf71",
+   "evaluatedHash": "668629d90004e5b3726b9140e8ad198c05b824cbd18675fb30dae6277a012b98"
+  },
+  {
+   "name": "R lamp • fluting 4",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "3da12f861dd251ec6308b041ba77c6526d0cf5fc94d802ea82167656b9998612",
+   "evaluatedHash": "31dad8f1567871ad745b7c8e34e8092b4a6dd616b4411e1062f8aca2986414b8"
+  },
+  {
+   "name": "R lamp • fluting 8",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Satin edge"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "f85c9ddaf62ccab89a70b1296d7d883d5de1d2f634909b0e414ae3e5930c79e6",
+   "evaluatedHash": "1234b45c5a013b5ad3f9c7a4a45fb3919ba50dc925591301fadbcc2556d3e32c"
+  },
+  {
+   "name": "R lamp • lens",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Prismatic lens • unlit"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "deb3f270a26fe1d6fe1258406f4dca014225dfae474737a65986b69d5efcab3e",
+   "evaluatedHash": "b966378224f801851f1d5933f394b8f971e8f773e01108f26714621233af6b78"
+  },
+  {
+   "name": "Rear Driver foot -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "9cf32421248026e4baf37977d6085e84797839d8961cdb2c10ab9b638d935772",
+   "evaluatedHash": "f850600b96688379434ce7199592aecf5067c4b78b873dc2fbed84ac814a7b2d"
+  },
+  {
+   "name": "Rear Driver foot 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "51a31d824c3df6dae2ea5fe21979b347a7bc7235b094f934755a3d4ff2bcc30f",
+   "evaluatedHash": "4fa00c002f5cb17688c5636a0fe19907d4033ff8779b95ed5d1e3f29197c889f"
+  },
+  {
+   "name": "Rear Driver hinge -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "f1cfe152d703acdb6ae961b91a92a6878aebfef3c07237ef5ae3b7257aae29b4",
+   "evaluatedHash": "10dd1a448cfb2285baa2db9d90c47168c5cb8be21fa31a4e73ae5f9f757fc884"
+  },
+  {
+   "name": "Rear Driver hinge 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "735197ce1ca3ff271773b4d6dddfdd6da1fdf4ce9dc51c52088444e26e16d101",
+   "evaluatedHash": "96521a709bc76e3bee74a4f7522c31a05497d97c1a75b90c87fc09d00fcfdb5c"
+  },
+  {
+   "name": "Rear Driver • swept grip",
+   "baseVertices": 1976,
+   "evaluatedTriangles": 62400,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "a305274299ebe88942d307c10951028a942478c1364b1fa50719b66b656b1f67",
+   "evaluatedHash": "bc29edff63f8f32e9b9397e64850736dc3ab85f76ab824fa1eccb3c5bcd278c7"
+  },
+  {
+   "name": "Rear Passenger foot -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "6d2a45223af25070400bfd6cbc7b25c91fe7bc65f9be9ab7f164c447ac1119c3",
+   "evaluatedHash": "9bc0891d08c0fd035da286d892fe869499694df1c88945ca6eb7efd86f0e0199"
+  },
+  {
+   "name": "Rear Passenger foot 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Light trap"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "f1d7b5ff6081262362d787b915495911bca7e94ec7831c7c37e53d4ebf226542",
+   "evaluatedHash": "5a4be436961668d160cd383f747072707a54c4db705365d7639108cc461195b2"
+  },
+  {
+   "name": "Rear Passenger hinge -1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "b21a01e952ca5b62b5b690bd4543212c7fb99088efa92cf783ee6d3ffd5ff488",
+   "evaluatedHash": "ff7e175de31c2fd61f42d43d3583d1eddc3ba4cbc466f78743717ea515b28e6f"
+  },
+  {
+   "name": "Rear Passenger hinge 1",
+   "baseVertices": 836,
+   "evaluatedTriangles": 6384,
+   "materials": [
+    "R9A • Rocker"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "23c8362716dc5da277c00f011ae690990fef026517329e3a815e13b85cc7da26",
+   "evaluatedHash": "40de77983a64c3118db64b649dd1f895f0ca7e1faa73e8689408cbd231ca2d52"
+  },
+  {
+   "name": "Rear Passenger • swept grip",
+   "baseVertices": 1976,
+   "evaluatedTriangles": 62400,
+   "materials": [
+    "R9A • Soft carbon"
+   ],
+   "uvLayers": [
+    "Surface_Metres"
+   ],
+   "modifiers": [
+    "SUBSURF"
+   ],
+   "baseHash": "ecbd5797b28ef41584e31f07db2880c7bdc60a07fd43996e7cdccf8f50d291c8",
+   "evaluatedHash": "da7b6b34de1279eb9049eaa2dafb1c4fbe945714f14b8d71479da57669bf9145"
+  }
+ ],
+ "images": [
+  {
+   "name": "AUTOLAB_STARLIGHT_HEADLINER_CABIN_VIEW_01.jpg",
+   "packed": true,
+   "externalFilePresent": false
+  },
+  {
+   "name": "AUTOLAB_STARLIGHT_HEADLINER_DETAIL_02.jpg",
+   "packed": true,
+   "externalFilePresent": false
+  }
+ ],
+ "errors": [],
+ "scope": "Data integrity only; no visual acceptance, manifoldness, cabin fit or runtime equivalence",
+ "interfaceCentresM": {
+  "A return -1X": [
+   -0.6885794997215271,
+   -0.47728320956230164,
+   1.3950788974761963
+  ],
+  "B return -1X": [
+   -0.7480000257492065,
+   0.5100000500679016,
+   1.4397674798965454
+  ],
+  "C return -1X": [
+   -0.7128130793571472,
+   1.440000057220459,
+   1.3963650465011597
+  ],
+  "A return +1X": [
+   0.6885794997215271,
+   -0.47728320956230164,
+   1.3950788974761963
+  ],
+  "B return +1X": [
+   0.7480000257492065,
+   0.5100000500679016,
+   1.4397674798965454
+  ],
+  "C return +1X": [
+   0.7128130793571472,
+   1.440000057220459,
+   1.3963650465011597
+  ]
+ },
+ "joints": {
+  "connectedMeshes": 92,
+  "backClearanceMm": {
+   "Visors": 9.97,
+   "Assist grips": 8.05,
+   "Command pod": 9.87
+  },
+  "seatedInLiner": [
+   "Aperture • pinch seal",
+   "Console • sculpted pocket",
+   "Driver • keeper pad",
+   "Driver • pivot pad",
+   "Fibre tips • edit loose islands",
+   "Front Driver foot -1",
+   "Front Driver foot 1",
+   "Front Passenger foot -1",
+   "Front Passenger foot 1",
+   "Passenger • keeper pad",
+   "Passenger • pivot pad",
+   "Rear Driver foot -1",
+   "Rear Driver foot 1",
+   "Rear Passenger foot -1",
+   "Rear Passenger foot 1"
+  ]
+ },
+ "throughOpeningToPanelM": [
+  [
+   -0.3799999952316284,
+   -0.25,
+   1.59535813331604
+  ],
+  [
+   -0.3799999952316284,
+   0.0,
+   1.607089877128601
+  ],
+  [
+   -0.3799999952316284,
+   0.23000000417232513,
+   1.6120659112930298
+  ],
+  [
+   0.0,
+   -0.25,
+   1.603919267654419
+  ],
+  [
+   0.0,
+   0.0,
+   1.6156800985336304
+  ],
+  [
+   0.0,
+   0.23000000417232513,
+   1.6206402778625488
+  ],
+  [
+   0.3799999952316284,
+   -0.25,
+   1.595357894897461
+  ],
+  [
+   0.3799999952316284,
+   0.0,
+   1.607089877128601
+  ],
+  [
+   0.3799999952316284,
+   0.23000000417232513,
+   1.6120662689208984
+  ]
+ ],
+ "sectionsMm": [
+  [
+   0.0,
+   400.0,
+   1586.94,
+   14.0
+  ],
+  [
+   450.0,
+   400.0,
+   1572.99,
+   14.0
+  ],
+  [
+   640.0,
+   400.0,
+   1529.89,
+   14.0
+  ],
+  [
+   720.0,
+   400.0,
+   1472.1,
+   14.0
+  ],
+  [
+   0.0,
+   885.0,
+   1568.87,
+   14.0
+  ],
+  [
+   0.0,
+   1350.0,
+   1551.15,
+   14.0
+  ],
+  [
+   0.0,
+   1620.0,
+   1496.63,
+   14.0
+  ]
+ ],
+ "rearBand": {
+  "aislePlaneYmm": 966.0,
+  "maxZChangePerMm": 0.0536
+ },
+ "fibres": {
+  "traced": 271,
+  "inferred": 50,
+  "testStrengths": [
+   2.0,
+   4.0,
+   0.0
+  ],
+  "centresMmTraceFirst": [
+   [
+    341.7194,
+    1460.143,
+    1530.3583
+   ],
+   [
+    371.1136,
+    1397.1459,
+    1536.93
+   ],
+   [
+    322.4026,
+    1426.1061,
+    1535.7463
+   ],
+   [
+    381.7541,
+    1312.9609,
+    1545.5449
+   ],
+   [
+    277.5548,
+    1479.7505,
+    1530.2294
+   ],
+   [
+    341.635,
+    1355.386,
+    1543.2409
+   ],
+   [
+    390.8563,
+    1246.5166,
+    1551.1242
+   ],
+   [
+    418.7333,
+    1159.3995,
+    1555.9405
+   ],
+   [
+    318.6596,
+    1310.1124,
+    1548.9547
+   ],
+   [
+    271.0349,
+    1402.2883,
+    1540.6566
+   ],
+   [
+    362.7977,
+    1195.3971,
+    1556.7893
+   ],
+   [
+    284.6738,
+    1349.9403,
+    1546.1648
+   ],
+   [
+    358.8706,
+    1162.5428,
+    1559.3356
+   ],
+   [
+    382.8224,
+    1104.5603,
+    1561.5954
+   ],
+   [
+    238.6029,
+    1439.8913,
+    1536.9263
+   ],
+   [
+    304.5525,
+    1261.8521,
+    1554.0072
+   ],
+   [
+    527.1786,
+    687.5234,
+    1561.4074
+   ],
+   [
+    300.4615,
+    1219.4728,
+    1557.6969
+   ],
+   [
+    351.4449,
+    1082.1662,
+    1564.2952
+   ],
+   [
+    444.0607,
+    821.5052,
+    1562.4386
+   ],
+   [
+    550.9124,
+    526.8206,
+    1558.8177
+   ],
+   [
+    472.479,
+    727.9589,
+    1567.2148
+   ],
+   [
+    185.5856,
+    1486.07,
+    1531.9018
+   ],
+   [
+    494.7281,
+    586.7078,
+    1567.6161
+   ],
+   [
+    204.3271,
+    1424.5867,
+    1539.8139
+   ],
+   [
+    254.7635,
+    1280.7751,
+    1554.0389
+   ],
+   [
+    295.8584,
+    1158.8478,
+    1562.3025
+   ],
+   [
+    480.8666,
+    615.2902,
+    1568.9913
+   ],
+   [
+    523.2878,
+    480.3985,
+    1564.062
+   ],
+   [
+    394.322,
+    856.7476,
+    1562.4832
+   ],
+   [
+    274.7824,
+    1191.7952,
+    1560.7297
+   ],
+   [
+    500.0106,
+    506.0238,
+    1567.4074
+   ],
+   [
+    546.3079,
+    354.1248,
+    1559.713
+   ],
+   [
+    523.1755,
+    419.8954,
+    1564.0978
+   ],
+   [
+    433.2538,
+    689.123,
+    1572.1654
+   ],
+   [
+    416.3528,
+    722.2492,
+    1572.196
+   ],
+   [
+    552.1273,
+    275.4577,
+    1557.9236
+   ],
+   [
+    201.0726,
+    1380.414,
+    1545.2379
+   ],
+   [
+    436.5958,
+    636.2023,
+    1572.9327
+   ],
+   [
+    287.0134,
+    1106.9511,
+    1565.7606
+   ],
+   [
+    209.0024,
+    1345.6339,
+    1548.8979
+   ],
+   [
+    569.5138,
+    168.4928,
+    1552.495
+   ],
+   [
+    210.7628,
+    1324.9058,
+    1551.0106
+   ],
+   [
+    391.1267,
+    731.2139,
+    1573.3348
+   ],
+   [
+    572.7519,
+    92.4919,
+    1550.1484
+   ],
+   [
+    521.6283,
+    226.6144,
+    1562.981
+   ],
+   [
+    242.5186,
+    1187.3566,
+    1562.0688
+   ],
+   [
+    541.7005,
+    146.8479,
+    1558.1982
+   ],
+   [
+    439.4786,
+    496.8499,
+    1573.7354
+   ],
+   [
+    477.1862,
+    361.6276,
+    1570.0542
+   ],
+   [
+    350.4632,
+    792.7825,
+    1570.5528
+   ],
+   [
+    221.6837,
+    1229.2883,
+    1559.428
+   ],
+   [
+    432.4635,
+    459.9395,
+    1574.3622
+   ],
+   [
+    443.4919,
+    410.2811,
+    1573.4442
+   ],
+   [
+    482.1573,
+    267.3759,
+    1568.7164
+   ],
+   [
+    154.3439,
+    1441.8601,
+    1538.6441
+   ],
+   [
+    372.3092,
+    620.6944,
+    1577.3135
+   ],
+   [
+    503.0047,
+    123.1651,
+    1563.9811
+   ],
+   [
+    534.0197,
+    -11.1624,
+    1555.2809
+   ],
+   [
+    374.8671,
+    590.9619,
+    1577.4792
+   ],
+   [
+    551.6258,
+    -104.9187,
+    1547.5619
+   ],
+   [
+    340.0573,
+    699.9933,
+    1577.2866
+   ],
+   [
+    315.2608,
+    778.9752,
+    1573.2975
+   ],
+   [
+    191.7406,
+    1261.777,
+    1557.4288
+   ],
+   [
+    368.8159,
+    546.5677,
+    1578.1231
+   ],
+   [
+    222.9225,
+    1129.4907,
+    1566.471
+   ],
+   [
+    321.5939,
+    734.0915,
+    1576.5117
+   ],
+   [
+    378.4479,
+    382.4272,
+    1577.7882
+   ],
+   [
+    160.4638,
+    1313.4221,
+    1553.2713
+   ],
+   [
+    333.8049,
+    493.4055,
+    1580.026
+   ],
+   [
+    179.5518,
+    1187.5027,
+    1563.6455
+   ],
+   [
+    315.7696,
+    530.8734,
+    1580.6416
+   ],
+   [
+    328.6525,
+    448.2582,
+    1580.3149
+   ],
+   [
+    297.5723,
+    582.7177,
+    1581.0089
+   ],
+   [
+    248.7597,
+    809.0541,
+    1572.2131
+   ],
+   [
+    136.0107,
+    1353.869,
+    1549.5082
+   ],
+   [
+    258.8036,
+    712.4478,
+    1579.8172
+   ],
+   [
+    108.6175,
+    1457.8594,
+    1537.2105
+   ],
+   [
+    269.7708,
+    624.3154,
+    1581.5634
+   ],
+   [
+    115.9074,
+    1405.762,
+    1543.8361
+   ],
+   [
+    149.3032,
+    1225.1848,
+    1561.3558
+   ],
+   [
+    293.648,
+    393.1735,
+    1581.6234
+   ],
+   [
+    158.8121,
+    1110.5781,
+    1568.9951
+   ],
+   [
+    116.0241,
+    1340.6706,
+    1551.2177
+   ],
+   [
+    122.0699,
+    1247.0188,
+    1559.9952
+   ],
+   [
+    135.3337,
+    1156.7751,
+    1566.6102
+   ],
+   [
+    242.2073,
+    459.8325,
+    1583.3752
+   ],
+   [
+    187.0035,
+    797.0521,
+    1574.9394
+   ],
+   [
+    230.0432,
+    494.6267,
+    1583.657
+   ],
+   [
+    240.6734,
+    396.6316,
+    1583.3601
+   ],
+   [
+    217.6091,
+    534.6274,
+    1583.8314
+   ],
+   [
+    209.8747,
+    578.6011,
+    1583.7433
+   ],
+   [
+    167.5945,
+    852.5972,
+    1569.3868
+   ],
+   [
+    197.964,
+    619.1808,
+    1583.6408
+   ],
+   [
+    180.1902,
+    672.125,
+    1583.1665
+   ],
+   [
+    69.2103,
+    1488.4828,
+    1533.309
+   ],
+   [
+    164.8237,
+    738.9092,
+    1580.6848
+   ],
+   [
+    91.4304,
+    1295.1828,
+    1556.0681
+   ],
+   [
+    107.1852,
+    1109.7438,
+    1569.8498
+   ],
+   [
+    184.2953,
+    448.0349,
+    1584.8557
+   ],
+   [
+    158.627,
+    639.0077,
+    1584.2129
+   ],
+   [
+    159.2734,
+    598.9227,
+    1584.6753
+   ],
+   [
+    182.153,
+    368.2638,
+    1584.736
+   ],
+   [
+    86.2034,
+    1207.1581,
+    1563.6473
+   ],
+   [
+    69.3731,
+    1361.6073,
+    1549.4715
+   ],
+   [
+    53.1643,
+    1450.5186,
+    1538.7356
+   ],
+   [
+    112.9445,
+    809.0416,
+    1574.7138
+   ],
+   [
+    138.6661,
+    526.8131,
+    1585.5401
+   ],
+   [
+    62.9246,
+    1326.7281,
+    1553.2249
+   ],
+   [
+    145.5913,
+    410.6192,
+    1585.5796
+   ],
+   [
+    66.6402,
+    1251.2338,
+    1560.2566
+   ],
+   [
+    92.8582,
+    655.8557,
+    1584.9119
+   ],
+   [
+    55.5624,
+    1147.1126,
+    1568.1413
+   ],
+   [
+    94.1413,
+    475.3783,
+    1586.3169
+   ],
+   [
+    42.3912,
+    1293.5308,
+    1556.6123
+   ],
+   [
+    33.5995,
+    1430.19,
+    1541.5074
+   ],
+   [
+    82.2239,
+    576.7028,
+    1585.9692
+   ],
+   [
+    93.3021,
+    371.9546,
+    1586.2017
+   ],
+   [
+    63.0878,
+    867.1545,
+    1569.4102
+   ],
+   [
+    62.8858,
+    732.6528,
+    1582.4097
+   ],
+   [
+    71.2954,
+    458.5594,
+    1586.5614
+   ],
+   [
+    31.9067,
+    1205.9425,
+    1564.1198
+   ],
+   [
+    25.9901,
+    1242.4945,
+    1561.2179
+   ],
+   [
+    36.1524,
+    612.5798,
+    1585.9591
+   ],
+   [
+    38.4617,
+    389.5979,
+    1586.6935
+   ],
+   [
+    33.6627,
+    522.3128,
+    1586.6313
+   ],
+   [
+    12.7714,
+    799.4931,
+    1576.4639
+   ],
+   [
+    8.541,
+    1131.5378,
+    1569.2878
+   ],
+   [
+    7.7906,
+    438.0538,
+    1586.8623
+   ],
+   [
+    0.8598,
+    1319.6203,
+    1554.1788
+   ],
+   [
+    -3.0712,
+    1400.4838,
+    1545.2703
+   ],
+   [
+    -14.875,
+    620.1802,
+    1585.9369
+   ],
+   [
+    -25.9712,
+    540.2769,
+    1586.5704
+   ],
+   [
+    -13.1522,
+    1379.0926,
+    1547.7765
+   ],
+   [
+    -35.7447,
+    490.2501,
+    1586.7342
+   ],
+   [
+    -26.9783,
+    869.0144,
+    1569.4413
+   ],
+   [
+    -19.7569,
+    1196.8057,
+    1564.8465
+   ],
+   [
+    -55.4117,
+    426.709,
+    1586.6765
+   ],
+   [
+    -44.3471,
+    754.5776,
+    1580.9349
+   ],
+   [
+    -22.2879,
+    1456.1538,
+    1538.1119
+   ],
+   [
+    -33.0139,
+    1283.9125,
+    1557.5522
+   ],
+   [
+    -60.09,
+    692.9771,
+    1584.2787
+   ],
+   [
+    -72.0957,
+    437.2647,
+    1586.5581
+   ],
+   [
+    -81.4162,
+    349.5576,
+    1586.2175
+   ],
+   [
+    -76.9743,
+    558.1427,
+    1586.1517
+   ],
+   [
+    -75.5765,
+    617.7904,
+    1585.6398
+   ],
+   [
+    -43.9358,
+    1311.4551,
+    1554.8759
+   ],
+   [
+    -61.5092,
+    1111.189,
+    1570.2268
+   ],
+   [
+    -58.8006,
+    1176.8407,
+    1566.1143
+   ],
+   [
+    -114.2435,
+    408.2192,
+    1586.0569
+   ],
+   [
+    -112.9201,
+    508.0175,
+    1586.0008
+   ],
+   [
+    -42.3112,
+    1491.0535,
+    1533.1112
+   ],
+   [
+    -52.8163,
+    1380.0805,
+    1547.5085
+   ],
+   [
+    -123.0933,
+    575.3556,
+    1585.4831
+   ],
+   [
+    -132.905,
+    488.8742,
+    1585.7676
+   ],
+   [
+    -104.8296,
+    819.6721,
+    1573.5745
+   ],
+   [
+    -69.6216,
+    1244.4425,
+    1560.8082
+   ],
+   [
+    -120.3689,
+    727.2913,
+    1582.1264
+   ],
+   [
+    -182.4466,
+    329.9687,
+    1584.5178
+   ],
+   [
+    -95.9177,
+    1193.439,
+    1564.5751
+   ],
+   [
+    -81.3,
+    1323.9336,
+    1553.3522
+   ],
+   [
+    -180.4113,
+    514.7672,
+    1584.8027
+   ],
+   [
+    -146.1719,
+    812.9722,
+    1573.8273
+   ],
+   [
+    -173.0055,
+    649.7207,
+    1583.7622
+   ],
+   [
+    -75.0277,
+    1425.1391,
+    1541.887
+   ],
+   [
+    -167.8035,
+    710.1415,
+    1582.1944
+   ],
+   [
+    -85.6949,
+    1363.3651,
+    1549.127
+   ],
+   [
+    -125.5858,
+    1134.7007,
+    1568.169
+   ],
+   [
+    -174.961,
+    853.6857,
+    1569.1773
+   ],
+   [
+    -222.0933,
+    616.4465,
+    1583.0685
+   ],
+   [
+    -126.283,
+    1225.3441,
+    1561.7185
+   ],
+   [
+    -251.3156,
+    441.0317,
+    1583.1102
+   ],
+   [
+    -211.1923,
+    735.3721,
+    1579.9183
+   ],
+   [
+    -245.0473,
+    546.2225,
+    1583.0076
+   ],
+   [
+    -282.6203,
+    378.7793,
+    1581.9685
+   ],
+   [
+    -243.1355,
+    629.7514,
+    1582.3206
+   ],
+   [
+    -128.3136,
+    1295.8387,
+    1555.5257
+   ],
+   [
+    -226.2822,
+    767.4016,
+    1577.0898
+   ],
+   [
+    -112.5275,
+    1394.4086,
+    1545.248
+   ],
+   [
+    -283.6744,
+    500.8988,
+    1581.9674
+   ],
+   [
+    -161.1383,
+    1164.6106,
+    1565.6304
+   ],
+   [
+    -150.5662,
+    1243.6002,
+    1559.8234
+   ],
+   [
+    -106.7159,
+    1474.3727,
+    1534.9425
+   ],
+   [
+    -136.6691,
+    1332.9853,
+    1551.7107
+   ],
+   [
+    -276.8359,
+    655.1737,
+    1580.8715
+   ],
+   [
+    -293.2735,
+    598.2589,
+    1581.0294
+   ],
+   [
+    -311.6888,
+    540.8921,
+    1580.7525
+   ],
+   [
+    -347.8942,
+    393.9548,
+    1579.3794
+   ],
+   [
+    -194.1492,
+    1115.5093,
+    1567.9896
+   ],
+   [
+    -313.5335,
+    559.1201,
+    1580.5689
+   ],
+   [
+    -335.4129,
+    485.9965,
+    1579.9742
+   ],
+   [
+    -126.5817,
+    1443.9633,
+    1538.8285
+   ],
+   [
+    -284.8963,
+    783.3824,
+    1573.9062
+   ],
+   [
+    -313.5905,
+    744.7697,
+    1576.1548
+   ],
+   [
+    -328.2427,
+    686.5239,
+    1578.2177
+   ],
+   [
+    -199.4049,
+    1212.8258,
+    1561.2935
+   ],
+   [
+    -545.7183,
+    -158.6232,
+    1545.6526
+   ],
+   [
+    -221.342,
+    1158.6682,
+    1564.6619
+   ],
+   [
+    -192.8121,
+    1279.58,
+    1555.8118
+   ],
+   [
+    -304.6507,
+    857.4011,
+    1565.9243
+   ],
+   [
+    -419.564,
+    426.5772,
+    1575.3177
+   ],
+   [
+    -188.6586,
+    1303.6662,
+    1553.6412
+   ],
+   [
+    -433.4942,
+    378.9089,
+    1574.165
+   ],
+   [
+    -400.0436,
+    515.4715,
+    1576.4894
+   ],
+   [
+    -367.6017,
+    641.3066,
+    1577.2915
+   ],
+   [
+    -179.2764,
+    1346.9256,
+    1549.4469
+   ],
+   [
+    -413.415,
+    483.7573,
+    1575.7121
+   ],
+   [
+    -390.5776,
+    569.8704,
+    1576.7602
+   ],
+   [
+    -140.7715,
+    1493.4117,
+    1531.698
+   ],
+   [
+    -166.0778,
+    1420.5875,
+    1541.162
+   ],
+   [
+    -476.2866,
+    331.404,
+    1569.8181
+   ],
+   [
+    -257.1492,
+    1114.2616,
+    1566.3594
+   ],
+   [
+    -220.2154,
+    1247.1727,
+    1557.9866
+   ],
+   [
+    -550.8481,
+    133.986,
+    1556.1231
+   ],
+   [
+    -370.0585,
+    773.9103,
+    1571.4388
+   ],
+   [
+    -493.966,
+    361.6267,
+    1568.0921
+   ],
+   [
+    -193.5738,
+    1381.3082,
+    1545.3105
+   ],
+   [
+    -432.9756,
+    606.9905,
+    1573.5615
+   ],
+   [
+    -395.2467,
+    731.0835,
+    1573.1013
+   ],
+   [
+    -461.1354,
+    534.1306,
+    1571.669
+   ],
+   [
+    -409.9192,
+    704.1277,
+    1573.3646
+   ],
+   [
+    -446.4076,
+    588.6734,
+    1572.6357
+   ],
+   [
+    -430.2984,
+    652.0133,
+    1573.1884
+   ],
+   [
+    -411.4741,
+    735.9383,
+    1571.8235
+   ],
+   [
+    -547.3651,
+    306.7984,
+    1559.1869
+   ],
+   [
+    -514.1928,
+    436.3807,
+    1565.5138
+   ],
+   [
+    -273.6907,
+    1180.2061,
+    1561.6068
+   ],
+   [
+    -572.5946,
+    301.1987,
+    1553.3916
+   ],
+   [
+    -522.3057,
+    489.346,
+    1564.2004
+   ],
+   [
+    -242.658,
+    1321.8297,
+    1550.4528
+   ],
+   [
+    -256.5685,
+    1288.5317,
+    1553.2644
+   ],
+   [
+    -305.9289,
+    1151.287,
+    1562.4213
+   ],
+   [
+    -514.7452,
+    602.485,
+    1564.7138
+   ],
+   [
+    -427.9319,
+    848.6595,
+    1561.1736
+   ],
+   [
+    -542.9806,
+    539.6433,
+    1560.3451
+   ],
+   [
+    -488.1065,
+    694.092,
+    1566.7551
+   ],
+   [
+    -467.9348,
+    749.2093,
+    1566.4997
+   ],
+   [
+    -299.4244,
+    1207.4289,
+    1558.6742
+   ],
+   [
+    -505.8622,
+    657.2126,
+    1565.2946
+   ],
+   [
+    -571.1612,
+    507.1322,
+    1554.2387
+   ],
+   [
+    -340.3571,
+    1121.9194,
+    1562.7927
+   ],
+   [
+    -542.8631,
+    586.4238,
+    1560.0464
+   ],
+   [
+    -355.254,
+    1085.8098,
+    1563.9557
+   ],
+   [
+    -288.4826,
+    1268.7585,
+    1553.997
+   ],
+   [
+    -203.2835,
+    1486.8103,
+    1531.3839
+   ],
+   [
+    -249.2784,
+    1378.1219,
+    1544.1964
+   ],
+   [
+    -324.201,
+    1202.2721,
+    1558.0767
+   ],
+   [
+    -228.4093,
+    1447.0934,
+    1536.2602
+   ],
+   [
+    -473.6111,
+    859.8738,
+    1556.8265
+   ],
+   [
+    -283.827,
+    1327.8607,
+    1548.5117
+   ],
+   [
+    -325.3983,
+    1232.4904,
+    1555.6455
+   ],
+   [
+    -548.4908,
+    699.4554,
+    1557.143
+   ],
+   [
+    -370.25,
+    1153.5276,
+    1559.3512
+   ],
+   [
+    -299.1636,
+    1343.181,
+    1546.3532
+   ],
+   [
+    -265.3948,
+    1420.5478,
+    1538.5903
+   ],
+   [
+    -328.561,
+    1298.7422,
+    1549.6351
+   ],
+   [
+    -406.9569,
+    1143.8254,
+    1557.7925
+   ],
+   [
+    -364.653,
+    1240.152,
+    1553.1534
+   ],
+   [
+    -402.3386,
+    1193.0853,
+    1554.6631
+   ],
+   [
+    -274.0552,
+    1452.7757,
+    1534.0978
+   ],
+   [
+    -399.8415,
+    1233.7849,
+    1551.6247
+   ],
+   [
+    -451.1841,
+    1152.8676,
+    1553.7331
+   ],
+   [
+    -319.1962,
+    1411.4385,
+    1537.7253
+   ],
+   [
+    -336.7153,
+    1386.3291,
+    1539.9709
+   ],
+   [
+    -416.9488,
+    1257.0094,
+    1548.4556
+   ],
+   [
+    -375.7345,
+    1340.1307,
+    1543.1069
+   ],
+   [
+    -313.5935,
+    1472.3701,
+    1529.9107
+   ],
+   [
+    -412.6943,
+    1322.8111,
+    1542.5117
+   ],
+   [
+    -381.5094,
+    1397.3824,
+    1536.2929
+   ],
+   [
+    -404.3337,
+    1375.4743,
+    1537.385
+   ],
+   [
+    -375.0222,
+    1449.5249,
+    1530.0328
+   ],
+   [
+    -505.3925,
+    154.4202,
+    1564.2744
+   ],
+   [
+    487.4546,
+    -137.1325,
+    1556.6345
+   ],
+   [
+    -527.0794,
+    213.7776,
+    1561.9144
+   ],
+   [
+    -501.8141,
+    292.1709,
+    1566.5759
+   ],
+   [
+    -559.8001,
+    60.2023,
+    1552.4236
+   ],
+   [
+    -1.8217,
+    685.3642,
+    1584.7291
+   ],
+   [
+    506.2963,
+    832.9067,
+    1555.2708
+   ],
+   [
+    373.7013,
+    447.5992,
+    1578.1566
+   ],
+   [
+    56.3767,
+    791.3498,
+    1577.2346
+   ],
+   [
+    -56.2155,
+    835.1989,
+    1572.2303
+   ],
+   [
+    -199.2428,
+    373.7073,
+    1584.3716
+   ],
+   [
+    -14.4949,
+    362.0813,
+    1586.6612
+   ],
+   [
+    284.6274,
+    444.18,
+    1582.0223
+   ],
+   [
+    518.9965,
+    643.9634,
+    1563.5697
+   ],
+   [
+    -559.4739,
+    776.5557,
+    1550.922
+   ],
+   [
+    -231.9122,
+    490.0764,
+    1583.6171
+   ],
+   [
+    -498.4769,
+    1299.9671,
+    1535.8232
+   ],
+   [
+    -440.388,
+    993.2632,
+    1560.0215
+   ],
+   [
+    58.1271,
+    1067.7181,
+    1572.1279
+   ],
+   [
+    433.7336,
+    1052.0445,
+    1560.3461
+   ],
+   [
+    102.9352,
+    1065.92,
+    1571.7622
+   ],
+   [
+    523.6251,
+    1460.9889,
+    1511.3308
+   ],
+   [
+    438.073,
+    1472.332,
+    1522.1292
+   ],
+   [
+    -487.8274,
+    1053.0915,
+    1555.1094
+   ],
+   [
+    -194.0861,
+    1543.3283,
+    1522.347
+   ],
+   [
+    -452.3352,
+    1097.7976,
+    1556.9509
+   ],
+   [
+    -239.5241,
+    999.6023,
+    1569.2137
+   ],
+   [
+    -167.3308,
+    1040.8243,
+    1571.2513
+   ],
+   [
+    15.5627,
+    1066.9402,
+    1572.3346
+   ],
+   [
+    -458.8397,
+    1279.5694,
+    1542.7431
+   ],
+   [
+    516.1728,
+    1570.1975,
+    1491.0358
+   ],
+   [
+    -69.4754,
+    1543.2724,
+    1524.3074
+   ],
+   [
+    -270.7991,
+    1524.3667,
+    1523.7734
+   ],
+   [
+    105.6236,
+    1529.4664,
+    1526.6732
+   ],
+   [
+    168.3659,
+    989.5752,
+    1570.4645
+   ],
+   [
+    345.7211,
+    1578.591,
+    1506.1833
+   ],
+   [
+    228.2208,
+    1549.9824,
+    1519.8401
+   ],
+   [
+    549.5279,
+    1101.846,
+    1542.9913
+   ],
+   [
+    460.265,
+    1149.6388,
+    1553.0871
+   ],
+   [
+    507.6123,
+    1395.611,
+    1523.412
+   ],
+   [
+    454.1906,
+    1237.7499,
+    1546.962
+   ],
+   [
+    60.2632,
+    1558.5493,
+    1520.2731
+   ],
+   [
+    -464.7607,
+    1205.0637,
+    1548.577
+   ],
+   [
+    -484.4907,
+    1560.34,
+    1500.1444
+   ],
+   [
+    -105.7221,
+    1566.6611,
+    1517.2354
+   ],
+   [
+    -521.5584,
+    1219.1474,
+    1539.6962
+   ],
+   [
+    -544.3891,
+    1002.0444,
+    1547.1872
+   ],
+   [
+    -524.6637,
+    1520.2119,
+    1501.7872
+   ],
+   [
+    420.9991,
+    1210.3957,
+    1552.0318
+   ],
+   [
+    -526.1496,
+    1432.0815,
+    1514.9602
+   ]
+  ],
+  "reprojection": {
+   "distinctCandidates": 271,
+   "maxPx": 0.389,
+   "meanPx": 0.208
+  }
+ }
+}

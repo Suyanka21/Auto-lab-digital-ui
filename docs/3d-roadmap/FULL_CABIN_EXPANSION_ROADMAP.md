@@ -17,6 +17,10 @@ The deliverable is a **complete, enclosed, premium five-seat SUV interior**. Thi
 
 Preserve separate upholstery, decorative trim and starlight-lighting regions through every master checkpoint. Future selection of finishes and star illumination requires a separately authorised runtime mapping, budget and validation pass. These requirements add **no** application controls or production assets. Rear doors and starlight headliner each require their **own** owner-review decision; cockpit approval would not authorise either build.
 
+## Roof geometry — owner decision, 2026-12-15
+
+[R8-F approved](../../3d/handover/R8-F-APPROVAL.md) completes all four component masters. Keep R4 cognac, not the optional variant. Installation issues remain open. **R9-A** now denotes [roof and starlight headliner geometry](../../3d/R9-A/README.md), including the single moonroof and separate fibre positions from the approved headliner PRIMARY. No new research. Final illumination, night studies, shell integration and runtime mapping are later, separately authorised work. The earlier sequences and options below are historical.
+
 ## Four-door completion — owner clarification, 2026-12-02
 
 AUTOLAB is a **four-door**, five-seat premium SUV interior. Only one door (R4, approved benchmark) is complete. The door stage is **not complete** until all four doors are individually validated and then inspected together in the five-seat cabin.

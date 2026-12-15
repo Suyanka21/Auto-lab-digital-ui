@@ -1,0 +1,184 @@
+{
+  "masterSha256": "0f4b070ab691b726cd24e795f58ad24efc9ce9b20b04d73b41330c1b0d03ec6c",
+  "matchingAuditSha256": "51018586c220548319512a52e7ed84f6b8330ed0c21405b1e9241063688f97db",
+  "renders": {
+    "secondary-points": {
+      "size": [
+        1720,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "01:08.81"
+    },
+    "plan-points": {
+      "size": [
+        1120,
+        1660
+      ],
+      "samples": 24,
+      "renderTime": "01:12.59"
+    },
+    "plan-clay": {
+      "size": [
+        1120,
+        1660
+      ],
+      "samples": 24,
+      "renderTime": "01:06.95"
+    },
+    "quarter-clay": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:25.89"
+    },
+    "quarter": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:33.41"
+    },
+    "opening-clay": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:43.02"
+    },
+    "opening": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:47.12"
+    },
+    "reveal": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:59.11"
+    },
+    "console": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:08.50"
+    },
+    "visor": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:49.99"
+    },
+    "grip": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:02.31"
+    },
+    "assembly": {
+      "size": [
+        1536,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "00:47.81"
+    },
+    "forward": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:41.78"
+    },
+    "side": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:34.41"
+    },
+    "cabin": {
+      "size": [
+        1536,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "02:05.25"
+    },
+    "driver-points": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:20.91"
+    },
+    "passenger-points": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:25.78"
+    },
+    "rear-points": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:53.73"
+    },
+    "primary": {
+      "size": [
+        1720,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "01:47.47"
+    },
+    "primary-points": {
+      "size": [
+        1720,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "01:42.65"
+    },
+    "cutdriver": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:43.43"
+    },
+    "cutpassenger": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:45.24"
+    }
+  },
+  "ownerReview": "pending",
+  "pixelsBrighterByOver80": 2959
+}

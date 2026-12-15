@@ -1,0 +1,86 @@
+{
+  "pair": {
+    "maxZ": 1.30494,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "yaw": 0.0,
+    "hidden": false,
+    "source": "R5-D-front-seat-pair.blend",
+    "verticalSeparationMm": 50.7
+  },
+  "bench": {
+    "maxZ": 1.328941,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "yaw": 0.0,
+    "hidden": true,
+    "source": "R6-B-refined-rear-bench.blend",
+    "verticalSeparationMm": 26.7
+  },
+  "cockpit": {
+    "maxZ": 1.116865,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "yaw": 0.0,
+    "hidden": false,
+    "source": "R7-C1-cockpit.blend",
+    "verticalSeparationMm": 238.8
+  },
+  "frontF": {
+    "maxZ": 1.066038,
+    "origin": [
+      -0.8479999899864197,
+      -0.11699999868869781,
+      0.1899999976158142
+    ],
+    "yaw": 1.5707963705062866,
+    "hidden": false,
+    "source": "R8-F-passenger-front-door.blend",
+    "verticalSeparationMm": 289.6
+  },
+  "frontE": {
+    "maxZ": 1.066039,
+    "origin": [
+      0.8479999899864197,
+      -0.11699999868869781,
+      0.1899999976158142
+    ],
+    "yaw": -1.5707963705062866,
+    "hidden": false,
+    "source": "R8-E-front-door.blend",
+    "verticalSeparationMm": 289.6
+  },
+  "rearC": {
+    "maxZ": 1.065237,
+    "origin": [
+      -0.9049999713897705,
+      1.055999994277954,
+      0.3610000014305115
+    ],
+    "yaw": 1.5707963705062866,
+    "hidden": false,
+    "source": "R8-C-rear-door.blend",
+    "verticalSeparationMm": 290.4
+  },
+  "rearD": {
+    "maxZ": 1.065237,
+    "origin": [
+      0.9049999713897705,
+      1.055999994277954,
+      0.3610000014305115
+    ],
+    "yaw": -1.5707963705062866,
+    "hidden": false,
+    "source": "R8-D-rear-door.blend",
+    "verticalSeparationMm": 290.4
+  }
+}

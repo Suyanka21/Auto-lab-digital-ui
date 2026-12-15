@@ -29,3 +29,5 @@
 3d/R8-F/*.zip filter=lfs diff=lfs merge=lfs -text
 3d/R9-A/*.blend filter=lfs diff=lfs merge=lfs -text
 3d/R9-A/*.zip filter=lfs diff=lfs merge=lfs -text
+3d/R9-A-refined/*.blend filter=lfs diff=lfs merge=lfs -text
+3d/R9-A-refined/*.zip filter=lfs diff=lfs merge=lfs -text

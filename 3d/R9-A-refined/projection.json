@@ -1,0 +1,81 @@
+{
+  "widthPx": 1400,
+  "centreRayTests": [
+    {
+      "dropMm": 0,
+      "pitchDeg": 13.496,
+      "visibleStackPx": [
+        398.1,
+        448.0,
+        50.0
+      ],
+      "visiblePanelPx": [
+        398.1,
+        440.0,
+        42.0
+      ]
+    },
+    {
+      "dropMm": 60,
+      "pitchDeg": 15.455,
+      "visibleStackPx": [
+        397.9,
+        454.7,
+        56.9
+      ],
+      "visiblePanelPx": [
+        397.9,
+        446.6,
+        48.8
+      ]
+    },
+    {
+      "dropMm": 120,
+      "pitchDeg": 17.379,
+      "visibleStackPx": [
+        397.7,
+        461.2,
+        63.6
+      ],
+      "visiblePanelPx": [
+        397.7,
+        452.9,
+        55.3
+      ]
+    },
+    {
+      "dropMm": 180,
+      "pitchDeg": 19.266,
+      "visibleStackPx": [
+        397.6,
+        467.4,
+        69.9
+      ],
+      "visiblePanelPx": [
+        397.6,
+        459.0,
+        61.5
+      ]
+    }
+  ],
+  "nominalCurvedPx": [
+    400.4,
+    454.45,
+    54.05
+  ],
+  "nominalFlatPx": [
+    400.4,
+    446.99,
+    46.59
+  ],
+  "nominalLongerFront60Px": [
+    400.4,
+    459.38,
+    58.98
+  ],
+  "nominalLongerBack60Px": [
+    393.62,
+    454.45,
+    60.83
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "front-reference": {
+  "pixels": 1440000,
+  "over24": 3651,
+  "over24Fraction": 0.00254,
+  "over24Box": [
+   459,
+   278,
+   771,
+   516
+  ],
+  "meanAbs": 0.249
+ },
+ "front-reference_clay": {
+  "pixels": 1440000,
+  "over24": 2131,
+  "over24Fraction": 0.00148,
+  "over24Box": [
+   446,
+   276,
+   770,
+   516
+  ],
+  "meanAbs": 0.124
+ },
+ "three-quarter": {
+  "pixels": 1440000,
+  "over24": 3446,
+  "over24Fraction": 0.00239,
+  "over24Box": [
+   453,
+   303,
+   767,
+   530
+  ],
+  "meanAbs": 0.219
+ },
+ "three-quarter_clay": {
+  "pixels": 1440000,
+  "over24": 1878,
+  "over24Fraction": 0.0013,
+  "over24Box": [
+   452,
+   301,
+   767,
+   529
+  ],
+  "meanAbs": 0.102
+ },
+ "realistic-material": {
+  "pixels": 1440000,
+  "over24": 3798,
+  "over24Fraction": 0.00264,
+  "over24Box": [
+   435,
+   268,
+   733,
+   519
+  ],
+  "meanAbs": 0.251
+ }
+}

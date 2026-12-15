@@ -1,0 +1,783 @@
+{
+ "checkpoint": "R8-F",
+ "status": "owner visual review pending",
+ "derivedFrom": {
+  "checkpoint": "R4-front-door-refined",
+  "sha256": "15bb8cecfdc0fff9d011bb159792a2076d24bfa67318a4f9198f992b64ec85e2",
+  "operation": "passenger switchgear only; see MODIFICATIONS.md",
+  "methodCheck": {
+   "Switch_deck": true,
+   "Driver_switch_tray": true,
+   "Window_switch_1": true,
+   "Window_switch_mark_1": true,
+   "Memory_control_recess": true
+  }
+ },
+ "freshOpen": {
+  "passed": true,
+  "failures": []
+ },
+ "rebuild": {
+  "passed": true,
+  "failures": [],
+  "identicalToSavedMaster": true
+ },
+ "counts": {
+  "components": 41,
+  "empties": 8,
+  "baseVertices": 50100,
+  "evaluatedTriangles": 712960
+ },
+ "r4Counts": {
+  "components": 48,
+  "evaluatedTriangles": 719424
+ },
+ "unchangedComponents": 35,
+ "removed": [
+  "Driver_switch_tray",
+  "Memory_button_1",
+  "Memory_button_2",
+  "Memory_button_3",
+  "Memory_control_recess",
+  "Window_switch_1",
+  "Window_switch_2",
+  "Window_switch_3",
+  "Window_switch_4",
+  "Window_switch_mark_1",
+  "Window_switch_mark_2",
+  "Window_switch_mark_3",
+  "Window_switch_mark_4"
+ ],
+ "added": [
+  "Lock_button",
+  "Lock_control_recess",
+  "Passenger_switch_tray",
+  "Passenger_window_switch",
+  "Passenger_window_switch_mark",
+  "Unlock_button"
+ ],
+ "renamed": {
+  "Lock_button": "Memory_button_2",
+  "Unlock_button": "Memory_button_3"
+ },
+ "rebuilt": {
+  "Lock_control_recess": {
+   "from": "Memory_control_recess",
+   "worldBounds": {
+    "x": [
+     -0.3335,
+     -0.2715
+    ],
+    "y": [
+     -0.047,
+     -0.043
+    ],
+    "z": [
+     0.6399,
+     0.686
+    ]
+   },
+   "r4Bounds": {
+    "x": [
+     -0.3475,
+     -0.2715
+    ],
+    "y": [
+     -0.047,
+     -0.043
+    ],
+    "z": [
+     0.638,
+     0.7038
+    ]
+   },
+   "contacts": [
+    "Lock_button",
+    "Unlock_button"
+   ],
+   "r4Contacts": [
+    "Memory_button_1",
+    "Memory_button_2",
+    "Memory_button_3"
+   ],
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ]
+  },
+  "Passenger_switch_tray": {
+   "from": "Driver_switch_tray",
+   "worldBounds": {
+    "x": [
+     -0.1909,
+     -0.0804
+    ],
+    "y": [
+     -0.103,
+     -0.095
+    ],
+    "z": [
+     0.4223,
+     0.4558
+    ]
+   },
+   "r4Bounds": {
+    "x": [
+     -0.2018,
+     0.0341
+    ],
+    "y": [
+     -0.103,
+     -0.095
+    ],
+    "z": [
+     0.4223,
+     0.4558
+    ]
+   },
+   "contacts": [
+    "Continuous_grip_and_armrest_upholstery",
+    "Passenger_window_switch"
+   ],
+   "r4Contacts": [
+    "Continuous_grip_and_armrest_upholstery",
+    "Window_switch_1",
+    "Window_switch_2",
+    "Window_switch_3",
+    "Window_switch_4"
+   ],
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ]
+  },
+  "Passenger_window_switch": {
+   "from": "Window_switch_1",
+   "worldBounds": {
+    "x": [
+     -0.151,
+     -0.1235
+    ],
+    "y": [
+     -0.109,
+     -0.103
+    ],
+    "z": [
+     0.4341,
+     0.4498
+    ]
+   },
+   "r4Bounds": {
+    "x": [
+     -0.1598,
+     -0.1322
+    ],
+    "y": [
+     -0.109,
+     -0.103
+    ],
+    "z": [
+     0.4341,
+     0.4498
+    ]
+   },
+   "contacts": [
+    "Passenger_switch_tray"
+   ],
+   "r4Contacts": [
+    "Driver_switch_tray"
+   ],
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ]
+  },
+  "Passenger_window_switch_mark": {
+   "from": "Window_switch_mark_1",
+   "worldBounds": {
+    "x": [
+     -0.1414,
+     -0.1331
+    ],
+    "y": [
+     -0.1101,
+     -0.1099
+    ],
+    "z": [
+     0.4436,
+     0.444
+    ]
+   },
+   "r4Bounds": {
+    "x": [
+     -0.1502,
+     -0.1418
+    ],
+    "y": [
+     -0.1101,
+     -0.1099
+    ],
+    "z": [
+     0.4436,
+     0.444
+    ]
+   },
+   "contacts": [],
+   "r4Contacts": [],
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ]
+  }
+ },
+ "placement": {
+  "lockButtonsInStrip": true,
+  "markOnSwitch": true,
+  "stripWithinR4Strip": true,
+  "switchInTray": true,
+  "trayWithinR4Tray": true
+ },
+ "materialGraphsIdenticalToR4": true,
+ "reviewRigIdenticalToR4": true,
+ "frozenMasters": {
+  "R4": true,
+  "R5-C-refined": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true,
+  "R8-A": true,
+  "R8-B": true,
+  "R8-C": true,
+  "R8-D": true,
+  "R8-E": true
+ },
+ "changeMasks": {
+  "front-reference": {
+   "pixels": 1440000,
+   "over24": 3651,
+   "over24Fraction": 0.00254,
+   "over24Box": [
+    459,
+    278,
+    771,
+    516
+   ],
+   "meanAbs": 0.249
+  },
+  "front-reference_clay": {
+   "pixels": 1440000,
+   "over24": 2131,
+   "over24Fraction": 0.00148,
+   "over24Box": [
+    446,
+    276,
+    770,
+    516
+   ],
+   "meanAbs": 0.124
+  },
+  "three-quarter": {
+   "pixels": 1440000,
+   "over24": 3446,
+   "over24Fraction": 0.00239,
+   "over24Box": [
+    453,
+    303,
+    767,
+    530
+   ],
+   "meanAbs": 0.219
+  },
+  "three-quarter_clay": {
+   "pixels": 1440000,
+   "over24": 1878,
+   "over24Fraction": 0.0013,
+   "over24Box": [
+    452,
+    301,
+    767,
+    529
+   ],
+   "meanAbs": 0.102
+  },
+  "realistic-material": {
+   "pixels": 1440000,
+   "over24": 3798,
+   "over24Fraction": 0.00264,
+   "over24Box": [
+    435,
+    268,
+    733,
+    519
+   ],
+   "meanAbs": 0.251
+  }
+ },
+ "assembly": {
+  "status": "provisional context placement; not an installed fit",
+  "probes": {
+   "frontE_bench": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 432.1
+   },
+   "frontE_cockpit": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 32.4
+   },
+   "frontE_pair": {
+    "intersectingFacePairs": 16,
+    "minVertexToSurfaceMm": 0.5
+   },
+   "frontE_rearC": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 1587.3
+   },
+   "frontE_rearD": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 121.3
+   },
+   "frontF_bench": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 432.1
+   },
+   "frontF_cockpit": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 32.5
+   },
+   "frontF_frontE": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 1353.6
+   },
+   "frontF_pair": {
+    "intersectingFacePairs": 16,
+    "minVertexToSurfaceMm": 0.3
+   },
+   "frontF_rearC": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 121.0
+   },
+   "frontF_rearD": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 1586.9
+   },
+   "rearC_bench": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 54.4
+   },
+   "rearC_cockpit": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 765.0
+   },
+   "rearC_pair": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 270.0
+   },
+   "rearC_rearD": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 1539.8
+   },
+   "rearD_bench": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 54.4
+   },
+   "rearD_cockpit": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 765.0
+   },
+   "rearD_pair": {
+    "intersectingFacePairs": 0,
+    "minVertexToSurfaceMm": 270.0
+   }
+  },
+  "seatContacts": {
+   "frontF": [
+    {
+     "door": "Pocket_open_mouth_lip",
+     "seat": "P \u2022 Recline paddle",
+     "facePairs": 16,
+     "doorVertsWithin3mm": 31,
+     "world": [
+      -0.7046,
+      0.0351,
+      0.3526
+     ],
+     "doorLocal": [
+      0.1521,
+      -0.1434,
+      0.1626
+     ],
+     "seatLocal": [
+      -0.7046,
+      0.0351,
+      0.3526
+     ],
+     "doorVertsBehindSeatMm": 0.02,
+     "seatVertsBehindDoorMm": 0.28,
+     "doorPartBounds": {
+      "x": [
+       -0.7538,
+       -0.7009
+      ],
+      "y": [
+       -0.4052,
+       0.2799
+      ],
+      "z": [
+       0.3394,
+       0.46
+      ]
+     },
+     "seatPartBounds": {
+      "x": [
+       -0.707,
+       -0.6842
+      ],
+      "y": [
+       0.014,
+       0.048
+      ],
+      "z": [
+       0.3514,
+       0.4106
+      ]
+     }
+    }
+   ],
+   "frontE": [
+    {
+     "door": "Pocket_open_mouth_lip.001",
+     "seat": "Recline paddle",
+     "facePairs": 16,
+     "doorVertsWithin3mm": 31,
+     "world": [
+      0.7046,
+      0.0351,
+      0.3526
+     ],
+     "doorLocal": [
+      -0.1521,
+      -0.1434,
+      0.1626
+     ],
+     "seatLocal": [
+      0.7046,
+      0.0351,
+      0.3526
+     ],
+     "doorVertsBehindSeatMm": 0.02,
+     "seatVertsBehindDoorMm": 0.28,
+     "doorPartBounds": {
+      "x": [
+       0.7009,
+       0.7538
+      ],
+      "y": [
+       -0.4052,
+       0.2799
+      ],
+      "z": [
+       0.3394,
+       0.46
+      ]
+     },
+     "seatPartBounds": {
+      "x": [
+       0.6842,
+       0.707
+      ],
+      "y": [
+       0.014,
+       0.048
+      ],
+      "z": [
+       0.3514,
+       0.4106
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "datums": {
+  "status": "provisional context placement; not an installed fit",
+  "masterWorldBounds": {
+   "pair": {
+    "x": [
+     -0.707,
+     0.707
+    ],
+    "y": [
+     -0.321,
+     0.5014
+    ],
+    "z": [
+     0.244,
+     1.3049
+    ]
+   },
+   "bench": {
+    "x": [
+     -0.7187,
+     0.7187
+    ],
+    "y": [
+     0.7419,
+     1.5238
+    ],
+    "z": [
+     0.255,
+     1.3289
+    ]
+   },
+   "cockpit": {
+    "x": [
+     -0.7699,
+     0.7699
+    ],
+    "y": [
+     -0.9751,
+     0.4074
+    ],
+    "z": [
+     0.2803,
+     1.1169
+    ]
+   },
+   "frontF": {
+    "x": [
+     -0.854,
+     -0.6768
+    ],
+    "y": [
+     -0.7086,
+     0.4608
+    ],
+    "z": [
+     0.1936,
+     1.066
+    ]
+   },
+   "frontE": {
+    "x": [
+     0.6768,
+     0.854
+    ],
+    "y": [
+     -0.7086,
+     0.4608
+    ],
+    "z": [
+     0.1936,
+     1.066
+    ]
+   },
+   "rearC": {
+    "x": [
+     -0.911,
+     -0.7699
+    ],
+    "y": [
+     0.5597,
+     1.5743
+    ],
+    "z": [
+     0.365,
+     1.0652
+    ]
+   },
+   "rearD": {
+    "x": [
+     0.7699,
+     0.911
+    ],
+    "y": [
+     0.5597,
+     1.5743
+    ],
+    "z": [
+     0.365,
+     1.0652
+    ]
+   }
+  },
+  "dashToDoorTrim": {
+   "frontF": {
+    "doorWalnut": {
+     "x": [
+      -0.8049,
+      -0.796
+     ],
+     "y": [
+      -0.2134,
+      0.393
+     ],
+     "z": [
+      0.8259,
+      0.9024
+     ]
+    },
+    "rearmostOutboardFasciaAtWalnutHeight": "Passenger \u2022 dashboard end cap",
+    "partBounds": {
+     "x": [
+      -0.7699,
+      -0.7511
+     ],
+     "y": [
+      -0.9047,
+      -0.5244
+     ],
+     "z": [
+      0.5453,
+      0.9286
+     ]
+    },
+    "foreAftGapToThatPartMm": 311.0,
+    "trimBlade": {
+     "Passenger trim blade \u2022 tapered vent transition": {
+      "bounds": {
+       "x": [
+        -0.7478,
+        -0.1752
+       ],
+       "y": [
+        -0.6149,
+        -0.5354
+       ],
+       "z": [
+        0.8406,
+        0.8872
+       ]
+      },
+      "foreAftGapMm": 322.0
+     }
+    }
+   },
+   "frontE": {
+    "doorWalnut": {
+     "x": [
+      0.796,
+      0.8049
+     ],
+     "y": [
+      -0.2134,
+      0.393
+     ],
+     "z": [
+      0.8259,
+      0.9024
+     ]
+    },
+    "rearmostOutboardFasciaAtWalnutHeight": "Driver outer register \u2022 recessed duct",
+    "partBounds": {
+     "x": [
+      0.6351,
+      0.7509
+     ],
+     "y": [
+      -0.5793,
+      -0.5179
+     ],
+     "z": [
+      0.7964,
+      0.8905
+     ]
+    },
+    "foreAftGapToThatPartMm": 304.5,
+    "trimBlade": null
+   }
+  },
+  "doorJoints": {
+   "-X": {
+    "front": "frontF",
+    "rear": "rearC",
+    "foreAftGapMm": 98.9,
+    "topZ": {
+     "front": 1.066,
+     "rear": 1.0652
+    },
+    "bottomZ": {
+     "front": 0.1936,
+     "rear": 0.365
+    },
+    "outboardX": {
+     "front": -0.854,
+     "rear": -0.911
+    }
+   },
+   "+X": {
+    "front": "frontE",
+    "rear": "rearD",
+    "foreAftGapMm": 98.9,
+    "topZ": {
+     "front": 1.066,
+     "rear": 1.0652
+    },
+    "bottomZ": {
+     "front": 0.1936,
+     "rear": 0.365
+    },
+    "outboardX": {
+     "front": 0.854,
+     "rear": 0.911
+    }
+   }
+  },
+  "lowestPoints": {
+   "pair": 0.244,
+   "bench": 0.255,
+   "cockpit": 0.2803,
+   "frontF": 0.1936,
+   "frontE": 0.1936,
+   "rearC": 0.365,
+   "rearD": 0.365
+  }
+ },
+ "cognacPads": {
+  "r8f-door": [
+   168.7,
+   121.0,
+   80.6
+  ],
+  "r8e-door": [
+   168.7,
+   121.0,
+   80.6
+  ],
+  "r4-door": [
+   168.7,
+   121.0,
+   80.6
+  ],
+  "r8c-door": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "r8d-door": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "r5c-surround": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "r5d-surround": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "r7c1-dashboard": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "r7c1-console": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "r8f-variant": [
+   173.5,
+   124.3,
+   84.0
+  ]
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "added": [
+  "Lock_button",
+  "Lock_control_recess",
+  "Passenger_switch_tray",
+  "Passenger_window_switch",
+  "Passenger_window_switch_mark",
+  "Unlock_button"
+ ],
+ "baseVertices": 50100,
+ "blender": "5.2.2 LTS",
+ "changedUnaffected": [],
+ "components": 41,
+ "empties": 8,
+ "evaluatedTriangles": 712960,
+ "failures": [],
+ "frozenMasters": {
+  "R4": true,
+  "R5-C-refined": true,
+  "R5-D": true,
+  "R6-B-refined": true,
+  "R7-C1": true,
+  "R8-A": true,
+  "R8-B": true,
+  "R8-C": true,
+  "R8-D": true,
+  "R8-E": true
+ },
+ "identicalToSavedMaster": true,
+ "materialGraphsIdenticalToR4": true,
+ "mode": "rebuild",
+ "packedReferences": [
+  {
+   "bytes": 2205797,
+   "name": "AUTOLAB_SUV_FRONT_DOOR_PANEL_PRIMARY_01.jpg",
+   "sha256": "3b7e1262e0e91150a48c7baa8acecc217d70f52de2249b5336b48ea488cb8bc5"
+  }
+ ],
+ "passed": true,
+ "placement": {
+  "lockButtonsInStrip": true,
+  "markOnSwitch": true,
+  "stripWithinR4Strip": true,
+  "switchInTray": true,
+  "trayWithinR4Tray": true
+ },
+ "r4": {
+  "components": 48,
+  "evaluatedTriangles": 719424
+ },
+ "rebuilt": {
+  "Lock_control_recess": {
+   "baseVertices": 192,
+   "contacts": [
+    "Lock_button",
+    "Unlock_button"
+   ],
+   "evaluatedTriangles": 1532,
+   "from": "Memory_control_recess",
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "netNormalY": 0.0,
+   "r4Bounds": {
+    "x": [
+     -0.3475,
+     -0.2715
+    ],
+    "y": [
+     -0.047,
+     -0.043
+    ],
+    "z": [
+     0.638,
+     0.7038
+    ]
+   },
+   "r4Contacts": [
+    "Memory_button_1",
+    "Memory_button_2",
+    "Memory_button_3"
+   ],
+   "worldBounds": {
+    "x": [
+     -0.3335,
+     -0.2715
+    ],
+    "y": [
+     -0.047,
+     -0.043
+    ],
+    "z": [
+     0.6399,
+     0.686
+    ]
+   }
+  },
+  "Passenger_switch_tray": {
+   "baseVertices": 192,
+   "contacts": [
+    "Continuous_grip_and_armrest_upholstery",
+    "Passenger_window_switch"
+   ],
+   "evaluatedTriangles": 1532,
+   "from": "Driver_switch_tray",
+   "materials": [
+    "R4_MASTER_Soft_Black_Recess"
+   ],
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.004,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "netNormalY": -0.0,
+   "r4Bounds": {
+    "x": [
+     -0.2018,
+     0.0341
+    ],
+    "y": [
+     -0.103,
+     -0.095
+    ],
+    "z": [
+     0.4223,
+     0.4558
+    ]
+   },
+   "r4Contacts": [
+    "Continuous_grip_and_armrest_upholstery",
+    "Window_switch_1",
+    "Window_switch_2",
+    "Window_switch_3",
+    "Window_switch_4"
+   ],
+   "worldBounds": {
+    "x": [
+     -0.1909,
+     -0.0804
+    ],
+    "y": [
+     -0.103,
+     -0.095
+    ],
+    "z": [
+     0.4223,
+     0.4558
+    ]
+   }
+  },
+  "Passenger_window_switch": {
+   "baseVertices": 192,
+   "contacts": [
+    "Passenger_switch_tray"
+   ],
+   "evaluatedTriangles": 1532,
+   "from": "Window_switch_1",
+   "materials": [
+    "R4_MASTER_Textured_Structural_Plastic"
+   ],
+   "modifiers": [
+    [
+     "BEVEL",
+     "Manufactured edge radius",
+     0.001,
+     3
+    ],
+    [
+     "WEIGHTED_NORMAL",
+     "Face-weighted normals",
+     50
+    ]
+   ],
+   "netNormalY": -0.0,
+   "r4Bounds": {
+    "x": [
+     -0.1598,
+     -0.1322
+    ],
+    "y": [
+     -0.109,
+     -0.103
+    ],
+    "z": [
+     0.4341,
+     0.4498
+    ]
+   },
+   "r4Contacts": [
+    "Driver_switch_tray"
+   ],
+   "worldBounds": {
+    "x": [
+     -0.151,
+     -0.1235
+    ],
+    "y": [
+     -0.109,
+     -0.103
+    ],
+    "z": [
+     0.4341,
+     0.4498
+    ]
+   }
+  },
+  "Passenger_window_switch_mark": {
+   "baseVertices": 16,
+   "contacts": [],
+   "evaluatedTriangles": 112,
+   "from": "Window_switch_mark_1",
+   "materials": [
+    "R4_MASTER_Satin_Aluminium"
+   ],
+   "modifiers": [
+    [
+     "SUBSURF",
+     "Editable curvature subdivision",
+     1,
+     1
+    ]
+   ],
+   "netNormalY": -0.0,
+   "r4Bounds": {
+    "x": [
+     -0.1502,
+     -0.1418
+    ],
+    "y": [
+     -0.1101,
+     -0.1099
+    ],
+    "z": [
+     0.4436,
+     0.444
+    ]
+   },
+   "r4Contacts": [],
+   "worldBounds": {
+    "x": [
+     -0.1414,
+     -0.1331
+    ],
+    "y": [
+     -0.1101,
+     -0.1099
+    ],
+    "z": [
+     0.4436,
+     0.444
+    ]
+   }
+  }
+ },
+ "removed": [
+  "Driver_switch_tray",
+  "Memory_button_1",
+  "Memory_button_2",
+  "Memory_button_3",
+  "Memory_control_recess",
+  "Window_switch_1",
+  "Window_switch_2",
+  "Window_switch_3",
+  "Window_switch_4",
+  "Window_switch_mark_1",
+  "Window_switch_mark_2",
+  "Window_switch_mark_3",
+  "Window_switch_mark_4"
+ ],
+ "renamed": {
+  "Lock_button": "Memory_button_2",
+  "Unlock_button": "Memory_button_3"
+ },
+ "reviewRigIdenticalToR4": true,
+ "root": "R8_F_PASSENGER_FRONT_DOOR_MASTER",
+ "rootProperties": {
+  "checkpoint": "R8-F \u2022 passenger front door derived from approved R4 refined; owner visual review pending",
+  "derived_from": "{\"checkpoint\": \"R4-front-door-refined\", \"sha256\": \"15bb8cecfdc0fff9d011bb159792a2076d24bfa67318a4f9198f992b64ec85e2\", \"operation\": \"passenger switchgear only; see MODIFICATIONS.md\", \"methodCheck\": {\"Switch_deck\": true, \"Driver_switch_tray\": true, \"Window_switch_1\": true, \"Window_switch_mark_1\": true, \"Memory_control_recess\": true}}",
+  "handedness": "R4 handedness unchanged; passenger front door (-X) of the provisional cabin",
+  "provisional_installed_transform": "{\"yawDegrees\": 90, \"location\": [-0.848, -0.117, 0.19]}"
+ },
+ "unchangedComponents": 35
+}

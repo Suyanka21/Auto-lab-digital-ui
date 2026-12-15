@@ -1,0 +1,108 @@
+{
+ "frontF": [
+  {
+   "door": "Pocket_open_mouth_lip",
+   "seat": "P \u2022 Recline paddle",
+   "facePairs": 16,
+   "doorVertsWithin3mm": 31,
+   "world": [
+    -0.7046,
+    0.0351,
+    0.3526
+   ],
+   "doorLocal": [
+    0.1521,
+    -0.1434,
+    0.1626
+   ],
+   "seatLocal": [
+    -0.7046,
+    0.0351,
+    0.3526
+   ],
+   "doorVertsBehindSeatMm": 0.02,
+   "seatVertsBehindDoorMm": 0.28,
+   "doorPartBounds": {
+    "x": [
+     -0.7538,
+     -0.7009
+    ],
+    "y": [
+     -0.4052,
+     0.2799
+    ],
+    "z": [
+     0.3394,
+     0.46
+    ]
+   },
+   "seatPartBounds": {
+    "x": [
+     -0.707,
+     -0.6842
+    ],
+    "y": [
+     0.014,
+     0.048
+    ],
+    "z": [
+     0.3514,
+     0.4106
+    ]
+   }
+  }
+ ],
+ "frontE": [
+  {
+   "door": "Pocket_open_mouth_lip.001",
+   "seat": "Recline paddle",
+   "facePairs": 16,
+   "doorVertsWithin3mm": 31,
+   "world": [
+    0.7046,
+    0.0351,
+    0.3526
+   ],
+   "doorLocal": [
+    -0.1521,
+    -0.1434,
+    0.1626
+   ],
+   "seatLocal": [
+    0.7046,
+    0.0351,
+    0.3526
+   ],
+   "doorVertsBehindSeatMm": 0.02,
+   "seatVertsBehindDoorMm": 0.28,
+   "doorPartBounds": {
+    "x": [
+     0.7009,
+     0.7538
+    ],
+    "y": [
+     -0.4052,
+     0.2799
+    ],
+    "z": [
+     0.3394,
+     0.46
+    ]
+   },
+   "seatPartBounds": {
+    "x": [
+     0.6842,
+     0.707
+    ],
+    "y": [
+     0.014,
+     0.048
+    ],
+    "z": [
+     0.3514,
+     0.4106
+    ]
+   }
+  }
+ ]
+}

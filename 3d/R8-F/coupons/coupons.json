@@ -1,0 +1,92 @@
+{
+ "r8f-door": {
+  "centreMeanRGB8": [
+   168.7,
+   121.0,
+   80.6
+  ],
+  "material": "R4_MASTER_Cognac_Padded_Leather",
+  "source": "R8-F/R8-F-passenger-front-door.blend"
+ },
+ "r8e-door": {
+  "centreMeanRGB8": [
+   168.7,
+   121.0,
+   80.6
+  ],
+  "material": "R4_MASTER_Cognac_Padded_Leather",
+  "source": "R8-E/R8-E-front-door.blend"
+ },
+ "r4-door": {
+  "centreMeanRGB8": [
+   168.7,
+   121.0,
+   80.6
+  ],
+  "material": "R4_MASTER_Cognac_Padded_Leather",
+  "source": "workspace/working_models/R4-front-door-refined.blend"
+ },
+ "r8c-door": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "material": "Door / cognac hide",
+  "source": "R8-C/R8-C-rear-door.blend"
+ },
+ "r8d-door": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "material": "Door / cognac hide",
+  "source": "R8-D/R8-D-rear-door.blend"
+ },
+ "r5c-surround": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "material": "Cognac \u2022 surrounds",
+  "source": "R5-C-refined/R5-front-seat-refined.blend"
+ },
+ "r5d-surround": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "material": "Cognac \u2022 surrounds",
+  "source": "R5-D/R5-D-front-seat-pair.blend"
+ },
+ "r7c1-dashboard": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "material": "Dashboard / cognac hide",
+  "source": "R7-C1/R7-C1-cockpit.blend"
+ },
+ "r7c1-console": {
+  "centreMeanRGB8": [
+   173.6,
+   124.3,
+   83.8
+  ],
+  "material": "Console / cognac hide",
+  "source": "R7-C1/R7-C1-cockpit.blend"
+ },
+ "r8f-variant": {
+  "centreMeanRGB8": [
+   173.5,
+   124.3,
+   84.0
+  ],
+  "material": "R8F_VARIANT_Front_Door_Cognac_Matched (K=[1.1, 1.074, 1.112])",
+  "source": "R8-F/variant.py"
+ }
+}

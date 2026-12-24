@@ -1,0 +1,391 @@
+{
+  "masterSha256": "6b2f62d563d5bb3db63bbef95553aeac145b0c40f5413ec99e0ec0ec7892931a",
+  "auditSha256": "4236bc1b3a262d1aa275eea134d34f1fc6a5a2159b06b9ae3bf4f09b7c6eecb3",
+  "ownerReview": "pending",
+  "brightness": {
+    "regionXYXY": [
+      225,
+      24,
+      1135,
+      610
+    ],
+    "pixels": 1263,
+    "meanRGB": {
+      "off": 43.267,
+      "low": 146.62,
+      "medium": 201.638,
+      "high": 232.897
+    },
+    "mediumWithoutGlow": 198.267
+  },
+  "clayMeanAbsoluteRGBDifference": {
+    "plan-clay": 0.0,
+    "opening-clay": 0.0
+  },
+  "renders": {
+    "renders/lab.png": {
+      "size": [
+        1300,
+        640
+      ],
+      "samples": 24,
+      "renderTime": "00:32.08",
+      "source": "R9-A-refined-headliner.blend",
+      "sha256": "aed34f007882311e95fe3a1db2d5289b61847517ac6c0ab1e899042e348d2e6e"
+    },
+    "renders/field-night-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:11.02",
+      "source": "R9-B-headliner.blend",
+      "sha256": "761609ffdebc2bc2091ab7c0b6de3b9f8e7462e13406c5354af2069cd7fddb46"
+    },
+    "renders/field-night-low.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:21.13",
+      "source": "R9-B-headliner.blend",
+      "sha256": "83bed9730733fb3fca1f038d7d3f91c0059e81f3f2b1e9d37cf8c744a5eee291"
+    },
+    "renders/field-night-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:18.26",
+      "source": "R9-B-headliner.blend",
+      "sha256": "7d3b9f843da5acd3fce3ac199400840fbc5c8aca04d826ea43c114933586f996"
+    },
+    "renders/field-night-high.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:08.91",
+      "source": "R9-B-headliner.blend",
+      "sha256": "a2a69c1c4eaf6c021d8ca3759cf7f0c9e31ec4247481e35390a5d3e0709e08e3"
+    },
+    "renders/field-raw-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:07.20",
+      "source": "R9-B-headliner.blend",
+      "sha256": "ac55f0a0e63188c26933f525d05da2a859c8bf6f0c962da05434fefb237ed1f6"
+    },
+    "renders/end-night-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:18.80",
+      "source": "R9-B-headliner.blend",
+      "sha256": "85b40b379a832177435b3c49adc812e7e8548f03a04664945d40bee8b28bed8e"
+    },
+    "renders/end-night-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:10.06",
+      "source": "R9-B-headliner.blend",
+      "sha256": "7e4c243d949ab5393de81cea0bdce3a428c770ff00dc2eb4b2252b95ff491fb0"
+    },
+    "renders/quarter-night-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:38.24",
+      "source": "R9-B-headliner.blend",
+      "sha256": "07c804184d7665f5807e771c47c4fdcd16a584265d13d8aaa0c8040f37f46001"
+    },
+    "renders/pile-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:14.90",
+      "source": "R9-B-headliner.blend",
+      "sha256": "08ab495db9f65a7bff7b43db228641878d2a996bad64973a21f1d026df4bfa3b"
+    },
+    "renders/end-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:00.23",
+      "source": "R9-B-headliner.blend",
+      "sha256": "54481e4b6b26e23f4d1a80fbc2c2ed5f418fce363e0edeecaed64db7b74f15b0"
+    },
+    "renders/opening-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:58.86",
+      "source": "R9-B-headliner.blend",
+      "sha256": "d0895a077afca2ba7337378a312cc1e0f71ec26e63b7ea3db38aa8f63792bda6"
+    },
+    "renders/reveal-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:06.93",
+      "source": "R9-B-headliner.blend",
+      "sha256": "5114f4102c22e3ae3829143dd242bfea1541fc87e20f0cfa4366c4e222a7470d"
+    },
+    "renders/pod-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:04.80",
+      "source": "R9-B-headliner.blend",
+      "sha256": "bcb0e5d2ddd34b14b3e8c7b8035a14ef4d8b3dcf06c6dc6d60ffe126b7314a92"
+    },
+    "renders/visor-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:01.96",
+      "source": "R9-B-headliner.blend",
+      "sha256": "0ea63bcd87febd1be514038fbdb4390d168a132b3b99d1d2466d8e6d28018ec7"
+    },
+    "renders/handle-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:16.90",
+      "source": "R9-B-headliner.blend",
+      "sha256": "352094fc90ffb5f743eb5a00ff087e3c1d058bc2f9ca15440fe8e60989e9064e"
+    },
+    "renders/plan-day-off.png": {
+      "size": [
+        1120,
+        1660
+      ],
+      "samples": 24,
+      "renderTime": "01:30.48",
+      "source": "R9-B-headliner.blend",
+      "sha256": "3de2cd0eca544f0ca70e1b41e0946d65dc332708db92bfd71360800dc9dfa303"
+    },
+    "renders/primary-day-off.png": {
+      "size": [
+        1720,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "02:01.07",
+      "source": "R9-B-headliner.blend",
+      "sha256": "301bfecc4ed3bc2d98dc4e7e1c78fc4010fddf31a7d291d20ce40878aef0ed49"
+    },
+    "renders/rear-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "02:28.84",
+      "source": "R9-B-headliner.blend",
+      "sha256": "af6451792afac9fc8091bf71c409b3eea82dddb32cb2820b16171fccd1d7ba0e"
+    },
+    "renders/driver-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:41.96",
+      "source": "R9-B-headliner.blend",
+      "sha256": "30dfcb825dbf7f3eb9b375ec933bd94cbf601779515c99337199034a7e6ab7cf"
+    },
+    "renders/passenger-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:22.27",
+      "source": "R9-B-headliner.blend",
+      "sha256": "1c210be7cf1354e8403d9b815539af7b0190f884b1d7c55338995f230a161283"
+    },
+    "renders/assembly-day-off.png": {
+      "size": [
+        1536,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "01:14.49",
+      "source": "R9-B-headliner.blend",
+      "sha256": "d7a173f2c85093b940d3155aa040b9e8580f673de0169f3210bf9205cc65ef35"
+    },
+    "renders/cutdriver-day-off.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:55.11",
+      "source": "R9-B-headliner.blend",
+      "sha256": "627073fb1d315fa0e4139c4c2b87aa7302a2f25611ac07985d4dce7507a34ef9"
+    },
+    "renders/aft-day-off.png": {
+      "size": [
+        1536,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "02:46.76",
+      "source": "R9-B-headliner.blend",
+      "sha256": "00de2937a40b9a8db080d80afec73867a1570a9d67c227a7d3591ca282ba43d5"
+    },
+    "renders/plan-night-medium.png": {
+      "size": [
+        1120,
+        1660
+      ],
+      "samples": 24,
+      "renderTime": "01:31.73",
+      "source": "R9-B-headliner.blend",
+      "sha256": "4b07985678c4cdaf003ce5dfc7719cc411827115bafbbf45d62dc19556c15b47"
+    },
+    "renders/primary-night-medium.png": {
+      "size": [
+        1720,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "02:06.85",
+      "source": "R9-B-headliner.blend",
+      "sha256": "cc5d283244dc78127251fe4f2827cf40d9eb761ade579977c377c0cf10ab18b4"
+    },
+    "renders/rear-night-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:57.31",
+      "source": "R9-B-headliner.blend",
+      "sha256": "bcdcae943c3836647840ff7e7da7e0712fc7743ce5ebf7df412497c526e22693"
+    },
+    "renders/driver-night-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:16.49",
+      "source": "R9-B-headliner.blend",
+      "sha256": "2e9e1a7fe8bb47a6b2be6699cec5ebc59ee8adaa0ad050f1cb6cdc41a35122cb"
+    },
+    "renders/passenger-night-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "01:15.69",
+      "source": "R9-B-headliner.blend",
+      "sha256": "a8a44973a8ceeedb30a8b9fccb1b42eacf977b01b2ac3db81708c14f47d3a9f5"
+    },
+    "renders/assembly-night-medium.png": {
+      "size": [
+        1536,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "00:55.86",
+      "source": "R9-B-headliner.blend",
+      "sha256": "c18751ed483a9c3a3ea00438926d75e5054ec74f009c86bf9de13d66c829d5a8"
+    },
+    "renders/cutdriver-night-medium.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:55.89",
+      "source": "R9-B-headliner.blend",
+      "sha256": "3236b8a899d72cc6c3ba8baf8d00ef365ed254aa5b67b9af73128c08b4548fa3"
+    },
+    "renders/aft-night-medium.png": {
+      "size": [
+        1536,
+        960
+      ],
+      "samples": 24,
+      "renderTime": "02:59.78",
+      "source": "R9-B-headliner.blend",
+      "sha256": "c2b4b286e0f4cd2716e2d7a45aebb8970d8745a33209ad2eeb10b52345437fd5"
+    },
+    "renders/plan-clay.png": {
+      "size": [
+        1120,
+        1660
+      ],
+      "samples": 24,
+      "renderTime": "01:04.83",
+      "source": "R9-B-headliner.blend",
+      "sha256": "7acc837bc77379e0091f5a4025036da2d23a9fc4595032d4c9cf7ce874f81ffe"
+    },
+    "renders/opening-clay.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:41.58",
+      "source": "R9-B-headliner.blend",
+      "sha256": "43096e634763888e8daed6e9ecb8528c49f39bbd13142e47e8b451463193ab38"
+    },
+    "renders/approved/plan-clay.png": {
+      "size": [
+        1120,
+        1660
+      ],
+      "samples": 24,
+      "renderTime": "01:01.72",
+      "source": "R9-A-refined-headliner.blend",
+      "sha256": "058a10b5b94580373362a8d961ea10021a6a71d49bbf502beda9b446e2797371"
+    },
+    "renders/approved/opening-clay.png": {
+      "size": [
+        1360,
+        850
+      ],
+      "samples": 24,
+      "renderTime": "00:38.07",
+      "source": "R9-A-refined-headliner.blend",
+      "sha256": "87593a0d95d27d527aafc9dd7241423bc5f289c4cf95bb6b0234f09510711cce"
+    }
+  },
+  "planNightMedium": {
+    "distinctProjections": 321,
+    "minimumPeakRGB3x3": 212.0
+  }
+}

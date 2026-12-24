@@ -1,0 +1,19 @@
+{
+  "view": "pile",
+  "eye": [
+    0.1,
+    0.451,
+    1.472
+  ],
+  "target": [
+    0.023,
+    0.55,
+    1.586
+  ],
+  "lensOrNegativeOrtho": 46,
+  "rig": "day",
+  "exposure": -1.1299999952316284,
+  "strength": 0.0,
+  "glow": false,
+  "context": null
+}

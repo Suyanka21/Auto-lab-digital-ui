@@ -1,0 +1,19 @@
+{
+  "view": "field",
+  "eye": [
+    0.02,
+    1.272,
+    0.732
+  ],
+  "target": [
+    0,
+    0.72,
+    1.553
+  ],
+  "lensOrNegativeOrtho": 23,
+  "rig": "night",
+  "exposure": 2.4800000190734863,
+  "strength": 3.0,
+  "glow": true,
+  "context": null
+}

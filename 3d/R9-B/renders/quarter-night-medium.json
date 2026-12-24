@@ -1,0 +1,19 @@
+{
+  "view": "quarter",
+  "eye": [
+    1.52,
+    2.19,
+    -0.49
+  ],
+  "target": [
+    0,
+    0.82,
+    1.52
+  ],
+  "lensOrNegativeOrtho": 29,
+  "rig": "night",
+  "exposure": 2.4800000190734863,
+  "strength": 3.0,
+  "glow": true,
+  "context": null
+}

@@ -34,3 +34,5 @@ The owner approved [R6-A](R6-A/README.md) for overall form, proportions and thre
 2026-12-15: [R8-F approved](handover/R8-F-APPROVAL.md) as final four-door component checkpoint, original R4 cognac retained. [R9-A](R9-A/README.md) is the roof/headliner geometry and independent fibre layout checkpoint, awaiting visual review. All fit issues remain open; no shell or illumination development authorised.
 
 2026-12-15: [R9-A conditionally accepted](handover/R9-A-CONDITIONAL.md) as the technical foundation only. [R9-A-refined](R9-A-refined/README.md) addresses rear grips and checks moonroof proportions. Final roof geometry awaits owner review.
+
+2026-12-15: [R9-A-refined approved](handover/R9-A-refined-APPROVAL.md) as final roof geometry. [R9-B](R9-B/README.md) is the separate material, smoked glass and fibre illumination review; no installation, runtime or shell approval.

@@ -1,0 +1,13 @@
+b85ce9a528724d58e79b32a0ecfcef3967d1cfecb9582eff5a000f042735c8e3  3d/R9-A-refined/R9-A-refined-headliner.blend
+ea878fb6a61e9c2e5580e87965b38b578cf72022afb3ce19f20a1654ed2abcfe  3d/R9-A-refined/audit.json
+bc14888223b5d8a827c70acde889b925cf0513bf1b0c4aa4987e4447b3078df1  3d/R9-A-refined/inputs.sha256
+058a10b5b94580373362a8d961ea10021a6a71d49bbf502beda9b446e2797371  3d/R9-A-refined/renders/plan-clay.png
+87593a0d95d27d527aafc9dd7241423bc5f289c4cf95bb6b0234f09510711cce  3d/R9-A-refined/renders/opening-clay.png
+377d7ae929f6bde8c8ff8ab52cb3ebbb8b23908a6e5c43b21f10965428fb08d1  3d/R9-A-refined/renders/assembly.json
+655c06bcc3aa8efa0255a539f1371fbe76d6d8fa852f9fb26ed2439a1d78d05c  3d/R9-A/inputs.sha256
+e210a49d462d0785646be48ce21fc86d0e9227494856399a690108119f2e3e19  3d/R9-A/build.py
+cbdbad1a82e9ddf53c0584052a251391e8d9f476d09a5c61974446e714d4b56c  3d/R9-A/audit.py
+e56b43b3bd3d7d4a9fc1ec130c27e7c21ff14338b332c252c305d7c645a2c1fa  3d/R9-A/review.py
+70bef474b7161f0da87456a836c4f7c43cd2f7c897110ff3f5cd571126820dd8  .agents/skills/autolab-premium-cabin-modeling/scripts/audit_master.py
+563b77e205f6340a662bda4612153ed7d8434ce9d863ae61bf2776b7dfc39909  3d/workspace/build_pipeline/original/.agents/skills/realistic-3d-craft/scripts/compare_to_reference.py
+dda1ef760a6c193603dcdf7d80449fc4876857defaa57ba6f41b6b60afe4c9bb  3d/R9-A-refined/derive.py

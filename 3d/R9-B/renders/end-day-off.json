@@ -1,0 +1,19 @@
+{
+  "view": "end",
+  "eye": [
+    0.039,
+    0.577,
+    1.529
+  ],
+  "target": [
+    0.03615,
+    0.61258,
+    1.58596
+  ],
+  "lensOrNegativeOrtho": 55,
+  "rig": "day",
+  "exposure": -1.1299999952316284,
+  "strength": 0.0,
+  "glow": false,
+  "context": null
+}

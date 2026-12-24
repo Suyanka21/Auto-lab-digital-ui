@@ -1,5 +1,7 @@
 # Devin: start here
 
+**Current stage (24 December 2026): [R9-B-refined](3d/R9-B-refined/README.md), waiting for owner visual approval.** Work is on branch `devin/r5-a-front-seat-form`. R10 (cabin shell) must not start before that approval. Read [current state](3d/STATE.md) and the [assessment and sequence](3d/R9-B-refined/ASSESSMENT.md). The rest of this page is the original R4 handover, kept as a record.
+
 **Repository:** Suyanka21/Auto-lab-digital-ui
 **Handover branch:** `chore/autolab-r4-devin-handover`
 **Base:** `cd0760e` (includes merged reference-pack PR #7). Do not switch to the original AUTOLAB-DIGITAL-SHOWROOM repository.

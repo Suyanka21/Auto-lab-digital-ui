@@ -1,0 +1,19 @@
+{
+  "view": "visor",
+  "eye": [
+    -0.27,
+    0.02,
+    0.91
+  ],
+  "target": [
+    -0.34,
+    -0.49,
+    1.5
+  ],
+  "lensOrNegativeOrtho": 45,
+  "rig": "day",
+  "exposure": -1.1299999952316284,
+  "strength": 0.0,
+  "glow": false,
+  "context": null
+}

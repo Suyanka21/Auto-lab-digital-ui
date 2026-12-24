@@ -1,0 +1,19 @@
+{
+  "view": "pod",
+  "eye": [
+    0.102,
+    -0.288,
+    1.259
+  ],
+  "target": [
+    0,
+    -0.508,
+    1.493
+  ],
+  "lensOrNegativeOrtho": 38,
+  "rig": "day",
+  "exposure": -1.1299999952316284,
+  "strength": 0.0,
+  "glow": false,
+  "context": null
+}

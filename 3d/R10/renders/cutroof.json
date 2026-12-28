@@ -1,0 +1,21 @@
+{
+ "eye": [
+  0,
+  0.45,
+  6
+ ],
+ "target": [
+  0,
+  0.4501,
+  0
+ ],
+ "lensOrNegativeOrtho": -3.8,
+ "hidden": [
+  "Shell • roof skin",
+  "Headliner • R9-B-refined copy"
+ ],
+ "samples": 28,
+ "percent": 100,
+ "exposure": 0.2,
+ "mode": "day"
+}

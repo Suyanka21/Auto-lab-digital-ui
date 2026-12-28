@@ -1,0 +1,476 @@
+{
+ "transforms": {
+  "Shell • floor, tunnel, mounts": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Shell • left side": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Shell • right side": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Shell • screens and tailgate": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Shell • roof skin": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Cockpit • dash, steering, console": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Front seats": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Rear bench": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • front left • driver • approved trim": [
+   0.0,
+   1.0,
+   0.0,
+   0.848,
+   -1.0,
+   0.0,
+   0.0,
+   -0.117,
+   0.0,
+   0.0,
+   1.0,
+   0.19,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • front left • driver • R10 closure": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • front right • passenger • approved trim": [
+   0.0,
+   -1.0,
+   0.0,
+   -0.848,
+   1.0,
+   0.0,
+   0.0,
+   -0.117,
+   0.0,
+   0.0,
+   1.0,
+   0.19,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • front right • passenger • R10 closure": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • rear left • approved trim": [
+   0.0,
+   1.0,
+   0.0,
+   0.905,
+   -1.0,
+   0.0,
+   0.0,
+   1.056,
+   0.0,
+   0.0,
+   1.0,
+   0.361,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • rear left • R10 closure": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • rear right • approved trim": [
+   0.0,
+   -1.0,
+   0.0,
+   -0.905,
+   1.0,
+   0.0,
+   0.0,
+   1.056,
+   0.0,
+   0.0,
+   1.0,
+   0.361,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Door • rear right • R10 closure": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "geometry": {
+  "Cockpit • dash, steering, console": [
+   "961424566d91ffe6edc8eb619fc82bc88a9cdaec3d2e2e0faddf3a00caa15c09",
+   963916
+  ],
+  "Front seats": [
+   "aee8c8719d6f2243ebdf9963a64cfbf06c7aec4fb537a740ccdd3e7f7b19a039",
+   333384
+  ],
+  "Rear bench": [
+   "c1f310d982222f6b2bc3c203d26a9c7de1b47888669660786ca951c8e9a8d689",
+   394498
+  ],
+  "Headliner": [
+   "24abed021674d48574009fae386316ead53e3253a39768fc3bbcf8833ee17fa5",
+   1364584
+  ],
+  "Door • front left • driver • approved trim": [
+   "18e6ffabd3b581a853dcf7e69da1060392b971d1af19d069552a06e8a198957d",
+   719424
+  ],
+  "Door • front right • passenger • approved trim": [
+   "fcd293536cdce860ac8efa0e9144299fbe8bc97001b745c4fa38d0d375c85c1d",
+   712960
+  ],
+  "Door • rear left • approved trim": [
+   "7b542b1138a51d726c9833caacd1df9313d8112e4d00f911fc11c3ec5c2ce87b",
+   1208760
+  ],
+  "Door • rear right • approved trim": [
+   "980f20e7d52b628cf9687899031d9ee975ccd4d91e0851e4ca6ebc4c1019b0af",
+   1208760
+  ],
+  "Shell • floor, tunnel, mounts": [
+   "1ada936a202a98d23f3df7e259ddc11fe9ad0f132bbb32c42d5dd14599bc1a9a",
+   56224
+  ],
+  "Shell • left side": [
+   "3ea7c967d7c7a68c1e6db482cb4cb350cc9c72e49aadc0a969d4d007ce90a5c0",
+   81556
+  ],
+  "Shell • right side": [
+   "f001150798e06d4b4263ba64fc48f3907057a080a080a0c381ba00ef558122a4",
+   81556
+  ],
+  "Shell • screens and tailgate": [
+   "94577a1e4f85d506a0bc85d7df1729930f0a01931d25fd38003a1a2849b84165",
+   35808
+  ],
+  "Shell • roof skin": [
+   "8f80dff0d7134a6d8d82e5eea9b3c107408057f1af6eed96e1a65fef2fb49ca0",
+   26160
+  ],
+  "Door • front left • driver • R10 closure": [
+   "e7f96d7112c5fdf927b60575484d23d43d69b06f17c2f4161fca53e3bad43108",
+   34414
+  ],
+  "Door • front right • passenger • R10 closure": [
+   "4a7375bd2a5cdafe1e255569a9c269c768b4fec6deca8ce3b6e1da2298379652",
+   34414
+  ],
+  "Door • rear left • R10 closure": [
+   "73ea820a266d8f2399ec110d398a43163f294cb9c83a747c54d02bf63acc44fb",
+   30796
+  ],
+  "Door • rear right • R10 closure": [
+   "fe5ee193f168caabd737c2e02738f3d61b5b473d5d69cfc5c054cb98ee735e18",
+   30796
+  ]
+ },
+ "shellVersusApproved": {},
+ "closureVersusShell": {},
+ "approvedVersusApproved": {},
+ "clearanceMm": {
+  "Shell • floor, tunnel, mounts / Cockpit • dash, steering, console": [
+   4.29,
+   "Armrest • supporting bin",
+   "Floor carpet and bulkheads"
+  ],
+  "Shell • floor, tunnel, mounts / Front seats": [
+   0.05,
+   "Foot • outboard front",
+   "L • Front seat mount outboard front"
+  ],
+  "Shell • floor, tunnel, mounts / Rear bench": [
+   0.05,
+   "Foot • 1",
+   "Rear bench mount 1"
+  ],
+  "Shell • left side / Door • front left • driver • approved trim": [
+   3.71,
+   "L • Front aperture seal",
+   "Structural_carrier"
+  ],
+  "Shell • left side / Door • rear left • approved trim": [
+   2.63,
+   "Integrated_speaker_shoulder.002",
+   "L • Rear aperture seal"
+  ],
+  "Shell • left side / Front seats": [
+   38.46,
+   "Foot • outboard front",
+   "L • Sill trim"
+  ],
+  "Shell • left side / Rear bench": [
+   78.79,
+   "Plinth • wide",
+   "L • Sill trim"
+  ],
+  "Shell • left side / Headliner": [
+   4.0,
+   "Canopy • wrapped aperture and returns",
+   "L • Roof side rail"
+  ],
+  "Shell • left side / Cockpit • dash, steering, console": [
+   21.22,
+   "L • Hinge pillar and cowl side trim",
+   "Driver • dashboard end cap"
+  ],
+  "Shell • screens and tailgate / Cockpit • dash, steering, console": [
+   7.38,
+   "Cowl closing shelf",
+   "Windscreen cowl • extended padded brow"
+  ],
+  "Shell • screens and tailgate / Headliner": [
+   4.35,
+   "Canopy • wrapped aperture and returns",
+   "Header closer • rear"
+  ],
+  "Shell • roof skin / Headliner": [
+   18.77,
+   "Roof skin",
+   "Moonroof • inset smoke panel"
+  ],
+  "Front seats / Door • front left • driver • approved trim": [
+   2.63,
+   "Recline paddle",
+   "Pocket_open_mouth_lip"
+  ],
+  "Front seats / Door • front right • passenger • approved trim": [
+   2.63,
+   "P • Recline paddle",
+   "Pocket_open_mouth_lip.001"
+  ]
+ },
+ "swing": {
+  "Door • front left • driver": {
+   "2": [],
+   "5": [],
+   "10": [],
+   "20": [],
+   "35": [],
+   "50": [],
+   "65": []
+  },
+  "Door • front right • passenger": {
+   "2": [],
+   "5": [],
+   "10": [],
+   "20": [],
+   "35": [],
+   "50": [],
+   "65": []
+  },
+  "Door • rear left": {
+   "2": [],
+   "5": [],
+   "10": [],
+   "20": [],
+   "35": [],
+   "50": [],
+   "65": []
+  },
+  "Door • rear right": {
+   "2": [],
+   "5": [],
+   "10": [],
+   "20": [],
+   "35": [],
+   "50": [],
+   "65": []
+  }
+ },
+ "duplicates": []
+}

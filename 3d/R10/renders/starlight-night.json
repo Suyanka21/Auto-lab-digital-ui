@@ -1,0 +1,18 @@
+{
+ "eye": [
+  0,
+  1.24,
+  1.2
+ ],
+ "target": [
+  0,
+  -0.35,
+  1.42
+ ],
+ "lensOrNegativeOrtho": 15,
+ "hidden": [],
+ "samples": 48,
+ "percent": 100,
+ "exposure": 4.1,
+ "mode": "night"
+}

@@ -1,0 +1,203 @@
+{
+ "libraries": {
+  "R6-B-refined/R6-B-refined-rear-bench.blend": "ba624e0c43720c2d842ad62b7432686eaca6d233fe487ac115b5b5fdf0b10434",
+  "R7-C1/R7-C1-cockpit.blend": "02a308194b0c52bbf49451dafd7a15defae87b0fabd2ade13d9566459d186250",
+  "R8-C/R8-C-rear-door.blend": "13e524eccf0d95f13d1fc7af1823d93c13370b0f0a3dd25ffbed2e429d2c9a1d",
+  "R8-D/R8-D-rear-door.blend": "76696abbd6251fdc64e2b0af6f0a4d83ba29f3b84d20da6b0a263c9b3cc41071",
+  "R8-E/R8-E-front-door.blend": "d51c73c89607c32a56052277c37d4832aab6d4563c9c3ff5de41d5b0bbb27631",
+  "R8-F/R8-F-passenger-front-door.blend": "03171f86cf65a764766198a34b06d36dcdf9bb9522875fa6c7551516b37f82ae"
+ },
+ "linkedR10Files": [
+  "R10-front-seats.blend",
+  "R10-shell.blend"
+ ],
+ "placement": "seven approved instances equal the R8-F frame",
+ "doors": {
+  "FL": "Door • front left • driver",
+  "FR": "Door • front right • passenger",
+  "RL": "Door • rear left",
+  "RR": "Door • rear right"
+ },
+ "headliner": "92 meshes identical to R9-B-refined",
+ "starControls": {
+  "enabled": false,
+  "intensity": 3.0
+ },
+ "seatChanges": [
+  "P • Recline paddle",
+  "Recline paddle"
+ ],
+ "shell": {
+  "R10_BODY_L": {
+   "L • A-pillar outer": "71abd6664f1120d7895527dc8140a3a388213fdfda60b3417ec311dfa4071504",
+   "L • A-pillar trim": "0f6301f11b1ea541781d65a309dec328805e968aba1b171e93f8594545802c01",
+   "L • B-pillar inner stop plate": "dc4003871f5349559ec104b7490a1d1d047371ef560598cbb55efda1e3d4c5cd",
+   "L • B-pillar lower trim": "4b55348e577598d672fa7111e9f0b56ada4e232411cc227ad7b15cefca5a3c5e",
+   "L • B-pillar outer applique": "ec201c5521d5ee9bdb644c257f2a1f2a90d782a32faf9f3e477a7e09b038f676",
+   "L • B-pillar shut-line plate": "0236a018663194e829d840b0e6381e4374257ab4c1d549e36700e040c089a5ea",
+   "L • B-pillar upper trim": "61236eee5951f93d4b933a0fbc3230b235dfe4654e90fd84eae06edd1d658422",
+   "L • C and D-pillar outer": "c6f7a2e8f600a09964c0b45398b7791713ceec089781747a3bf129d468c0ed0a",
+   "L • C and D-pillar trim": "9904a046d28313a4651345a4d348e7b7c9b38f0f2ae6dc94018a3c2d1eb31e82",
+   "L • C-pillar inner stop plate": "2a497b4323d8a4b6dfa46a2773d607da4642204491f6caedcce3c9ab809e1568",
+   "L • Cowl side trim": "e577d414ca57dee0b4ff1c09bb1304b85c22245be6de59e2aa3e0b789ceb37c4",
+   "L • Fender section": "3d7f443933e37441af6b57a09ff67e6782683b5a58367b08620d48ec76de4a55",
+   "L • Front aperture seal": "adcb9e1704985e055a409cd9ffaf846d65ee039f5f5afeed4dd196869c7467d6",
+   "L • Front belt guide": "f39a8b9b6717b451c1339367fa33e5be44bd9da1334d8f5d50a4679d7f7265e2",
+   "L • Front belt lower cover": "4d79a0bbb96794e7ffc47ad4b7c7cb9b417d93ca84a028507985b76cf0fc8454",
+   "L • Front belt webbing": "b2da4891a915334e3f6e5fa565b484c4a48891226d84480017ce00af41cdff1b",
+   "L • Front quarter glass": "f99e7be4303e845066d187faf9575678d87a5095bbabcd34c788d15e7036d299",
+   "L • Front sill plate": "bf3b48e0536adae9b7f71a741218d46c40978757b9e11b23c23ddb62c8edb32c",
+   "L • Hinge pillar and cowl side trim": "b1537ddbc3107a5e72fc61b1b821cd3c6ae28f5e3ba745c4e696a12e270dbad3",
+   "L • Liner edge finisher": "10067dd500df3fc82e49119387399eac9d1bf590cee633543c2da1d010ab3ee8",
+   "L • Quarter division post": "3932919adf8c83fe3c915160b1f115d8c6e1884178457f972c2f8eb4a2b3d8bf",
+   "L • Quarter skin": "dd6fe25e732afe11324a47d46e41b011322db10f403eaf970b601bdeaa8703a0",
+   "L • Rear aperture seal": "37972f50dd398732ffea3668bdae3e3e18e296c5425e5422019b2ffed15ad805",
+   "L • Rear belt guide": "64659470260d782cf9d59bdc5fa87f69bb6f3e81e03126c92489d378035783fc",
+   "L • Rear quarter glass": "5eca1af0687582229b2e68a3f9246fc491c3c2552fc06581d90b94f171fd2288",
+   "L • Rear quarter lower trim": "f8c8170888522d816a76f88f7e4cffb95a680d9f3d430b2e3c2526e3a7fd588b",
+   "L • Rocker skin": "f589fd7418e205b74ecdc07ebc7a55421d09ef64a88642c29e41cbb1376dd7c9",
+   "L • Roof side rail": "888dad2c073ef91573960afc2337cd85b12279687a9e2e6aa2b748eae23f18ff",
+   "L • Sill trim": "cb859772e8a05237146d30dacd5e2c8272fb29a571557f575b47fc5da765e5cf",
+   "L • Window frame stop lip": "5147e7b4f4cc5f209ce417bcdd83766b89551c68dfa8c8e1c99f9d034918fbae"
+  },
+  "R10_BODY_R": {
+   "R • A-pillar outer": "8d607cc7d4156fee2feea5e88670bbe5e72c92480d1a112eab730b715d04ebac",
+   "R • A-pillar trim": "934607f2ae04516c7addf923f8be4ddd49a4b8ce8ccf055c46cfdf372d69cb7c",
+   "R • B-pillar inner stop plate": "2f66a47970576d310847b9893c8c40cbde542bc84bd199dff15b507f19f92ca9",
+   "R • B-pillar lower trim": "951c2445cf3ea62c10f03c2a3ae8d71b955ddda15e9e5a795e1052f8287ca068",
+   "R • B-pillar outer applique": "e2c181010c848820d74a7e475570d5b3521ab922fad25036a6658612897d05ed",
+   "R • B-pillar shut-line plate": "b924ea032b72e3b67e6a05e43260f95edaff66050aaebc344d535023572ad3ec",
+   "R • B-pillar upper trim": "70d392fb79165d1e623adec7bb3c35df937186007945f9d46ff31eb2e01fa738",
+   "R • C and D-pillar outer": "4f6b365d78302f3fe51c5c47ad68485ee4daaa6eed686656ac70a00f04e48a93",
+   "R • C and D-pillar trim": "2354d07012741d0c0087b828be54136728cd73b347e483d961d1ebb16d04ebc1",
+   "R • C-pillar inner stop plate": "3c6713550e927144ba8217e23425b2644489c368f070247d4dcbbfaf87774e7d",
+   "R • Cowl side trim": "da25808228cb07eba5bc723db3ec4c843fea2300d7818e82f943087d82240e1d",
+   "R • Fender section": "4ea167bd5db1d9b0e33a88af13e4a99d8c4869298068c9742819ce34b8205bdf",
+   "R • Front aperture seal": "db4b8e0a458e15eb985492cf51a74fe8c4cba808b8277171af638e3d4a62ac3b",
+   "R • Front belt guide": "dc8a9dee115ed724a01bac0339d97fa8d73f703f18014fdd7c3a5d3cf89ebcc5",
+   "R • Front belt lower cover": "15f485d02ca193ffd55d5a7fd4bb28c91937d22f2a99d816be20e7720fb192bb",
+   "R • Front belt webbing": "e6dd7893bf498d87567234f7d8e4f468af9e17bd9a13525281f7256d2a8795dc",
+   "R • Front quarter glass": "76e9825fdbf35b4fb2b96f407dc7d11fe5d2b6b8ff2cbadaa1b73d5953086bee",
+   "R • Front sill plate": "ba1c0ea6e48d316daf29a15124d7a6fb5c8e35c554a61813a3241a05f26eb939",
+   "R • Hinge pillar and cowl side trim": "7541484a68919b6ddcf3c290e3c77eaacfdb7dc1bf12ee64e8b39c317792c529",
+   "R • Liner edge finisher": "693550985fbbcec2d550b8ea7338a8e0cbc74b9e45949854ba5cf83e16abd745",
+   "R • Quarter division post": "c7c5f76c92bcef1f5b6bcd786eeecf63434a660928cfcbe834332f4926bc00b0",
+   "R • Quarter skin": "aa9ec01f399a70f0f5e45f84bd5c0e3dce2a11b47677ca1236526954249053db",
+   "R • Rear aperture seal": "bea636f52c79ec5167bbab1ebd7c562b04c49eb289409f463fdfd7f43071f30a",
+   "R • Rear belt guide": "492b439804b7cc2e125b766e540a35cf4a597aaf5d53f54d0079da6b64756ec1",
+   "R • Rear quarter glass": "664d64defa75b3ba2e76c09376109bca8a889edf0fa37052b83dab24fb09c476",
+   "R • Rear quarter lower trim": "9e27f6f43a6be480e9a1b4c6f9ddbb94d60bdc7fa2cf3bd0f2c2df6f6bfcdbad",
+   "R • Rocker skin": "8954e1c0152fff841eba072026918c8e9421e7bf8920d8bd64a08258100f5a26",
+   "R • Roof side rail": "80221c4f77971c362482fe29138dc1c7c3f3507c5325cfff64a5db003f12fc65",
+   "R • Sill trim": "c3d7ce3b53f01973b08b96e79a12b1aad2e04adabed4f7b15b6684133abd0082",
+   "R • Window frame stop lip": "3cfa50b1969160669a1cf608139c0ab5638eb35e361cc80590963e691e83efba"
+  },
+  "R10_FLOOR": {
+   "Floor carpet and bulkheads": "2d3ec6d745de4559ef6f4ffb2eef9c6943a8bb5c188a087647dcebab2323aaa0",
+   "L • Front seat mount inboard front": "ea1e941b46a30ce30c0ff22c11020d8288f6a9f666f6485350f921c62c0999ff",
+   "L • Front seat mount inboard rear": "2c2f60374d7c16d199287b9d818e992696bc2f9b4636c4f5cd4da4d2984ac704",
+   "L • Front seat mount outboard front": "3b694845fa49622025e8757de86b11a03e194dbf54f3eee3ef2a77c9f5990503",
+   "L • Front seat mount outboard rear": "23124033c6b8ca76a34f5be15a63581709465d810c992572d30e9bb2644d63ce",
+   "Pedal arm • accelerator": "7cb46fa85206e7482beb8e1ca7894808d3c74ad703f6b354a28253084b10f764",
+   "Pedal arm • brake": "67c14d38d3aaffe1a98c9c43cf27a0305f2d7c03de9ff3f56f905e831a606a89",
+   "Pedal • accelerator": "2f1afa8afbf3cbb7a41be4dea5351cf2d4627dd7d0e3915d64e6a3c8a0c94d5d",
+   "Pedal • brake": "585e14da1e6f30862c7540444b69545f9d21c08478a94bdf991337d77810ecdc",
+   "R • Front seat mount inboard front": "241a3d874d724734d8aca56fad953c4d359d7dbc707477614ce9486582e51307",
+   "R • Front seat mount inboard rear": "69e9fc48e6efe192200c1aa3455aad0e8bec8fcbac3c4ee95020709f719303d6",
+   "R • Front seat mount outboard front": "ded38e11fa610b37ed114e9b525c84cb9197b0f8c18f68e92f10a8f6e12de5ed",
+   "R • Front seat mount outboard rear": "dac8a74f6a80beb1cd2809c9c8ae9819be56ddf79e3d4bd5fff90ca1332efdf9",
+   "Rear bench mount 1": "4f48e669b312dbf8050fc944612f2331fa98f6f0f7de7de45d496e2a52a6181e",
+   "Rear bench mount 2": "01f87a174719aebd973617bd4b2e32ff973ee0f480fa9be3b00a323aab58624e",
+   "Rear bench mount 3": "63e8fd4e1f7b3189d830739d602025e2bf8f85d76ce09964f66e509d8166fb74",
+   "Rear bench mount 4": "876b078fe15b1f745358ce75a5db6c9967d1e5ac38da067070d2ab28ee4a912b"
+  },
+  "R10_GLASS_AND_ENDS": {
+   "Cowl closing shelf": "72b434bdc08b71b76ee1ea50102e982200f106a39102140d933725afc5e6cd29",
+   "Header closer • front": "92ff7595bc50e7c0a9c29648761df3ad7824c5eadb55599ae01932eb2cc6b76a",
+   "Header closer • rear": "1141268cb79b49f4a18ee5a0dd377847b933746850372aed3c608b226cd07afe",
+   "Mirror • glass": "320d8610eb8b9970ca223906d06cf53f39a60f283ac9b0e325071c9bdd9a6dc0",
+   "Mirror • housing": "c056597d52e4bcfe3d7e91d72346fde2a1a21a1687c87cf9921cb7b6509f74e7",
+   "Mirror • stay": "f694979386b01f05a74a6e2c2b48c0d2802f26c6dd38c24e36114e53d18e69d3",
+   "Rear glass": "f3f0d3fe47e9cbfc6b4efe6da2887cb77ffe1ed46bc7fa08eb36d44afbc1bf5b",
+   "Roof edge closer • front": "926218764b5edc4f7cd436caecc30d8b7a2a095298e41606477e9b1aa3c5841d",
+   "Roof edge closer • rear": "41679ddc5265276c6252413d0e2f27439f44bcedea995042875bbd986329c80a",
+   "Tailgate skin": "1528c4f772feafedc6771bd018143f0ae03d3416852d68a0d791b73f401823d4",
+   "Tailgate trim": "0f0dcf210cfa50a1ee264c7f12802037111a604b2f7f03548e8919b8fcd90ee0",
+   "Windscreen": "b5034ac7bc72e79cc3484472c9feff6aa5228eeb1678bea2beaf2973879efbbb",
+   "Windscreen lower seal": "33ba552e364266640a47331b561efd9c30e2a7a29575e06e38a6ee42f8dc6a55"
+  },
+  "R10_ROOF_SKIN": {
+   "Roof skin": "fd97068c4179ec3bd0692e70b0d5794e185b745de17f9199360c2ab408d9ae82"
+  },
+  "R10_DOOR_FL": {
+   "L front door • belt ledge": "a2828f0667d94946eae2f7bea9c763ed9cd136ba07ab76e1b14942867ccda766",
+   "L front door • glass": "f1d0fdd44d81ea70587d10d16970cd6e5fe50a49f1ad8f68e4cd7a3b6f803b56",
+   "L front door • glass run seal": "926573bfb85987892b7d1f71b25745a02dee99de350417a0a560ec949df1c468",
+   "L front door • inner structure": "9dfb2c9f855a63b46f03bdd689744ba7f222bcdf088e6f561ea3616b91ba7df2",
+   "L front door • outer skin": "1b66ba33451e9a0d7c52ef3794022701442113a2d12057957919b6e42646020c",
+   "L front door • window frame": "3effb6cc8be4cd9759bf6be89ca40f0d0760a9b0851d2cda4213abe4a82cdbad"
+  },
+  "R10_DOOR_FR": {
+   "R front door • belt ledge": "a31edfdb07b9142b40f54cf5f36048a83084cb53b30af3830139b3c06cc17152",
+   "R front door • glass": "d51c03b49e5925df8ce25e481338daf66179047babfb6062b71598fd7b43d498",
+   "R front door • glass run seal": "ccf802560633cd128929555fa37e136ad0c92b8bdadcaa2f858218a5a48a541c",
+   "R front door • inner structure": "9ca46c0d8cc63c779d6a83f464b39af05063e0cf7d04ec724b7124bbc010610d",
+   "R front door • outer skin": "512a15271d7a2e2d837a4f7275775d056405be927c3d500f067e3a2d32ed59e6",
+   "R front door • window frame": "6a8e8fd236d9ee69e60926e6d604881dd1192d24283a60dc88ae10813cbd2a33"
+  },
+  "R10_DOOR_RL": {
+   "L rear door • belt ledge": "5ed8cfdbcf1157a0a30f777500d19164353f23ce1412ff415e07f13773a54d5c",
+   "L rear door • glass": "71cd1b527917b42c346f071613134b330fb34aaae92c25335a87241ff69f34a6",
+   "L rear door • glass run seal": "f92c7de029f3f6720e075d578e3eede2662a974673b214828bf5373810e8173c",
+   "L rear door • inner structure": "a2aed59e1f001f56a299bbb06272bd6303d42917b7cd40aa1aeb0f9ca8efe75d",
+   "L rear door • outer skin": "bbed4241242ca702040b08e9384567c617868b7c08582549710e5743c932e73c",
+   "L rear door • window frame": "315e00a7c95a5a9aec715ff966f2aebf3c7155e75cb8fe2d3ee8a690f9337270"
+  },
+  "R10_DOOR_RR": {
+   "R rear door • belt ledge": "3b7455c09828ace0c041c741f8be003bb558ba78c571189257d1a109c56c27e9",
+   "R rear door • glass": "e2a282e26f51a311dc9079b201ee29a0303e5729e83b44ed167a1ea0c99164cb",
+   "R rear door • glass run seal": "1815ce05d150b2d4f582d6b4739a37205988f6c5ccbe7a73ce9e31d7c3332e82",
+   "R rear door • inner structure": "8d577c882d4a4a270db2417e96927d605b72fcb6e4b3e90ffcc0653b424e47ba",
+   "R rear door • outer skin": "0defa2b0dee49adb92b2bb93f50028c74562e357034054d485837c043fe59e85",
+   "R rear door • window frame": "71765d24ad70c910bce1a0e25fbcb33c6dfdabc0a9f80f21dc8a765ca647d7c5"
+  }
+ },
+ "hierarchy": {
+  "R10 • Five-seat cabin": [
+   "Cockpit • dash, steering, console",
+   "Door • front left • driver",
+   "Door • front right • passenger",
+   "Door • rear left",
+   "Door • rear right",
+   "Front seats",
+   "Headliner • R9-B-refined copy",
+   "Rear bench",
+   "Shell"
+  ],
+  "Shell": [
+   "Shell • floor, tunnel, mounts",
+   "Shell • left side",
+   "Shell • right side",
+   "Shell • roof skin",
+   "Shell • screens and tailgate"
+  ],
+  "Headliner • R9-B-refined copy": [],
+  "Door • front left • driver": [
+   "Door • front left • driver • approved trim",
+   "Door • front left • driver • R10 closure"
+  ],
+  "Door • front right • passenger": [
+   "Door • front right • passenger • approved trim",
+   "Door • front right • passenger • R10 closure"
+  ],
+  "Door • rear left": [
+   "Door • rear left • approved trim",
+   "Door • rear left • R10 closure"
+  ],
+  "Door • rear right": [
+   "Door • rear right • approved trim",
+   "Door • rear right • R10 closure"
+  ]
+ },
+ "missingImages": []
+}

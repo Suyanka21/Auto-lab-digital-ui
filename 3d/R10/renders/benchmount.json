@@ -1,0 +1,22 @@
+{
+ "eye": [
+  -1.7,
+  0.35,
+  0.52
+ ],
+ "target": [
+  -0.45,
+  1.05,
+  0.3
+ ],
+ "lensOrNegativeOrtho": 34,
+ "hidden": [
+  "Shell • right side",
+  "Door • front right • passenger",
+  "Door • rear right"
+ ],
+ "samples": 28,
+ "percent": 100,
+ "exposure": 0.2,
+ "mode": "day"
+}

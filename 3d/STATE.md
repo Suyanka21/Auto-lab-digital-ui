@@ -38,3 +38,5 @@ The owner approved [R6-A](R6-A/README.md) for overall form, proportions and thre
 2026-12-15: [R9-A-refined approved](handover/R9-A-refined-APPROVAL.md) as final roof geometry. [R9-B](R9-B/README.md) is the separate material, smoked glass and fibre illumination review; no installation, runtime or shell approval.
 
 2026-12-24: the owner's execution plan asked for an independent R9-B review. R9-B was not recommended for approval. [R9-B-refined](R9-B-refined/README.md) corrects the night lighting, glass tint and studio reflection on a separate copy, and awaits owner visual approval. R10 has not started.
+
+2026-12-24: [R9-B-refined approved](handover/R9-B-refined-APPROVAL.md). The owner authorised [R10](R10/README.md), the cabin shell and five-seat assembly. R10 is published for visual and technical review. R11 must not start before that approval.

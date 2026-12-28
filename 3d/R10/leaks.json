@@ -1,0 +1,72 @@
+{
+ "rear seat": {
+  "rays": 60000,
+  "openCount": 0,
+  "nearShellMm": []
+ },
+ "driver": {
+  "rays": 60000,
+  "openCount": 1,
+  "nearShellMm": [
+   [
+    -601,
+    -1100,
+    1034
+   ]
+  ]
+ },
+ "front passenger": {
+  "rays": 60000,
+  "openCount": 1,
+  "nearShellMm": [
+   [
+    719,
+    -1100,
+    1041
+   ]
+  ]
+ },
+ "above bench": {
+  "rays": 60000,
+  "openCount": 1,
+  "nearShellMm": [
+   [
+    -800,
+    1462,
+    1387
+   ]
+  ]
+ },
+ "footwell": {
+  "rays": 60000,
+  "openCount": 2,
+  "nearShellMm": [
+   [
+    -800,
+    476,
+    1028
+   ],
+   [
+    -800,
+    568,
+    1019
+   ]
+  ]
+ },
+ "rear foot": {
+  "rays": 60000,
+  "openCount": 2,
+  "nearShellMm": [
+   [
+    800,
+    575,
+    916
+   ],
+   [
+    800,
+    578,
+    888
+   ]
+  ]
+ }
+}

@@ -1,0 +1,9945 @@
+{
+ "pair": {
+  "file": "3d/R5-D/R5-D-front-seat-pair.blend",
+  "sha256": "821b2a5695caad7dc71e7e80124c8984f77ac5298f912d4c11c524dae2d1d619",
+  "collection": "R5_D_FRONT_SEAT_PAIR",
+  "yawDeg": 0.0,
+  "locationMm": [
+   0,
+   0,
+   0
+  ],
+  "min": [
+   -707.0,
+   -321.0,
+   244.0
+  ],
+  "max": [
+   707.0,
+   501.4,
+   1304.9
+  ],
+  "triangles": 333384,
+  "parts": {
+   "Back • drawn lumbar insert": {
+    "min": [
+     267.7,
+     136.9,
+     444.8
+    ],
+    "max": [
+     582.3,
+     271.7,
+     875.0
+    ],
+    "triangles": 8160,
+    "materials": [
+     "Cognac • Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Back • upper centre yoke": {
+    "min": [
+     268.8,
+     228.3,
+     803.5
+    ],
+    "max": [
+     581.2,
+     385.7,
+     1098.1
+    ],
+    "triangles": 6560,
+    "materials": [
+     "Cognac • Yoke",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Back • outboard bolster": {
+    "min": [
+     525.9,
+     32.9,
+     438.6
+    ],
+    "max": [
+     665.9,
+     383.6,
+     1100.5
+    ],
+    "triangles": 6624,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Back • wraparound boxing": {
+    "min": [
+     170.2,
+     80.8,
+     447.9
+    ],
+    "max": [
+     679.8,
+     454.4,
+     1089.3
+    ],
+    "triangles": 19688,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Back • inboard bolster": {
+    "min": [
+     184.1,
+     32.9,
+     438.6
+    ],
+    "max": [
+     324.1,
+     383.6,
+     1100.5
+    ],
+    "triangles": 6624,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Back • lower return": {
+    "min": [
+     245.0,
+     135.4,
+     448.1
+    ],
+    "max": [
+     605.0,
+     255.4,
+     448.1
+    ],
+    "triangles": 259,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "Back • crown return": {
+    "min": [
+     258.6,
+     378.9,
+     1088.9
+    ],
+    "max": [
+     591.4,
+     431.8,
+     1088.9
+    ],
+    "triangles": 259,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "Cushion • inboard side boxing": {
+    "min": [
+     156.0,
+     -282.7,
+     397.4
+    ],
+    "max": [
+     185.6,
+     213.0,
+     546.6
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Cushion • inboard side boxing return": {
+    "min": [
+     156.0,
+     -233.5,
+     413.0
+    ],
+    "max": [
+     156.0,
+     177.1,
+     500.5
+    ],
+    "triangles": 111,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "Cushion • inboard thigh bolster": {
+    "min": [
+     177.3,
+     -320.8,
+     395.9
+    ],
+    "max": [
+     267.6,
+     247.9,
+     562.1
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Cushion • centre waterfall": {
+    "min": [
+     251.3,
+     -315.6,
+     395.9
+    ],
+    "max": [
+     598.7,
+     243.9,
+     529.8
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • Waterfall",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Cushion • outboard thigh bolster": {
+    "min": [
+     582.4,
+     -320.8,
+     395.9
+    ],
+    "max": [
+     672.7,
+     247.9,
+     562.1
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Cushion • outboard side boxing": {
+    "min": [
+     664.4,
+     -282.7,
+     397.4
+    ],
+    "max": [
+     694.0,
+     213.0,
+     546.6
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "Cushion • outboard side boxing return": {
+    "min": [
+     694.0,
+     -233.5,
+     413.0
+    ],
+    "max": [
+     694.0,
+     177.1,
+     500.5
+    ],
+    "triangles": 111,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "Restraint • adjustable pad": {
+    "min": [
+     285.2,
+     315.9,
+     1092.1
+    ],
+    "max": [
+     564.8,
+     501.4,
+     1304.9
+    ],
+    "triangles": 8704,
+    "materials": [
+     "Cognac • head restraint"
+    ]
+   },
+   "Guide • in": {
+    "min": [
+     340.6,
+     393.6,
+     1080.0
+    ],
+    "max": [
+     367.4,
+     420.4,
+     1091.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "Post • in": {
+    "min": [
+     347.1,
+     400.1,
+     1077.0
+    ],
+    "max": [
+     360.9,
+     413.9,
+     1105.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Guide • out": {
+    "min": [
+     482.6,
+     393.6,
+     1080.0
+    ],
+    "max": [
+     509.4,
+     420.4,
+     1091.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "Post • out": {
+    "min": [
+     489.1,
+     400.1,
+     1077.0
+    ],
+    "max": [
+     502.9,
+     413.9,
+     1105.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Rear • molded lower carrier": {
+    "min": [
+     195.0,
+     251.2,
+     468.3
+    ],
+    "max": [
+     655.0,
+     428.4,
+     934.6
+    ],
+    "triangles": 33728,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "Apron • under-cushion cradle": {
+    "min": [
+     240.1,
+     -312.3,
+     296.6
+    ],
+    "max": [
+     609.9,
+     283.9,
+     461.1
+    ],
+    "triangles": 5440,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "Shield • outboard control carrier": {
+    "min": [
+     610.9,
+     -307.0,
+     296.6
+    ],
+    "max": [
+     696.0,
+     279.0,
+     542.3
+    ],
+    "triangles": 4800,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "Shield • inboard plain": {
+    "min": [
+     154.0,
+     -307.0,
+     296.6
+    ],
+    "max": [
+     239.1,
+     279.0,
+     542.3
+    ],
+    "triangles": 4800,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "Lumbar dial": {
+    "min": [
+     684.2,
+     74.4,
+     382.4
+    ],
+    "max": [
+     707.0,
+     123.6,
+     431.6
+    ],
+    "triangles": 1152,
+    "materials": [
+     "Study • controls"
+    ]
+   },
+   "Recline paddle": {
+    "min": [
+     684.2,
+     14.0,
+     351.4
+    ],
+    "max": [
+     707.0,
+     48.0,
+     410.6
+    ],
+    "triangles": 1152,
+    "materials": [
+     "Study • controls"
+    ]
+   },
+   "Position paddle": {
+    "min": [
+     684.2,
+     -91.4,
+     351.3
+    ],
+    "max": [
+     707.0,
+     -10.6,
+     378.7
+    ],
+    "triangles": 1152,
+    "materials": [
+     "Study • controls"
+    ]
+   },
+   "Runner • outboard": {
+    "min": [
+     587.0,
+     -293.0,
+     257.0
+    ],
+    "max": [
+     631.0,
+     258.0,
+     279.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Slider • outboard": {
+    "min": [
+     593.0,
+     -248.0,
+     264.0
+    ],
+    "max": [
+     625.0,
+     226.0,
+     291.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "Foot • outboard front": {
+    "min": [
+     586.0,
+     -321.0,
+     244.0
+    ],
+    "max": [
+     632.0,
+     -222.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Riser • outboard front": {
+    "min": [
+     595.0,
+     -270.7,
+     275.0
+    ],
+    "max": [
+     623.0,
+     -212.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "Foot • outboard rear": {
+    "min": [
+     586.0,
+     190.0,
+     244.0
+    ],
+    "max": [
+     632.0,
+     289.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Riser • outboard rear": {
+    "min": [
+     595.0,
+     183.3,
+     275.0
+    ],
+    "max": [
+     623.0,
+     241.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "Runner • inboard": {
+    "min": [
+     219.0,
+     -293.0,
+     257.0
+    ],
+    "max": [
+     263.0,
+     258.0,
+     279.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Slider • inboard": {
+    "min": [
+     225.0,
+     -248.0,
+     264.0
+    ],
+    "max": [
+     257.0,
+     226.0,
+     291.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "Foot • inboard front": {
+    "min": [
+     218.0,
+     -321.0,
+     244.0
+    ],
+    "max": [
+     264.0,
+     -222.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Riser • inboard front": {
+    "min": [
+     227.0,
+     -270.7,
+     275.0
+    ],
+    "max": [
+     255.0,
+     -212.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "Foot • inboard rear": {
+    "min": [
+     218.0,
+     190.0,
+     244.0
+    ],
+    "max": [
+     264.0,
+     289.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "Riser • inboard rear": {
+    "min": [
+     227.0,
+     183.3,
+     275.0
+    ],
+    "max": [
+     255.0,
+     241.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "P • Back • drawn lumbar insert": {
+    "min": [
+     -582.3,
+     136.9,
+     444.8
+    ],
+    "max": [
+     -267.7,
+     271.7,
+     875.0
+    ],
+    "triangles": 8160,
+    "materials": [
+     "P • Cognac • Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Back • upper centre yoke": {
+    "min": [
+     -581.2,
+     228.3,
+     803.5
+    ],
+    "max": [
+     -268.8,
+     385.7,
+     1098.1
+    ],
+    "triangles": 6560,
+    "materials": [
+     "P • Cognac • Yoke",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Back • outboard bolster": {
+    "min": [
+     -665.9,
+     32.9,
+     438.6
+    ],
+    "max": [
+     -525.9,
+     383.6,
+     1100.5
+    ],
+    "triangles": 6624,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Back • wraparound boxing": {
+    "min": [
+     -679.8,
+     80.8,
+     447.9
+    ],
+    "max": [
+     -170.2,
+     454.4,
+     1089.3
+    ],
+    "triangles": 19688,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Back • inboard bolster": {
+    "min": [
+     -324.1,
+     32.9,
+     438.6
+    ],
+    "max": [
+     -184.1,
+     383.6,
+     1100.5
+    ],
+    "triangles": 6624,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Back • lower return": {
+    "min": [
+     -605.0,
+     135.4,
+     448.1
+    ],
+    "max": [
+     -245.0,
+     255.4,
+     448.1
+    ],
+    "triangles": 259,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "P • Back • crown return": {
+    "min": [
+     -591.4,
+     378.9,
+     1088.9
+    ],
+    "max": [
+     -258.6,
+     431.8,
+     1088.9
+    ],
+    "triangles": 259,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "P • Cushion • inboard side boxing": {
+    "min": [
+     -185.6,
+     -282.7,
+     397.4
+    ],
+    "max": [
+     -156.0,
+     213.0,
+     546.6
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Cushion • inboard side boxing return": {
+    "min": [
+     -156.0,
+     -233.5,
+     413.0
+    ],
+    "max": [
+     -156.0,
+     177.1,
+     500.5
+    ],
+    "triangles": 111,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "P • Cushion • inboard thigh bolster": {
+    "min": [
+     -267.6,
+     -320.8,
+     395.9
+    ],
+    "max": [
+     -177.3,
+     247.9,
+     562.1
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Cushion • centre waterfall": {
+    "min": [
+     -598.7,
+     -315.6,
+     395.9
+    ],
+    "max": [
+     -251.3,
+     243.9,
+     529.8
+    ],
+    "triangles": 9768,
+    "materials": [
+     "P • Cognac • Waterfall",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Cushion • outboard thigh bolster": {
+    "min": [
+     -672.7,
+     -320.8,
+     395.9
+    ],
+    "max": [
+     -582.4,
+     247.9,
+     562.1
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Cushion • outboard side boxing": {
+    "min": [
+     -694.0,
+     -282.7,
+     397.4
+    ],
+    "max": [
+     -664.4,
+     213.0,
+     546.6
+    ],
+    "triangles": 9768,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "P • Cushion • outboard side boxing return": {
+    "min": [
+     -694.0,
+     -233.5,
+     413.0
+    ],
+    "max": [
+     -694.0,
+     177.1,
+     500.5
+    ],
+    "triangles": 111,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "P • Restraint • adjustable pad": {
+    "min": [
+     -564.8,
+     315.9,
+     1092.1
+    ],
+    "max": [
+     -285.2,
+     501.4,
+     1304.9
+    ],
+    "triangles": 8704,
+    "materials": [
+     "Cognac • head restraint"
+    ]
+   },
+   "P • Guide • in": {
+    "min": [
+     -367.4,
+     393.6,
+     1080.0
+    ],
+    "max": [
+     -340.6,
+     420.4,
+     1091.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "P • Post • in": {
+    "min": [
+     -360.9,
+     400.1,
+     1077.0
+    ],
+    "max": [
+     -347.1,
+     413.9,
+     1105.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Guide • out": {
+    "min": [
+     -509.4,
+     393.6,
+     1080.0
+    ],
+    "max": [
+     -482.6,
+     420.4,
+     1091.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "P • Post • out": {
+    "min": [
+     -502.9,
+     400.1,
+     1077.0
+    ],
+    "max": [
+     -489.1,
+     413.9,
+     1105.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Rear • molded lower carrier": {
+    "min": [
+     -655.0,
+     251.2,
+     468.3
+    ],
+    "max": [
+     -195.0,
+     428.4,
+     934.6
+    ],
+    "triangles": 33728,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "P • Apron • under-cushion cradle": {
+    "min": [
+     -609.9,
+     -312.3,
+     296.6
+    ],
+    "max": [
+     -240.1,
+     283.9,
+     461.1
+    ],
+    "triangles": 5440,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "P • Shield • outboard control carrier": {
+    "min": [
+     -696.0,
+     -307.0,
+     296.6
+    ],
+    "max": [
+     -610.9,
+     279.0,
+     542.3
+    ],
+    "triangles": 4800,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "P • Shield • inboard plain": {
+    "min": [
+     -239.1,
+     -307.0,
+     296.6
+    ],
+    "max": [
+     -154.0,
+     279.0,
+     542.3
+    ],
+    "triangles": 4800,
+    "materials": [
+     "Study • structural graphite"
+    ]
+   },
+   "P • Lumbar dial": {
+    "min": [
+     -707.0,
+     74.4,
+     382.4
+    ],
+    "max": [
+     -684.2,
+     123.6,
+     431.6
+    ],
+    "triangles": 1152,
+    "materials": [
+     "Study • controls"
+    ]
+   },
+   "P • Recline paddle": {
+    "min": [
+     -707.0,
+     14.0,
+     351.4
+    ],
+    "max": [
+     -684.2,
+     48.0,
+     410.6
+    ],
+    "triangles": 1152,
+    "materials": [
+     "Study • controls"
+    ]
+   },
+   "P • Position paddle": {
+    "min": [
+     -707.0,
+     -91.4,
+     351.3
+    ],
+    "max": [
+     -684.2,
+     -10.6,
+     378.7
+    ],
+    "triangles": 1152,
+    "materials": [
+     "Study • controls"
+    ]
+   },
+   "P • Runner • outboard": {
+    "min": [
+     -631.0,
+     -293.0,
+     257.0
+    ],
+    "max": [
+     -587.0,
+     258.0,
+     279.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Slider • outboard": {
+    "min": [
+     -625.0,
+     -248.0,
+     264.0
+    ],
+    "max": [
+     -593.0,
+     226.0,
+     291.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "P • Foot • outboard front": {
+    "min": [
+     -632.0,
+     -321.0,
+     244.0
+    ],
+    "max": [
+     -586.0,
+     -222.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Riser • outboard front": {
+    "min": [
+     -623.0,
+     -270.7,
+     275.0
+    ],
+    "max": [
+     -595.0,
+     -212.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "P • Foot • outboard rear": {
+    "min": [
+     -632.0,
+     190.0,
+     244.0
+    ],
+    "max": [
+     -586.0,
+     289.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Riser • outboard rear": {
+    "min": [
+     -623.0,
+     183.3,
+     275.0
+    ],
+    "max": [
+     -595.0,
+     241.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "P • Runner • inboard": {
+    "min": [
+     -263.0,
+     -293.0,
+     257.0
+    ],
+    "max": [
+     -219.0,
+     258.0,
+     279.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Slider • inboard": {
+    "min": [
+     -257.0,
+     -248.0,
+     264.0
+    ],
+    "max": [
+     -225.0,
+     226.0,
+     291.0
+    ],
+    "triangles": 572,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "P • Foot • inboard front": {
+    "min": [
+     -264.0,
+     -321.0,
+     244.0
+    ],
+    "max": [
+     -218.0,
+     -222.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Riser • inboard front": {
+    "min": [
+     -255.0,
+     -270.7,
+     275.0
+    ],
+    "max": [
+     -227.0,
+     -212.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   },
+   "P • Foot • inboard rear": {
+    "min": [
+     -264.0,
+     190.0,
+     244.0
+    ],
+    "max": [
+     -218.0,
+     289.0,
+     261.0
+    ],
+    "triangles": 380,
+    "materials": [
+     "Study • runner metal"
+    ]
+   },
+   "P • Riser • inboard rear": {
+    "min": [
+     -255.0,
+     183.3,
+     275.0
+    ],
+    "max": [
+     -227.0,
+     241.5,
+     329.7
+    ],
+    "triangles": 284,
+    "materials": [
+     "Study • dark steel"
+    ]
+   }
+  },
+  "empties": {
+   "Back • outboard bolster • topstitch": [
+    425.0,
+    0.0,
+    0.0
+   ],
+   "Back • inboard bolster • topstitch": [
+    425.0,
+    0.0,
+    0.0
+   ],
+   "Cushion • inboard thigh bolster • topstitch": [
+    425.0,
+    0.0,
+    0.0
+   ],
+   "Cushion • outboard thigh bolster • topstitch": [
+    425.0,
+    0.0,
+    0.0
+   ],
+   "Restraint • adjustable pad • topstitch": [
+    425.0,
+    0.0,
+    0.0
+   ],
+   "Lumbar • channel topstitch": [
+    425.0,
+    0.0,
+    0.0
+   ],
+   "Back • upper centre yoke • topstitch": [
+    425.0,
+    0.0,
+    0.0
+   ],
+   "P • Back • outboard bolster • topstitch": [
+    -425.0,
+    0.0,
+    0.0
+   ],
+   "P • Back • inboard bolster • topstitch": [
+    -425.0,
+    0.0,
+    0.0
+   ],
+   "P • Cushion • inboard thigh bolster • topstitch": [
+    -425.0,
+    0.0,
+    0.0
+   ],
+   "P • Cushion • outboard thigh bolster • topstitch": [
+    -425.0,
+    0.0,
+    0.0
+   ],
+   "P • Restraint • adjustable pad • topstitch": [
+    -425.0,
+    0.0,
+    0.0
+   ],
+   "P • Lumbar • channel topstitch": [
+    -425.0,
+    0.0,
+    0.0
+   ],
+   "P • Back • upper centre yoke • topstitch": [
+    -425.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "bench": {
+  "file": "3d/R6-B-refined/R6-B-refined-rear-bench.blend",
+  "sha256": "ba624e0c43720c2d842ad62b7432686eaca6d233fe487ac115b5b5fdf0b10434",
+  "collection": "R6_REAR_BENCH_MASTER",
+  "yawDeg": 0.0,
+  "locationMm": [
+   0,
+   0,
+   0
+  ],
+  "min": [
+   -718.7,
+   741.9,
+   255.0
+  ],
+  "max": [
+   718.7,
+   1523.8,
+   1328.9
+  ],
+  "triangles": 394498,
+  "parts": {
+   "Centre • backing": {
+    "min": [
+     -162.7,
+     1272.6,
+     515.1
+    ],
+    "max": [
+     162.7,
+     1491.3,
+     1112.9
+    ],
+    "triangles": 6656,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Centre • lower bolster": {
+    "min": [
+     -160.9,
+     1158.7,
+     488.0
+    ],
+    "max": [
+     160.9,
+     1280.7,
+     630.0
+    ],
+    "triangles": 21504,
+    "materials": [
+     "Cognac • surrounds"
+    ]
+   },
+   "Centre • headrest bridge": {
+    "min": [
+     -126.8,
+     1340.4,
+     1050.7
+    ],
+    "max": [
+     126.8,
+     1441.0,
+     1123.0
+    ],
+    "triangles": 21504,
+    "materials": [
+     "Cognac • surrounds"
+    ]
+   },
+   "Centre • stowed armrest": {
+    "min": [
+     -140.4,
+     1203.0,
+     624.7
+    ],
+    "max": [
+     140.4,
+     1417.4,
+     1053.0
+    ],
+    "triangles": 21504,
+    "materials": [
+     "Cognac • surrounds"
+    ]
+   },
+   "Centre • armrest pull": {
+    "min": [
+     -7.6,
+     1315.3,
+     1014.8
+    ],
+    "max": [
+     7.6,
+     1358.3,
+     1055.0
+    ],
+    "triangles": 576,
+    "materials": [
+     "Cognac • surrounds"
+    ]
+   },
+   "Headrest • LH": {
+    "min": [
+     -562.8,
+     1364.2,
+     1134.1
+    ],
+    "max": [
+     -321.2,
+     1523.8,
+     1328.9
+    ],
+    "triangles": 7680,
+    "materials": [
+     "Cognac • head restraint"
+    ]
+   },
+   "Guide • LH a": {
+    "min": [
+     -518.9,
+     1411.5,
+     1114.0
+    ],
+    "max": [
+     -495.1,
+     1436.6,
+     1127.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Post • LH a": {
+    "min": [
+     -512.9,
+     1418.3,
+     1118.0
+    ],
+    "max": [
+     -501.1,
+     1436.4,
+     1153.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Guide • LH b": {
+    "min": [
+     -388.9,
+     1411.5,
+     1114.0
+    ],
+    "max": [
+     -365.1,
+     1436.6,
+     1127.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Post • LH b": {
+    "min": [
+     -382.9,
+     1418.3,
+     1118.0
+    ],
+    "max": [
+     -371.1,
+     1436.4,
+     1153.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Headrest • RH": {
+    "min": [
+     321.2,
+     1364.2,
+     1134.1
+    ],
+    "max": [
+     562.8,
+     1523.8,
+     1328.9
+    ],
+    "triangles": 7680,
+    "materials": [
+     "Cognac • head restraint"
+    ]
+   },
+   "Guide • RH a": {
+    "min": [
+     365.1,
+     1411.5,
+     1114.0
+    ],
+    "max": [
+     388.9,
+     1436.6,
+     1127.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Post • RH a": {
+    "min": [
+     371.1,
+     1418.3,
+     1118.0
+    ],
+    "max": [
+     382.9,
+     1436.4,
+     1153.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Guide • RH b": {
+    "min": [
+     495.1,
+     1411.5,
+     1114.0
+    ],
+    "max": [
+     518.9,
+     1436.6,
+     1127.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Post • RH b": {
+    "min": [
+     501.1,
+     1418.3,
+     1118.0
+    ],
+    "max": [
+     512.9,
+     1436.4,
+     1153.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Headrest • centre": {
+    "min": [
+     -114.2,
+     1366.0,
+     1126.1
+    ],
+    "max": [
+     114.2,
+     1503.7,
+     1244.0
+    ],
+    "triangles": 7680,
+    "materials": [
+     "Cognac • head restraint"
+    ]
+   },
+   "Guide • centre a": {
+    "min": [
+     -70.9,
+     1411.5,
+     1114.0
+    ],
+    "max": [
+     -47.1,
+     1436.6,
+     1127.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Post • centre a": {
+    "min": [
+     -64.9,
+     1418.2,
+     1118.0
+    ],
+    "max": [
+     -53.1,
+     1434.7,
+     1145.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Guide • centre b": {
+    "min": [
+     47.1,
+     1411.5,
+     1114.0
+    ],
+    "max": [
+     70.9,
+     1436.6,
+     1127.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Post • centre b": {
+    "min": [
+     53.1,
+     1418.2,
+     1118.0
+    ],
+    "max": [
+     64.9,
+     1434.7,
+     1145.0
+    ],
+    "triangles": 896,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Plinth • narrow": {
+    "min": [
+     -713.9,
+     753.8,
+     332.2
+    ],
+    "max": [
+     -169.1,
+     1334.0,
+     544.8
+    ],
+    "triangles": 6400,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Rear load face • narrow": {
+    "min": [
+     -711.5,
+     1311.0,
+     513.1
+    ],
+    "max": [
+     -171.5,
+     1499.7,
+     1091.9
+    ],
+    "triangles": 8704,
+    "materials": [
+     "R6 • load face"
+    ]
+   },
+   "Plinth • wide": {
+    "min": [
+     -163.8,
+     753.8,
+     332.2
+    ],
+    "max": [
+     713.8,
+     1334.0,
+     544.8
+    ],
+    "triangles": 6400,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Rear load face • wide": {
+    "min": [
+     -161.2,
+     1311.0,
+     513.1
+    ],
+    "max": [
+     711.2,
+     1499.7,
+     1091.9
+    ],
+    "triangles": 8704,
+    "materials": [
+     "R6 • load face"
+    ]
+   },
+   "Pivot cover • LH": {
+    "min": [
+     -715.3,
+     1162.3,
+     420.3
+    ],
+    "max": [
+     -634.7,
+     1319.2,
+     638.6
+    ],
+    "triangles": 5632,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Pivot cover • RH": {
+    "min": [
+     634.7,
+     1162.3,
+     420.3
+    ],
+    "max": [
+     715.3,
+     1319.2,
+     638.6
+    ],
+    "triangles": 5632,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Foot • 1": {
+    "min": [
+     -643.0,
+     774.0,
+     255.0
+    ],
+    "max": [
+     -589.0,
+     1301.0,
+     351.9
+    ],
+    "triangles": 636,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Foot • 2": {
+    "min": [
+     -286.0,
+     774.0,
+     255.0
+    ],
+    "max": [
+     -232.0,
+     1301.0,
+     351.9
+    ],
+    "triangles": 636,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Foot • 3": {
+    "min": [
+     232.0,
+     774.0,
+     255.0
+    ],
+    "max": [
+     286.0,
+     1301.0,
+     351.9
+    ],
+    "triangles": 636,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Foot • 4": {
+    "min": [
+     589.0,
+     774.0,
+     255.0
+    ],
+    "max": [
+     643.0,
+     1301.0,
+     351.9
+    ],
+    "triangles": 636,
+    "materials": [
+     "R6 • pressed metal"
+    ]
+   },
+   "Receiver • 1": {
+    "min": [
+     -196.9,
+     1103.1,
+     431.5
+    ],
+    "max": [
+     -169.1,
+     1154.9,
+     514.9
+    ],
+    "triangles": 1152,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Release • 1": {
+    "min": [
+     -192.6,
+     1104.5,
+     511.1
+    ],
+    "max": [
+     -173.4,
+     1126.6,
+     518.9
+    ],
+    "triangles": 640,
+    "materials": [
+     "R6 • receiver release"
+    ]
+   },
+   "Receiver • 2": {
+    "min": [
+     -161.9,
+     1097.1,
+     431.5
+    ],
+    "max": [
+     -134.1,
+     1148.9,
+     514.9
+    ],
+    "triangles": 1152,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Release • 2": {
+    "min": [
+     -157.6,
+     1098.5,
+     511.1
+    ],
+    "max": [
+     -138.4,
+     1120.6,
+     518.9
+    ],
+    "triangles": 640,
+    "materials": [
+     "R6 • receiver release"
+    ]
+   },
+   "Receiver • 3": {
+    "min": [
+     152.1,
+     1103.1,
+     431.5
+    ],
+    "max": [
+     179.9,
+     1154.9,
+     514.9
+    ],
+    "triangles": 1152,
+    "materials": [
+     "R6 • structural graphite"
+    ]
+   },
+   "Release • 3": {
+    "min": [
+     156.4,
+     1104.5,
+     511.1
+    ],
+    "max": [
+     175.6,
+     1126.6,
+     518.9
+    ],
+    "triangles": 640,
+    "materials": [
+     "R6 • receiver release"
+    ]
+   },
+   "LH back • inner bolster": {
+    "min": [
+     -319.6,
+     1163.9,
+     482.5
+    ],
+    "max": [
+     -127.2,
+     1370.0,
+     961.1
+    ],
+    "triangles": 4650,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • inner shoulder wing": {
+    "min": [
+     -308.9,
+     1297.1,
+     866.8
+    ],
+    "max": [
+     -122.2,
+     1410.7,
+     1121.2
+    ],
+    "triangles": 3968,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • lower roll": {
+    "min": [
+     -574.8,
+     1178.2,
+     483.1
+    ],
+    "max": [
+     -306.4,
+     1198.0,
+     565.2
+    ],
+    "triangles": 3402,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • lumbar pad 1": {
+    "min": [
+     -399.0,
+     1181.2,
+     539.0
+    ],
+    "max": [
+     -273.1,
+     1324.0,
+     913.9
+    ],
+    "triangles": 2916,
+    "materials": [
+     "Rear • LH Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • lumbar pad 2": {
+    "min": [
+     -499.6,
+     1178.4,
+     538.8
+    ],
+    "max": [
+     -384.4,
+     1324.1,
+     919.2
+    ],
+    "triangles": 2916,
+    "materials": [
+     "Rear • LH Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • lumbar pad 3": {
+    "min": [
+     -596.7,
+     1181.2,
+     539.0
+    ],
+    "max": [
+     -485.0,
+     1324.0,
+     913.9
+    ],
+    "triangles": 2916,
+    "materials": [
+     "Rear • LH Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • shoulder yoke": {
+    "min": [
+     -649.8,
+     1305.0,
+     866.8
+    ],
+    "max": [
+     -194.4,
+     1380.6,
+     1100.9
+    ],
+    "triangles": 6966,
+    "materials": [
+     "Rear • LH Yoke",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • shoulder crest": {
+    "min": [
+     -639.9,
+     1369.3,
+     1067.5
+    ],
+    "max": [
+     -207.3,
+     1389.8,
+     1123.7
+    ],
+    "triangles": 3402,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • outer bolster": {
+    "min": [
+     -714.9,
+     1137.3,
+     483.1
+    ],
+    "max": [
+     -564.4,
+     1370.0,
+     961.1
+    ],
+    "triangles": 4650,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • outer shoulder wing": {
+    "min": [
+     -712.3,
+     1284.2,
+     866.8
+    ],
+    "max": [
+     -566.3,
+     1410.7,
+     1121.2
+    ],
+    "triangles": 3968,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • rear boxing": {
+    "min": [
+     -718.2,
+     1201.1,
+     483.1
+    ],
+    "max": [
+     -118.9,
+     1476.1,
+     1123.0
+    ],
+    "triangles": 23352,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH back • bottom return": {
+    "min": [
+     -684.8,
+     1164.4,
+     483.1
+    ],
+    "max": [
+     -199.2,
+     1248.9,
+     573.2
+    ],
+    "triangles": 225,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "LH back • top return": {
+    "min": [
+     -681.7,
+     1385.1,
+     1109.8
+    ],
+    "max": [
+     -146.0,
+     1451.0,
+     1122.7
+    ],
+    "triangles": 225,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "RH back • inner bolster": {
+    "min": [
+     127.2,
+     1163.9,
+     482.5
+    ],
+    "max": [
+     319.6,
+     1370.0,
+     961.1
+    ],
+    "triangles": 4650,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • inner shoulder wing": {
+    "min": [
+     122.2,
+     1297.1,
+     866.8
+    ],
+    "max": [
+     308.9,
+     1410.7,
+     1121.2
+    ],
+    "triangles": 3968,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • lower roll": {
+    "min": [
+     306.4,
+     1178.2,
+     483.1
+    ],
+    "max": [
+     574.8,
+     1198.0,
+     565.2
+    ],
+    "triangles": 3402,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • lumbar pad 1": {
+    "min": [
+     273.1,
+     1181.2,
+     539.0
+    ],
+    "max": [
+     399.0,
+     1324.0,
+     913.9
+    ],
+    "triangles": 2916,
+    "materials": [
+     "Rear • RH Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • lumbar pad 2": {
+    "min": [
+     384.4,
+     1178.4,
+     538.8
+    ],
+    "max": [
+     499.6,
+     1324.1,
+     919.2
+    ],
+    "triangles": 2916,
+    "materials": [
+     "Rear • RH Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • lumbar pad 3": {
+    "min": [
+     485.0,
+     1181.2,
+     539.0
+    ],
+    "max": [
+     596.7,
+     1324.0,
+     913.9
+    ],
+    "triangles": 2916,
+    "materials": [
+     "Rear • RH Lumbar",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • shoulder yoke": {
+    "min": [
+     194.4,
+     1305.0,
+     866.8
+    ],
+    "max": [
+     649.8,
+     1380.6,
+     1100.9
+    ],
+    "triangles": 6966,
+    "materials": [
+     "Rear • RH Yoke",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • shoulder crest": {
+    "min": [
+     207.3,
+     1369.3,
+     1067.5
+    ],
+    "max": [
+     639.9,
+     1389.8,
+     1123.7
+    ],
+    "triangles": 3402,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • outer bolster": {
+    "min": [
+     564.4,
+     1137.3,
+     483.1
+    ],
+    "max": [
+     714.9,
+     1370.0,
+     961.1
+    ],
+    "triangles": 4650,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • outer shoulder wing": {
+    "min": [
+     566.3,
+     1284.2,
+     866.8
+    ],
+    "max": [
+     712.3,
+     1410.7,
+     1121.2
+    ],
+    "triangles": 3968,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • rear boxing": {
+    "min": [
+     118.9,
+     1201.1,
+     483.1
+    ],
+    "max": [
+     718.2,
+     1476.1,
+     1123.0
+    ],
+    "triangles": 23352,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH back • bottom return": {
+    "min": [
+     199.2,
+     1164.4,
+     483.1
+    ],
+    "max": [
+     684.8,
+     1248.9,
+     573.2
+    ],
+    "triangles": 225,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "RH back • top return": {
+    "min": [
+     146.0,
+     1385.1,
+     1109.8
+    ],
+    "max": [
+     681.7,
+     1451.0,
+     1122.7
+    ],
+    "triangles": 225,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "LH pan • left cheek": {
+    "min": [
+     -718.7,
+     750.2,
+     483.5
+    ],
+    "max": [
+     -592.6,
+     1201.5,
+     551.0
+    ],
+    "triangles": 4560,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH pan • squab insert": {
+    "min": [
+     -608.4,
+     747.1,
+     484.9
+    ],
+    "max": [
+     -275.6,
+     1200.5,
+     535.2
+    ],
+    "triangles": 8208,
+    "materials": [
+     "Rear • LH Waterfall",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH pan • right cheek": {
+    "min": [
+     -291.5,
+     745.4,
+     482.8
+    ],
+    "max": [
+     -166.1,
+     1200.0,
+     547.9
+    ],
+    "triangles": 4560,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH pan • wrap apron": {
+    "min": [
+     -717.9,
+     745.2,
+     414.2
+    ],
+    "max": [
+     -166.1,
+     1224.9,
+     507.8
+    ],
+    "triangles": 19836,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "LH pan • left return": {
+    "min": [
+     -717.9,
+     822.0,
+     423.7
+    ],
+    "max": [
+     -717.9,
+     1224.9,
+     528.8
+    ],
+    "triangles": 161,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "LH pan • right return": {
+    "min": [
+     -166.1,
+     752.7,
+     423.7
+    ],
+    "max": [
+     -166.1,
+     1102.0,
+     526.7
+    ],
+    "triangles": 161,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "centre pan • left cheek": {
+    "min": [
+     -163.0,
+     742.8,
+     482.8
+    ],
+    "max": [
+     -93.8,
+     1164.0,
+     535.8
+    ],
+    "triangles": 4560,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "centre pan • plain saddle": {
+    "min": [
+     -104.0,
+     746.7,
+     486.7
+    ],
+    "max": [
+     104.0,
+     1201.5,
+     535.4
+    ],
+    "triangles": 8208,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "centre pan • right cheek": {
+    "min": [
+     93.8,
+     742.8,
+     482.8
+    ],
+    "max": [
+     163.0,
+     1164.0,
+     535.8
+    ],
+    "triangles": 4560,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "centre pan • wrap apron": {
+    "min": [
+     -163.0,
+     741.9,
+     414.2
+    ],
+    "max": [
+     163.0,
+     1224.9,
+     502.1
+    ],
+    "triangles": 19836,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "centre pan • left return": {
+    "min": [
+     -163.0,
+     752.8,
+     423.7
+    ],
+    "max": [
+     -163.0,
+     1102.0,
+     521.6
+    ],
+    "triangles": 161,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "centre pan • right return": {
+    "min": [
+     163.0,
+     752.8,
+     423.7
+    ],
+    "max": [
+     163.0,
+     1102.0,
+     521.6
+    ],
+    "triangles": 161,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "RH pan • left cheek": {
+    "min": [
+     166.1,
+     745.4,
+     482.8
+    ],
+    "max": [
+     291.5,
+     1200.0,
+     547.9
+    ],
+    "triangles": 4560,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH pan • squab insert": {
+    "min": [
+     275.6,
+     747.1,
+     484.9
+    ],
+    "max": [
+     608.4,
+     1200.5,
+     535.2
+    ],
+    "triangles": 8208,
+    "materials": [
+     "Rear • RH Waterfall",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH pan • right cheek": {
+    "min": [
+     592.6,
+     750.2,
+     483.5
+    ],
+    "max": [
+     718.7,
+     1201.5,
+     551.0
+    ],
+    "triangles": 4560,
+    "materials": [
+     "Cognac • surrounds",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH pan • wrap apron": {
+    "min": [
+     166.1,
+     745.2,
+     414.2
+    ],
+    "max": [
+     717.9,
+     1224.9,
+     507.8
+    ],
+    "triangles": 19836,
+    "materials": [
+     "Cognac • boxing",
+     "Cognac • recessed turn"
+    ]
+   },
+   "RH pan • left return": {
+    "min": [
+     166.1,
+     752.7,
+     423.7
+    ],
+    "max": [
+     166.1,
+     1102.0,
+     526.7
+    ],
+    "triangles": 161,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   },
+   "RH pan • right return": {
+    "min": [
+     717.9,
+     822.0,
+     423.7
+    ],
+    "max": [
+     717.9,
+     1224.9,
+     528.8
+    ],
+    "triangles": 161,
+    "materials": [
+     "Cognac • boxing"
+    ]
+   }
+  },
+  "empties": {
+   "Headrest • LH • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Headrest • RH • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Headrest • centre • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • inner bolster • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • inner shoulder wing • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • lumbar pad 1 • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • lumbar pad 2 • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • lumbar pad 3 • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • shoulder yoke • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • outer bolster • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH back • outer shoulder wing • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • inner bolster • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • inner shoulder wing • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • lumbar pad 1 • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • lumbar pad 2 • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • lumbar pad 3 • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • shoulder yoke • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • outer bolster • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH back • outer shoulder wing • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH pan • left cheek • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH pan • squab insert • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LH pan • right cheek • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "centre pan • left cheek • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "centre pan • right cheek • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH pan • left cheek • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH pan • squab insert • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RH pan • right cheek • topstitch": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Centre • stowed armrest • topstitch": [
+    0.0,
+    1273.4,
+    650.0
+   ]
+  }
+ },
+ "cockpit": {
+  "file": "3d/R7-C1/R7-C1-cockpit.blend",
+  "sha256": "02a308194b0c52bbf49451dafd7a15defae87b0fabd2ade13d9566459d186250",
+  "collection": "R7_C1_COCKPIT_MASTER",
+  "yawDeg": 0.0,
+  "locationMm": [
+   0,
+   0,
+   0
+  ],
+  "min": [
+   -769.9,
+   -975.1,
+   280.3
+  ],
+  "max": [
+   769.9,
+   407.4,
+   1116.9
+  ],
+  "triangles": 963916,
+  "parts": {
+   "Floating padded shelf • rolled leading edge": {
+    "min": [
+     -757.9,
+     -906.8,
+     851.5
+    ],
+    "max": [
+     757.9,
+     -523.2,
+     952.2
+    ],
+    "triangles": 35024,
+    "materials": [
+     "Dashboard / cognac hide"
+    ]
+   },
+   "Binnacle • instrument well": {
+    "min": [
+     214.3,
+     -707.5,
+     798.1
+    ],
+    "max": [
+     635.7,
+     -580.3,
+     1035.8
+    ],
+    "triangles": 5440,
+    "materials": [
+     "Cowl / low-glare black skin",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Right instrument • dish": {
+    "min": [
+     271.3,
+     -676.9,
+     856.3
+    ],
+    "max": [
+     402.7,
+     -635.5,
+     983.7
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Instruments / matte dial"
+    ]
+   },
+   "Left instrument • dish": {
+    "min": [
+     447.3,
+     -676.9,
+     856.3
+    ],
+    "max": [
+     578.7,
+     -635.5,
+     983.7
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Instruments / matte dial"
+    ]
+   },
+   "Passenger knee pad • crown": {
+    "min": [
+     -755.9,
+     -648.4,
+     725.6
+    ],
+    "max": [
+     -177.1,
+     -514.1,
+     798.5
+    ],
+    "triangles": 10512,
+    "materials": [
+     "Dashboard / cognac hide"
+    ]
+   },
+   "Passenger trim blade • tapered vent transition": {
+    "min": [
+     -747.8,
+     -614.9,
+     840.6
+    ],
+    "max": [
+     -175.2,
+     -535.4,
+     887.2
+    ],
+    "triangles": 8176,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Passenger fascia • inlaid trim field": {
+    "min": [
+     -749.8,
+     -651.3,
+     781.3
+    ],
+    "max": [
+     -178.2,
+     -556.9,
+     835.1
+    ],
+    "triangles": 7008,
+    "materials": [
+     "Dashboard / cross-car walnut"
+    ]
+   },
+   "Passenger fascia • recessed trim bed": {
+    "min": [
+     -753.8,
+     -736.1,
+     753.9
+    ],
+    "max": [
+     -178.2,
+     -593.1,
+     868.3
+    ],
+    "triangles": 5840,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver knee bolster • column return": {
+    "min": [
+     179.1,
+     -716.5,
+     575.1
+    ],
+    "max": [
+     751.9,
+     -517.6,
+     815.6
+    ],
+    "triangles": 11680,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Passenger • dashboard end cap": {
+    "min": [
+     -769.9,
+     -904.7,
+     545.3
+    ],
+    "max": [
+     -751.1,
+     -524.4,
+     928.6
+    ],
+    "triangles": 2720,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Driver • dashboard end cap": {
+    "min": [
+     751.1,
+     -904.7,
+     545.3
+    ],
+    "max": [
+     769.9,
+     -524.4,
+     928.6
+    ],
+    "triangles": 2720,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Centre stack • tapered carrier": {
+    "min": [
+     -194.1,
+     -629.9,
+     630.2
+    ],
+    "max": [
+     194.1,
+     -483.5,
+     917.8
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Controls / anthracite housing"
+    ]
+   },
+   "Stack toe • open storage bay": {
+    "min": [
+     -141.5,
+     -554.1,
+     637.1
+    ],
+    "max": [
+     141.5,
+     -491.4,
+     692.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Carriers / graphite moulding",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Display • freestanding cased bezel": {
+    "min": [
+     -190.8,
+     -720.8,
+     945.1
+    ],
+    "max": [
+     166.8,
+     -665.0,
+     1116.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Cowl / low-glare black skin",
+     "Controls / anthracite housing"
+    ]
+   },
+   "Display • blank inset surface": {
+    "min": [
+     -180.8,
+     -716.0,
+     955.1
+    ],
+    "max": [
+     156.8,
+     -672.8,
+     1106.9
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Display / smoked cover glass"
+    ]
+   },
+   "Windscreen cowl • extended padded brow": {
+    "min": [
+     -761.9,
+     -975.1,
+     875.7
+    ],
+    "max": [
+     761.9,
+     -551.9,
+     1056.0
+    ],
+    "triangles": 54960,
+    "materials": [
+     "Cowl / low-glare black skin"
+    ]
+   },
+   "Stack heel -1 • rail return": {
+    "min": [
+     -169.5,
+     -536.0,
+     584.9
+    ],
+    "max": [
+     -138.2,
+     -468.9,
+     701.6
+    ],
+    "triangles": 4752,
+    "materials": [
+     "Console / cognac hide"
+    ]
+   },
+   "Stack heel +1 • rail return": {
+    "min": [
+     138.2,
+     -536.0,
+     584.9
+    ],
+    "max": [
+     169.5,
+     -468.9,
+     701.6
+    ],
+    "triangles": 4752,
+    "materials": [
+     "Console / cognac hide"
+    ]
+   },
+   "Stack heel • structural landing": {
+    "min": [
+     -164.6,
+     -535.0,
+     323.2
+    ],
+    "max": [
+     164.6,
+     -468.9,
+     642.1
+    ],
+    "triangles": 1364,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Instrument carrier • common moulded backplate": {
+    "min": [
+     235.0,
+     -701.5,
+     840.3
+    ],
+    "max": [
+     615.0,
+     -645.7,
+     996.4
+    ],
+    "triangles": 3328,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Cluster • neutral information window": {
+    "min": [
+     402.1,
+     -676.1,
+     890.1
+    ],
+    "max": [
+     447.9,
+     -657.6,
+     955.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Carriers / graphite moulding",
+     "Display / smoked cover glass"
+    ]
+   },
+   "Instrument -1 • stepped indices": {
+    "min": [
+     283.0,
+     -671.1,
+     885.0
+    ],
+    "max": [
+     391.0,
+     -648.0,
+     974.0
+    ],
+    "triangles": 480,
+    "materials": [
+     "Instruments / pale mineral indices"
+    ]
+   },
+   "Instrument -1 • pointer": {
+    "min": [
+     333.5,
+     -664.9,
+     917.1
+    ],
+    "max": [
+     378.3,
+     -655.3,
+     944.6
+    ],
+    "triangles": 432,
+    "materials": [
+     "Instruments / pale mineral indices"
+    ]
+   },
+   "Instrument -1 • pivot": {
+    "min": [
+     333.0,
+     -662.6,
+     916.0
+    ],
+    "max": [
+     341.0,
+     -655.0,
+     924.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Instrument +1 • stepped indices": {
+    "min": [
+     459.0,
+     -671.1,
+     885.0
+    ],
+    "max": [
+     567.0,
+     -648.0,
+     974.0
+    ],
+    "triangles": 480,
+    "materials": [
+     "Instruments / pale mineral indices"
+    ]
+   },
+   "Instrument +1 • pointer": {
+    "min": [
+     471.7,
+     -664.9,
+     917.1
+    ],
+    "max": [
+     516.5,
+     -655.3,
+     944.6
+    ],
+    "triangles": 432,
+    "materials": [
+     "Instruments / pale mineral indices"
+    ]
+   },
+   "Instrument +1 • pivot": {
+    "min": [
+     509.0,
+     -662.6,
+     916.0
+    ],
+    "max": [
+     517.0,
+     -655.0,
+     924.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • recessed duct": {
+    "min": [
+     -186.1,
+     -605.1,
+     836.1
+    ],
+    "max": [
+     -39.2,
+     -549.8,
+     893.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Hardware / graphite anodised",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Passenger centre register • rear fin 1": {
+    "min": [
+     -171.2,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     -163.7,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • rear fin 2": {
+    "min": [
+     -152.9,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     -145.8,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • rear fin 3": {
+    "min": [
+     -134.6,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     -127.9,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • rear fin 4": {
+    "min": [
+     -116.3,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     -109.9,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • rear fin 5": {
+    "min": [
+     -98.0,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     -92.0,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • rear fin 6": {
+    "min": [
+     -79.6,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     -74.0,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • rear fin 7": {
+    "min": [
+     -61.4,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     -56.1,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger centre register • airfoil 1": {
+    "min": [
+     -177.5,
+     -584.1,
+     850.4
+    ],
+    "max": [
+     -45.2,
+     -561.2,
+     857.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Passenger centre register • airfoil 2": {
+    "min": [
+     -178.9,
+     -588.1,
+     863.4
+    ],
+    "max": [
+     -45.6,
+     -565.2,
+     870.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Passenger centre register • airfoil 3": {
+    "min": [
+     -180.3,
+     -592.1,
+     876.4
+    ],
+    "max": [
+     -45.9,
+     -569.3,
+     883.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Passenger centre register • slider saddle": {
+    "min": [
+     -138.4,
+     -571.8,
+     861.3
+    ],
+    "max": [
+     -106.2,
+     -561.5,
+     868.7
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Driver centre register • recessed duct": {
+    "min": [
+     39.2,
+     -605.1,
+     836.1
+    ],
+    "max": [
+     186.1,
+     -549.8,
+     893.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Hardware / graphite anodised",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Driver centre register • rear fin 1": {
+    "min": [
+     54.1,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     59.4,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver centre register • rear fin 2": {
+    "min": [
+     72.1,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     77.6,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver centre register • rear fin 3": {
+    "min": [
+     90.0,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     95.9,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver centre register • rear fin 4": {
+    "min": [
+     108.0,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     114.2,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver centre register • rear fin 5": {
+    "min": [
+     125.9,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     132.5,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver centre register • rear fin 6": {
+    "min": [
+     143.8,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     150.9,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver centre register • rear fin 7": {
+    "min": [
+     161.8,
+     -596.8,
+     844.7
+    ],
+    "max": [
+     169.2,
+     -572.8,
+     885.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver centre register • airfoil 1": {
+    "min": [
+     45.2,
+     -584.1,
+     850.4
+    ],
+    "max": [
+     177.5,
+     -561.2,
+     857.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Driver centre register • airfoil 2": {
+    "min": [
+     45.6,
+     -588.1,
+     863.4
+    ],
+    "max": [
+     178.9,
+     -565.2,
+     870.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Driver centre register • airfoil 3": {
+    "min": [
+     45.9,
+     -592.1,
+     876.4
+    ],
+    "max": [
+     180.3,
+     -569.3,
+     883.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Driver centre register • slider saddle": {
+    "min": [
+     85.8,
+     -571.8,
+     861.3
+    ],
+    "max": [
+     117.9,
+     -561.5,
+     868.7
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Passenger outer register • recessed duct": {
+    "min": [
+     -744.8,
+     -593.5,
+     809.3
+    ],
+    "max": [
+     -535.2,
+     -527.1,
+     871.3
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Passenger outer register • rear fin 1": {
+    "min": [
+     -725.3,
+     -569.2,
+     819.1
+    ],
+    "max": [
+     -721.1,
+     -549.4,
+     853.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger outer register • rear fin 2": {
+    "min": [
+     -697.9,
+     -572.0,
+     818.2
+    ],
+    "max": [
+     -693.7,
+     -551.9,
+     854.0
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger outer register • rear fin 3": {
+    "min": [
+     -670.5,
+     -574.9,
+     817.6
+    ],
+    "max": [
+     -666.2,
+     -554.3,
+     855.0
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger outer register • rear fin 4": {
+    "min": [
+     -643.0,
+     -577.7,
+     817.4
+    ],
+    "max": [
+     -638.8,
+     -556.8,
+     856.5
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger outer register • rear fin 5": {
+    "min": [
+     -615.6,
+     -580.5,
+     817.7
+    ],
+    "max": [
+     -611.4,
+     -559.2,
+     858.4
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger outer register • rear fin 6": {
+    "min": [
+     -588.2,
+     -583.2,
+     818.3
+    ],
+    "max": [
+     -584.0,
+     -561.6,
+     860.7
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger outer register • rear fin 7": {
+    "min": [
+     -560.7,
+     -585.9,
+     819.4
+    ],
+    "max": [
+     -556.5,
+     -563.9,
+     863.4
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Passenger outer register • airfoil 1": {
+    "min": [
+     -738.9,
+     -574.9,
+     821.2
+    ],
+    "max": [
+     -541.1,
+     -535.6,
+     831.8
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Passenger outer register • airfoil 2": {
+    "min": [
+     -738.9,
+     -578.9,
+     834.9
+    ],
+    "max": [
+     -541.1,
+     -538.6,
+     848.6
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Passenger outer register • airfoil 3": {
+    "min": [
+     -738.9,
+     -582.9,
+     847.6
+    ],
+    "max": [
+     -541.1,
+     -541.6,
+     865.3
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Passenger outer register • slider saddle": {
+    "min": [
+     -670.7,
+     -553.8,
+     832.9
+    ],
+    "max": [
+     -638.7,
+     -542.0,
+     840.4
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Driver outer register • recessed duct": {
+    "min": [
+     635.1,
+     -579.3,
+     796.4
+    ],
+    "max": [
+     750.9,
+     -517.9,
+     890.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Driver outer register • rear fin 1": {
+    "min": [
+     648.0,
+     -571.1,
+     811.8
+    ],
+    "max": [
+     652.2,
+     -543.9,
+     877.5
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver outer register • rear fin 2": {
+    "min": [
+     662.0,
+     -570.5,
+     810.9
+    ],
+    "max": [
+     666.2,
+     -543.3,
+     876.6
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver outer register • rear fin 3": {
+    "min": [
+     676.0,
+     -570.0,
+     810.4
+    ],
+    "max": [
+     680.2,
+     -542.8,
+     876.0
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver outer register • rear fin 4": {
+    "min": [
+     690.0,
+     -569.5,
+     810.2
+    ],
+    "max": [
+     694.2,
+     -542.4,
+     875.8
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver outer register • rear fin 5": {
+    "min": [
+     704.0,
+     -569.2,
+     810.3
+    ],
+    "max": [
+     708.2,
+     -542.0,
+     876.0
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver outer register • rear fin 6": {
+    "min": [
+     718.0,
+     -568.9,
+     810.8
+    ],
+    "max": [
+     722.2,
+     -541.7,
+     876.5
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver outer register • rear fin 7": {
+    "min": [
+     732.0,
+     -568.6,
+     811.7
+    ],
+    "max": [
+     736.2,
+     -541.5,
+     877.3
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Driver outer register • airfoil 1": {
+    "min": [
+     641.0,
+     -554.8,
+     817.3
+    ],
+    "max": [
+     745.0,
+     -529.5,
+     826.0
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Driver outer register • airfoil 2": {
+    "min": [
+     641.0,
+     -560.7,
+     841.7
+    ],
+    "max": [
+     745.0,
+     -535.4,
+     850.4
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Driver outer register • airfoil 3": {
+    "min": [
+     641.0,
+     -566.6,
+     866.2
+    ],
+    "max": [
+     745.0,
+     -541.3,
+     874.9
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Driver outer register • slider saddle": {
+    "min": [
+     672.1,
+     -543.2,
+     839.3
+    ],
+    "max": [
+     697.6,
+     -532.9,
+     846.8
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Timepiece • recessed neutral case": {
+    "min": [
+     -30.5,
+     -576.5,
+     837.2
+    ],
+    "max": [
+     30.5,
+     -547.1,
+     894.8
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Instruments / matte dial"
+    ]
+   },
+   "Timepiece • bare chapter ring": {
+    "min": [
+     -24.3,
+     -572.4,
+     843.0
+    ],
+    "max": [
+     24.3,
+     -557.5,
+     889.0
+    ],
+    "triangles": 144,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Timepiece • long hand": {
+    "min": [
+     -3.6,
+     -567.2,
+     862.8
+    ],
+    "max": [
+     15.6,
+     -560.5,
+     878.2
+    ],
+    "triangles": 432,
+    "materials": [
+     "Instruments / pale mineral indices"
+    ]
+   },
+   "Timepiece • short hand": {
+    "min": [
+     -8.5,
+     -566.2,
+     862.7
+    ],
+    "max": [
+     3.4,
+     -560.4,
+     875.0
+    ],
+    "triangles": 432,
+    "materials": [
+     "Instruments / pale mineral indices"
+    ]
+   },
+   "Switchpack • one pierced and stepped fascia": {
+    "min": [
+     -181.4,
+     -564.8,
+     693.8
+    ],
+    "max": [
+     181.4,
+     -512.5,
+     832.0
+    ],
+    "triangles": 5936,
+    "materials": [
+     "Controls / anthracite housing",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Switch bank 1 • supported rocker 1": {
+    "min": [
+     -135.1,
+     -537.4,
+     710.9
+    ],
+    "max": [
+     -82.9,
+     -518.1,
+     728.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 1 • supported rocker 2": {
+    "min": [
+     -80.4,
+     -536.4,
+     710.9
+    ],
+    "max": [
+     -28.6,
+     -517.4,
+     728.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 1 • supported rocker 3": {
+    "min": [
+     -25.9,
+     -535.9,
+     710.9
+    ],
+    "max": [
+     25.9,
+     -517.2,
+     728.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 1 • supported rocker 4": {
+    "min": [
+     28.6,
+     -536.4,
+     710.9
+    ],
+    "max": [
+     80.4,
+     -517.4,
+     728.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 1 • supported rocker 5": {
+    "min": [
+     82.9,
+     -537.4,
+     710.9
+    ],
+    "max": [
+     135.1,
+     -518.1,
+     728.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 2 • supported rocker 1": {
+    "min": [
+     -147.1,
+     -549.7,
+     751.5
+    ],
+    "max": [
+     -106.9,
+     -531.0,
+     766.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 2 • supported rocker 2": {
+    "min": [
+     -104.7,
+     -548.7,
+     751.5
+    ],
+    "max": [
+     -64.7,
+     -530.3,
+     766.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 2 • supported rocker 3": {
+    "min": [
+     -62.3,
+     -548.1,
+     751.5
+    ],
+    "max": [
+     -22.4,
+     -529.9,
+     766.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 2 • supported rocker 4": {
+    "min": [
+     -19.9,
+     -547.9,
+     751.5
+    ],
+    "max": [
+     19.9,
+     -529.8,
+     766.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 2 • supported rocker 5": {
+    "min": [
+     22.4,
+     -548.1,
+     751.5
+    ],
+    "max": [
+     62.3,
+     -529.9,
+     766.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 2 • supported rocker 6": {
+    "min": [
+     64.7,
+     -548.7,
+     751.5
+    ],
+    "max": [
+     104.7,
+     -530.3,
+     766.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 2 • supported rocker 7": {
+    "min": [
+     106.9,
+     -549.7,
+     751.5
+    ],
+    "max": [
+     147.1,
+     -531.0,
+     766.5
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Switch bank 3 • supported rocker 1": {
+    "min": [
+     -34.9,
+     -565.4,
+     813.4
+    ],
+    "max": [
+     34.9,
+     -548.8,
+     822.6
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Audio -1 • rotary • annular socket": {
+    "min": [
+     -163.5,
+     -554.2,
+     774.1
+    ],
+    "max": [
+     -133.3,
+     -534.7,
+     803.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Audio -1 • rotary • thumb crown": {
+    "min": [
+     -159.5,
+     -549.5,
+     778.0
+    ],
+    "max": [
+     -137.3,
+     -532.4,
+     800.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Audio +1 • rotary • annular socket": {
+    "min": [
+     133.3,
+     -554.2,
+     774.1
+    ],
+    "max": [
+     163.5,
+     -534.7,
+     803.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Audio +1 • rotary • thumb crown": {
+    "min": [
+     137.3,
+     -549.5,
+     778.0
+    ],
+    "max": [
+     159.5,
+     -532.4,
+     800.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Display foot -1 • socket": {
+    "min": [
+     -146.9,
+     -738.2,
+     923.0
+    ],
+    "max": [
+     -83.1,
+     -694.8,
+     965.0
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Display foot +1 • socket": {
+    "min": [
+     59.1,
+     -738.2,
+     923.0
+    ],
+    "max": [
+     122.9,
+     -694.8,
+     965.0
+    ],
+    "triangles": 2112,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Display • tapered mounting saddle": {
+    "min": [
+     -148.8,
+     -751.2,
+     931.2
+    ],
+    "max": [
+     124.8,
+     -682.3,
+     965.3
+    ],
+    "triangles": 8176,
+    "materials": [
+     "Cowl / low-glare black skin"
+    ]
+   },
+   "Stack shoulder -1 • padded downturn": {
+    "min": [
+     -212.5,
+     -595.7,
+     692.7
+    ],
+    "max": [
+     -143.8,
+     -526.8,
+     931.0
+    ],
+    "triangles": 5760,
+    "materials": [
+     "Dashboard / cognac hide"
+    ]
+   },
+   "Stack shoulder +1 • padded downturn": {
+    "min": [
+     143.8,
+     -595.7,
+     692.7
+    ],
+    "max": [
+     212.5,
+     -526.8,
+     931.0
+    ],
+    "triangles": 5760,
+    "materials": [
+     "Dashboard / cognac hide"
+    ]
+   },
+   "Glovebox carrier • returned door aperture": {
+    "min": [
+     -748.9,
+     -685.3,
+     563.6
+    ],
+    "max": [
+     -181.1,
+     -518.9,
+     729.7
+    ],
+    "triangles": 3840,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Glovebox lid • pressed finger well": {
+    "min": [
+     -732.4,
+     -603.4,
+     577.1
+    ],
+    "max": [
+     -197.6,
+     -520.5,
+     716.7
+    ],
+    "triangles": 4864,
+    "materials": [
+     "Dashboard / cognac hide",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Topstitch / padded dashboard shelf": {
+    "min": [
+     -744.6,
+     -568.1,
+     898.8
+    ],
+    "max": [
+     166.5,
+     -539.3,
+     941.3
+    ],
+    "triangles": 12488,
+    "materials": [
+     "Dashboard / tonal topstitch"
+    ]
+   },
+   "Rim • variable section and thumb swell": {
+    "min": [
+     234.1,
+     -442.5,
+     716.5
+    ],
+    "max": [
+     615.9,
+     -280.2,
+     1076.0
+    ],
+    "triangles": 110592,
+    "materials": [
+     "Steering / espresso-black wrap"
+    ]
+   },
+   "Hub • dished rear shell": {
+    "min": [
+     331.8,
+     -480.5,
+     794.3
+    ],
+    "max": [
+     518.2,
+     -363.3,
+     965.0
+    ],
+    "triangles": 13312,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Airbag pad • tapered unbranded shield": {
+    "min": [
+     330.7,
+     -421.2,
+     798.6
+    ],
+    "max": [
+     519.3,
+     -332.5,
+     969.7
+    ],
+    "triangles": 18944,
+    "materials": [
+     "Steering / grained airbag skin"
+    ]
+   },
+   "Grip -1 • swept thumb bridge": {
+    "min": [
+     260.1,
+     -422.4,
+     853.5
+    ],
+    "max": [
+     371.6,
+     -357.4,
+     959.2
+    ],
+    "triangles": 6720,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Grip +1 • swept thumb bridge": {
+    "min": [
+     478.4,
+     -422.4,
+     853.5
+    ],
+    "max": [
+     589.9,
+     -357.4,
+     959.2
+    ],
+    "triangles": 6720,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Lower spoke • saddle and flared heel": {
+    "min": [
+     354.8,
+     -395.2,
+     732.3
+    ],
+    "max": [
+     495.2,
+     -298.7,
+     839.3
+    ],
+    "triangles": 9792,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Column • telescoping shroud envelope": {
+    "min": [
+     357.5,
+     -650.4,
+     751.0
+    ],
+    "max": [
+     492.5,
+     -501.7,
+     886.8
+    ],
+    "triangles": 8320,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Column sleeve • upper bell": {
+    "min": [
+     374.6,
+     -534.6,
+     797.8
+    ],
+    "max": [
+     475.4,
+     -466.4,
+     895.9
+    ],
+    "triangles": 8320,
+    "materials": [
+     "Cowl / low-glare black skin"
+    ]
+   },
+   "Hub coupling • stepped ring": {
+    "min": [
+     378.8,
+     -498.6,
+     814.7
+    ],
+    "max": [
+     471.2,
+     -450.0,
+     900.7
+    ],
+    "triangles": 5760,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Thumb pod -1 • fitted switch basket": {
+    "min": [
+     269.1,
+     -388.8,
+     884.2
+    ],
+    "max": [
+     342.9,
+     -360.1,
+     939.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Hardware / graphite anodised",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Thumb pod -1 • key 1": {
+    "min": [
+     318.0,
+     -385.6,
+     899.9
+    ],
+    "max": [
+     336.0,
+     -369.8,
+     923.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod -1 • key 2": {
+    "min": [
+     297.0,
+     -382.5,
+     903.8
+    ],
+    "max": [
+     315.0,
+     -367.1,
+     929.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod -1 • key 3": {
+    "min": [
+     276.0,
+     -381.2,
+     907.0
+    ],
+    "max": [
+     294.0,
+     -366.0,
+     933.6
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod -1 • key 4": {
+    "min": [
+     305.0,
+     -380.1,
+     889.7
+    ],
+    "max": [
+     333.0,
+     -364.9,
+     904.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod -1 • key 5": {
+    "min": [
+     276.0,
+     -375.5,
+     893.5
+    ],
+    "max": [
+     302.0,
+     -362.4,
+     908.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod +1 • fitted switch basket": {
+    "min": [
+     507.1,
+     -388.8,
+     884.2
+    ],
+    "max": [
+     580.9,
+     -360.1,
+     939.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Hardware / graphite anodised",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Thumb pod +1 • key 1": {
+    "min": [
+     514.0,
+     -385.6,
+     899.9
+    ],
+    "max": [
+     532.0,
+     -369.8,
+     923.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod +1 • key 2": {
+    "min": [
+     535.0,
+     -382.5,
+     903.8
+    ],
+    "max": [
+     553.0,
+     -367.1,
+     929.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod +1 • key 3": {
+    "min": [
+     556.0,
+     -381.2,
+     907.0
+    ],
+    "max": [
+     574.0,
+     -366.0,
+     933.6
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod +1 • key 4": {
+    "min": [
+     517.0,
+     -380.1,
+     889.7
+    ],
+    "max": [
+     545.0,
+     -364.9,
+     904.1
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Thumb pod +1 • key 5": {
+    "min": [
+     548.0,
+     -375.5,
+     893.5
+    ],
+    "max": [
+     574.0,
+     -362.4,
+     908.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Lower spoke • wrapped front insert": {
+    "min": [
+     373.3,
+     -360.4,
+     753.7
+    ],
+    "max": [
+     476.7,
+     -301.3,
+     834.5
+    ],
+    "triangles": 7488,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Topstitch / inner grip 1": {
+    "min": [
+     282.8,
+     -408.2,
+     964.2
+    ],
+    "max": [
+     567.2,
+     -376.2,
+     1050.9
+    ],
+    "triangles": 5152,
+    "materials": [
+     "Steering / graphite thread"
+    ]
+   },
+   "Topstitch / inner grip 2": {
+    "min": [
+     283.5,
+     -329.9,
+     764.7
+    ],
+    "max": [
+     365.7,
+     -303.4,
+     836.3
+    ],
+    "triangles": 1624,
+    "materials": [
+     "Steering / graphite thread"
+    ]
+   },
+   "Topstitch / inner grip 3": {
+    "min": [
+     484.3,
+     -329.9,
+     764.7
+    ],
+    "max": [
+     566.5,
+     -303.4,
+     836.3
+    ],
+    "triangles": 1624,
+    "materials": [
+     "Steering / graphite thread"
+    ]
+   },
+   "Armrest • supporting bin": {
+    "min": [
+     -117.8,
+     38.0,
+     280.3
+    ],
+    "max": [
+     117.8,
+     334.0,
+     621.7
+    ],
+    "triangles": 30208,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Armrest lid -1 • padded half": {
+    "min": [
+     -122.3,
+     35.0,
+     596.9
+    ],
+    "max": [
+     -1.7,
+     369.0,
+     661.3
+    ],
+    "triangles": 35328,
+    "materials": [
+     "Console / cognac hide"
+    ]
+   },
+   "Armrest lid +1 • padded half": {
+    "min": [
+     1.7,
+     35.0,
+     596.9
+    ],
+    "max": [
+     122.3,
+     369.0,
+     661.3
+    ],
+    "triangles": 35328,
+    "materials": [
+     "Console / cognac hide"
+    ]
+   },
+   "Tunnel -1 • rising deck rail": {
+    "min": [
+     -159.2,
+     -467.1,
+     525.8
+    ],
+    "max": [
+     -99.2,
+     382.0,
+     667.0
+    ],
+    "triangles": 17712,
+    "materials": [
+     "Console / cognac hide"
+    ]
+   },
+   "Tunnel +1 • rising deck rail": {
+    "min": [
+     99.2,
+     -467.1,
+     525.8
+    ],
+    "max": [
+     159.2,
+     382.0,
+     667.0
+    ],
+    "triangles": 17712,
+    "materials": [
+     "Console / cognac hide"
+    ]
+   },
+   "Console deck • paired cup well floors and selector seat": {
+    "min": [
+     -138.8,
+     -467.9,
+     491.0
+    ],
+    "max": [
+     138.8,
+     373.0,
+     615.8
+    ],
+    "triangles": 14880,
+    "materials": [
+     "Console / longitudinal walnut",
+     "Hardware / graphite anodised",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Tunnel -1 • drawn side pocket": {
+    "min": [
+     -155.6,
+     -466.7,
+     311.6
+    ],
+    "max": [
+     -85.8,
+     380.7,
+     582.8
+    ],
+    "triangles": 32256,
+    "materials": [
+     "Carriers / graphite moulding",
+     "Controls / anthracite housing"
+    ]
+   },
+   "Tunnel +1 • drawn side pocket": {
+    "min": [
+     85.8,
+     -466.7,
+     311.6
+    ],
+    "max": [
+     155.6,
+     380.7,
+     582.8
+    ],
+    "triangles": 32256,
+    "materials": [
+     "Carriers / graphite moulding",
+     "Controls / anthracite housing"
+    ]
+   },
+   "Cup retainer -0.217/-1 • sprung pad": {
+    "min": [
+     -104.9,
+     -226.0,
+     516.9
+    ],
+    "max": [
+     -96.3,
+     -208.0,
+     550.8
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Cup retainer -0.217/+1 • sprung pad": {
+    "min": [
+     -19.7,
+     -226.0,
+     516.9
+    ],
+    "max": [
+     -11.1,
+     -208.0,
+     550.8
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Cup retainer -0.117/-1 • sprung pad": {
+    "min": [
+     -104.9,
+     -126.0,
+     510.4
+    ],
+    "max": [
+     -96.3,
+     -108.0,
+     544.3
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Cup retainer -0.117/+1 • sprung pad": {
+    "min": [
+     -19.7,
+     -126.0,
+     510.4
+    ],
+    "max": [
+     -11.1,
+     -108.0,
+     544.3
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Selector • shaped bellows with biased gathers": {
+    "min": [
+     23.1,
+     -399.3,
+     571.1
+    ],
+    "max": [
+     103.6,
+     -293.8,
+     658.9
+    ],
+    "triangles": 17280,
+    "materials": [
+     "Selector / soft black hide"
+    ]
+   },
+   "Selector • collar": {
+    "min": [
+     48.1,
+     -375.5,
+     650.1
+    ],
+    "max": [
+     75.9,
+     -336.2,
+     666.9
+    ],
+    "triangles": 4032,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Selector • ergonomic palm grip": {
+    "min": [
+     39.1,
+     -378.3,
+     658.2
+    ],
+    "max": [
+     84.9,
+     -318.2,
+     729.5
+    ],
+    "triangles": 7488,
+    "materials": [
+     "Selector / soft black hide"
+    ]
+   },
+   "Selector • release trigger": {
+    "min": [
+     50.0,
+     -329.2,
+     688.0
+    ],
+    "max": [
+     74.0,
+     -320.3,
+     714.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Controller • recessed bridge and palm border": {
+    "min": [
+     10.1,
+     -245.9,
+     560.0
+    ],
+    "max": [
+     109.9,
+     -112.1,
+     582.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Carriers / graphite moulding",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Controller • touch surface": {
+    "min": [
+     16.1,
+     -214.9,
+     562.8
+    ],
+    "max": [
+     103.9,
+     -131.1,
+     574.6
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Controller / etched touch surface"
+    ]
+   },
+   "Controller • separate shortcut 1": {
+    "min": [
+     19.0,
+     -235.0,
+     568.8
+    ],
+    "max": [
+     45.0,
+     -223.0,
+     579.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Controller • separate shortcut 2": {
+    "min": [
+     47.0,
+     -235.0,
+     568.8
+    ],
+    "max": [
+     73.0,
+     -223.0,
+     579.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Controller • separate shortcut 3": {
+    "min": [
+     75.0,
+     -235.0,
+     568.8
+    ],
+    "max": [
+     101.0,
+     -223.0,
+     579.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Switches / elastomer"
+    ]
+   },
+   "Mode selector • socket": {
+    "min": [
+     -85.8,
+     -43.8,
+     559.2
+    ],
+    "max": [
+     -26.2,
+     15.8,
+     573.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Carriers / graphite moulding",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Mode selector • fluted rotary crown": {
+    "min": [
+     -81.3,
+     -39.3,
+     564.0
+    ],
+    "max": [
+     -30.7,
+     11.3,
+     586.3
+    ],
+    "triangles": 6720,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Rear fascia • drawn register throat": {
+    "min": [
+     -119.1,
+     321.7,
+     315.2
+    ],
+    "max": [
+     119.1,
+     407.4,
+     588.8
+    ],
+    "triangles": 5376,
+    "materials": [
+     "Carriers / graphite moulding",
+     "Details / satin nickel",
+     "Cavities / charcoal lining"
+    ]
+   },
+   "Rear register -1 • angled blade 1": {
+    "min": [
+     -80.0,
+     350.4,
+     508.4
+    ],
+    "max": [
+     -4.0,
+     372.5,
+     515.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Rear register -1 • angled blade 2": {
+    "min": [
+     -80.0,
+     348.5,
+     520.4
+    ],
+    "max": [
+     -4.0,
+     370.6,
+     527.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Rear register -1 • angled blade 3": {
+    "min": [
+     -80.0,
+     346.6,
+     532.4
+    ],
+    "max": [
+     -4.0,
+     368.7,
+     539.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Rear register -1 • adjustment tab": {
+    "min": [
+     -50.0,
+     365.6,
+     519.0
+    ],
+    "max": [
+     -32.0,
+     373.0,
+     525.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Rear register +1 • angled blade 1": {
+    "min": [
+     4.0,
+     350.4,
+     508.4
+    ],
+    "max": [
+     80.0,
+     372.5,
+     515.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Rear register +1 • angled blade 2": {
+    "min": [
+     4.0,
+     348.5,
+     520.4
+    ],
+    "max": [
+     80.0,
+     370.6,
+     527.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Rear register +1 • angled blade 3": {
+    "min": [
+     4.0,
+     346.6,
+     532.4
+    ],
+    "max": [
+     80.0,
+     368.7,
+     539.2
+    ],
+    "triangles": 416,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Rear register +1 • adjustment tab": {
+    "min": [
+     32.0,
+     365.6,
+     519.0
+    ],
+    "max": [
+     50.0,
+     373.0,
+     525.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Details / satin nickel"
+    ]
+   },
+   "Rear register • central divider": {
+    "min": [
+     -3.0,
+     344.2,
+     494.1
+    ],
+    "max": [
+     3.0,
+     379.0,
+     549.9
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Controls / anthracite housing"
+    ]
+   },
+   "Armrest -1 • underside release": {
+    "min": [
+     -80.9,
+     352.2,
+     603.0
+    ],
+    "max": [
+     -37.1,
+     362.2,
+     611.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Armrest +1 • underside release": {
+    "min": [
+     37.1,
+     352.2,
+     603.0
+    ],
+    "max": [
+     80.9,
+     362.2,
+     611.0
+    ],
+    "triangles": 3264,
+    "materials": [
+     "Carriers / graphite moulding"
+    ]
+   },
+   "Topstitch / console lid -1": {
+    "min": [
+     -116.4,
+     44.6,
+     633.8
+    ],
+    "max": [
+     -7.6,
+     359.4,
+     654.5
+    ],
+    "triangles": 9856,
+    "materials": [
+     "Console / tonal topstitch"
+    ]
+   },
+   "Topstitch / console lid +1": {
+    "min": [
+     7.6,
+     44.6,
+     633.8
+    ],
+    "max": [
+     116.4,
+     359.4,
+     654.5
+    ],
+    "triangles": 9856,
+    "materials": [
+     "Console / tonal topstitch"
+    ]
+   }
+  },
+  "empties": {}
+ },
+ "frontF": {
+  "file": "3d/R8-F/R8-F-passenger-front-door.blend",
+  "sha256": "03171f86cf65a764766198a34b06d36dcdf9bb9522875fa6c7551516b37f82ae",
+  "collection": "R8_F_PASSENGER_FRONT_DOOR_MASTER",
+  "yawDeg": 90.0,
+  "locationMm": [
+   -848.0,
+   -117.0,
+   190.0
+  ],
+  "min": [
+   -854.0,
+   -708.6,
+   193.6
+  ],
+  "max": [
+   -676.8,
+   460.8,
+   1066.0
+  ],
+  "triangles": 712960,
+  "parts": {
+   "Structural_carrier": {
+    "min": [
+     -854.0,
+     -708.6,
+     193.6
+    ],
+    "max": [
+     -830.0,
+     455.2,
+     1064.9
+    ],
+    "triangles": 1852,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Leading_side_sculpted_molding": {
+    "min": [
+     -820.9,
+     -702.3,
+     488.8
+    ],
+    "max": [
+     -802.1,
+     -476.3,
+     922.4
+    ],
+    "triangles": 21160,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Upper_padded_roll": {
+    "min": [
+     -810.3,
+     -657.0,
+     903.3
+    ],
+    "max": [
+     -783.1,
+     441.3,
+     1046.8
+    ],
+    "triangles": 134512,
+    "materials": [
+     "R4_MASTER_Black_Padded_Leather"
+    ]
+   },
+   "Upper_roll_lower_welt": {
+    "min": [
+     -805.1,
+     -646.7,
+     899.0
+    ],
+    "max": [
+     -802.9,
+     408.3,
+     915.1
+    ],
+    "triangles": 6368,
+    "materials": [
+     "R4_MASTER_Black_Padded_Leather"
+    ]
+   },
+   "Integrated_fascia_base": {
+    "min": [
+     -819.0,
+     -571.8,
+     792.7
+    ],
+    "max": [
+     -811.0,
+     407.0,
+     911.1
+    ],
+    "triangles": 18440,
+    "materials": [
+     "R4_MASTER_Black_Padded_Leather"
+    ]
+   },
+   "Walnut_decorative_insert": {
+    "min": [
+     -804.9,
+     -213.4,
+     825.9
+    ],
+    "max": [
+     -796.0,
+     393.0,
+     902.4
+    ],
+    "triangles": 79568,
+    "materials": [
+     "R4_MASTER_Walnut_Trim"
+    ]
+   },
+   "Thin_decorative_reveal": {
+    "min": [
+     -806.0,
+     -216.8,
+     818.6
+    ],
+    "max": [
+     -796.8,
+     384.5,
+     901.4
+    ],
+    "triangles": 11160,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Lock_button": {
+    "min": [
+     -801.0,
+     -445.7,
+     859.4
+    ],
+    "max": [
+     -798.0,
+     -430.7,
+     866.7
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Unlock_button": {
+    "min": [
+     -801.0,
+     -438.4,
+     846.3
+    ],
+    "max": [
+     -798.0,
+     -423.4,
+     853.6
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Sculpted_upholstery_insert": {
+    "min": [
+     -807.4,
+     -498.0,
+     578.4
+    ],
+    "max": [
+     -776.9,
+     384.3,
+     797.1
+    ],
+    "triangles": 172656,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Insert_top_rolled_seam": {
+    "min": [
+     -797.1,
+     -489.9,
+     595.6
+    ],
+    "max": [
+     -782.3,
+     376.3,
+     786.8
+    ],
+    "triangles": 14360,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Switch_deck": {
+    "min": [
+     -767.7,
+     -335.3,
+     607.6
+    ],
+    "max": [
+     -759.1,
+     -95.8,
+     648.5
+    ],
+    "triangles": 7976,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Speaker_satin_ring": {
+    "min": [
+     -773.7,
+     -651.6,
+     239.4
+    ],
+    "max": [
+     -770.3,
+     -420.5,
+     470.6
+    ],
+    "triangles": 24528,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Speaker_seal": {
+    "min": [
+     -774.1,
+     -647.8,
+     243.2
+    ],
+    "max": [
+     -771.9,
+     -424.3,
+     466.8
+    ],
+    "triangles": 24528,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Acoustic_backing": {
+    "min": [
+     -781.0,
+     -645.5,
+     245.5
+    ],
+    "max": [
+     -778.0,
+     -426.5,
+     464.5
+    ],
+    "triangles": 2944,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Speaker_perforated_screen": {
+    "min": [
+     -770.0,
+     -645.5,
+     245.5
+    ],
+    "max": [
+     -767.0,
+     -426.5,
+     464.5
+    ],
+    "triangles": 2944,
+    "materials": [
+     "R4_MASTER_Perforated_Speaker_Metal"
+    ]
+   },
+   "Courtesy_lamp_recess": {
+    "min": [
+     -766.0,
+     -25.3,
+     209.2
+    ],
+    "max": [
+     -758.0,
+     85.6,
+     236.5
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Courtesy_lamp_lens": {
+    "min": [
+     -758.0,
+     -15.1,
+     216.3
+    ],
+    "max": [
+     -753.0,
+     74.3,
+     230.9
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Courtesy_Diffuser"
+    ]
+   },
+   "Continuous_grip_and_armrest_upholstery": {
+    "min": [
+     -807.7,
+     -405.6,
+     508.5
+    ],
+    "max": [
+     -680.0,
+     340.0,
+     719.7
+    ],
+    "triangles": 28320,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Supported_under_grip_return": {
+    "min": [
+     -767.1,
+     -303.3,
+     501.8
+    ],
+    "max": [
+     -748.0,
+     23.1,
+     574.5
+    ],
+    "triangles": 12008,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Armrest_rear_support": {
+    "min": [
+     -776.6,
+     29.2,
+     503.9
+    ],
+    "max": [
+     -771.1,
+     327.4,
+     548.7
+    ],
+    "triangles": 7816,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Armrest_upper_double_stitch_A": {
+    "min": [
+     -762.0,
+     -388.8,
+     566.3
+    ],
+    "max": [
+     -679.7,
+     321.1,
+     713.4
+    ],
+    "triangles": 2676,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Armrest_upper_double_stitch_B": {
+    "min": [
+     -763.0,
+     -391.2,
+     563.7
+    ],
+    "max": [
+     -679.8,
+     321.4,
+     712.5
+    ],
+    "triangles": 2676,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Armrest_front_join": {
+    "min": [
+     -684.1,
+     -222.3,
+     549.2
+    ],
+    "max": [
+     -676.8,
+     -203.2,
+     588.5
+    ],
+    "triangles": 1128,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Insert_double_stitch_A": {
+    "min": [
+     -795.7,
+     -486.0,
+     592.1
+    ],
+    "max": [
+     -782.8,
+     373.4,
+     775.6
+    ],
+    "triangles": 3060,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Insert_double_stitch_B": {
+    "min": [
+     -794.9,
+     -483.9,
+     590.6
+    ],
+    "max": [
+     -782.3,
+     373.5,
+     773.0
+    ],
+    "triangles": 3060,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Pocket_front_moulded_wall": {
+    "min": [
+     -809.9,
+     -463.9,
+     202.7
+    ],
+    "max": [
+     -705.0,
+     279.2,
+     458.4
+    ],
+    "triangles": 40808,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Integrated_speaker_shoulder": {
+    "min": [
+     -823.0,
+     -677.6,
+     233.8
+    ],
+    "max": [
+     -708.2,
+     -372.6,
+     533.0
+    ],
+    "triangles": 6400,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_open_mouth_lip": {
+    "min": [
+     -753.8,
+     -405.2,
+     339.4
+    ],
+    "max": [
+     -700.9,
+     279.9,
+     460.0
+    ],
+    "triangles": 9552,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_interior_back": {
+    "min": [
+     -825.0,
+     -394.2,
+     340.2
+    ],
+    "max": [
+     -820.0,
+     8.0,
+     456.6
+    ],
+    "triangles": 11896,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Pocket_Trailing_end_wall": {
+    "min": [
+     -761.8,
+     -19.5,
+     346.5
+    ],
+    "max": [
+     -708.0,
+     310.2,
+     515.3
+    ],
+    "triangles": 17288,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_Leading_end_wall": {
+    "min": [
+     -822.0,
+     -403.8,
+     346.3
+    ],
+    "max": [
+     -752.0,
+     -328.9,
+     460.4
+    ],
+    "triangles": 848,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_inner_floor_and_front_return": {
+    "min": [
+     -822.0,
+     -363.9,
+     335.9
+    ],
+    "max": [
+     -707.0,
+     -17.6,
+     363.7
+    ],
+    "triangles": 1424,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Release_housing_satin_bezel": {
+    "min": [
+     -802.4,
+     -510.9,
+     814.7
+    ],
+    "max": [
+     -800.0,
+     -180.0,
+     907.5
+    ],
+    "triangles": 6720,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Release_recess_walls_and_back": {
+    "min": [
+     -838.8,
+     -508.2,
+     815.5
+    ],
+    "max": [
+     -802.0,
+     -180.6,
+     901.9
+    ],
+    "triangles": 1200,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Sculpted_release_lever": {
+    "min": [
+     -825.3,
+     -353.0,
+     830.6
+    ],
+    "max": [
+     -792.0,
+     -203.8,
+     863.5
+    ],
+    "triangles": 12696,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Window_weatherseal": {
+    "min": [
+     -813.9,
+     -679.8,
+     1031.2
+    ],
+    "max": [
+     -802.1,
+     460.8,
+     1066.0
+    ],
+    "triangles": 9552,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Passenger_switch_tray": {
+    "min": [
+     -753.0,
+     -307.9,
+     612.3
+    ],
+    "max": [
+     -745.0,
+     -197.4,
+     645.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Passenger_window_switch": {
+    "min": [
+     -745.0,
+     -268.0,
+     624.1
+    ],
+    "max": [
+     -739.0,
+     -240.5,
+     639.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Passenger_window_switch_mark": {
+    "min": [
+     -738.1,
+     -258.4,
+     633.6
+    ],
+    "max": [
+     -737.9,
+     -250.1,
+     634.0
+    ],
+    "triangles": 112,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Lock_control_recess": {
+    "min": [
+     -805.0,
+     -450.5,
+     829.9
+    ],
+    "max": [
+     -801.0,
+     -388.5,
+     876.0
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   }
+  },
+  "empties": {
+   "REF_Top_front": [
+    -808.0,
+    -645.5,
+    1028.0
+   ],
+   "REF_Top_rear": [
+    -808.0,
+    440.7,
+    1049.9
+   ],
+   "REF_Speaker_centre": [
+    -770.0,
+    -536.0,
+    355.0
+   ],
+   "REF_Release_centre": [
+    -798.0,
+    -311.2,
+    857.2
+   ],
+   "REF_Grip_upper_attachment": [
+    -783.0,
+    -391.5,
+    718.5
+   ],
+   "REF_Grip_to_armrest": [
+    -698.0,
+    -238.2,
+    585.7
+   ],
+   "REF_Pocket_lip_low": [
+    -703.0,
+    -206.1,
+    336.0
+   ],
+   "REF_Lower_rear_corner": [
+    -808.0,
+    144.3,
+    203.1
+   ]
+  }
+ },
+ "frontE": {
+  "file": "3d/R8-E/R8-E-front-door.blend",
+  "sha256": "d51c73c89607c32a56052277c37d4832aab6d4563c9c3ff5de41d5b0bbb27631",
+  "collection": "R8_E_FRONT_DOOR_MASTER",
+  "yawDeg": -90.0,
+  "locationMm": [
+   848.0,
+   -117.0,
+   190.0
+  ],
+  "min": [
+   676.8,
+   -708.6,
+   193.6
+  ],
+  "max": [
+   854.0,
+   460.8,
+   1066.0
+  ],
+  "triangles": 719424,
+  "parts": {
+   "Structural_carrier": {
+    "min": [
+     830.0,
+     -708.6,
+     193.6
+    ],
+    "max": [
+     854.0,
+     455.2,
+     1064.9
+    ],
+    "triangles": 1852,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Leading_side_sculpted_molding": {
+    "min": [
+     802.1,
+     -702.3,
+     488.8
+    ],
+    "max": [
+     820.9,
+     -476.3,
+     922.4
+    ],
+    "triangles": 21160,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Upper_padded_roll": {
+    "min": [
+     783.1,
+     -657.0,
+     903.3
+    ],
+    "max": [
+     810.3,
+     441.3,
+     1046.8
+    ],
+    "triangles": 134512,
+    "materials": [
+     "R4_MASTER_Black_Padded_Leather"
+    ]
+   },
+   "Upper_roll_lower_welt": {
+    "min": [
+     802.9,
+     -646.7,
+     899.0
+    ],
+    "max": [
+     805.1,
+     408.3,
+     915.1
+    ],
+    "triangles": 6368,
+    "materials": [
+     "R4_MASTER_Black_Padded_Leather"
+    ]
+   },
+   "Integrated_fascia_base": {
+    "min": [
+     811.0,
+     -571.8,
+     792.7
+    ],
+    "max": [
+     819.0,
+     407.0,
+     911.1
+    ],
+    "triangles": 18440,
+    "materials": [
+     "R4_MASTER_Black_Padded_Leather"
+    ]
+   },
+   "Walnut_decorative_insert": {
+    "min": [
+     796.0,
+     -213.4,
+     825.9
+    ],
+    "max": [
+     804.9,
+     393.0,
+     902.4
+    ],
+    "triangles": 79568,
+    "materials": [
+     "R4_MASTER_Walnut_Trim"
+    ]
+   },
+   "Thin_decorative_reveal": {
+    "min": [
+     796.8,
+     -216.8,
+     818.6
+    ],
+    "max": [
+     806.0,
+     384.5,
+     901.4
+    ],
+    "triangles": 11160,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Memory_control_recess": {
+    "min": [
+     801.0,
+     -464.5,
+     828.0
+    ],
+    "max": [
+     805.0,
+     -388.5,
+     893.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Memory_button_1": {
+    "min": [
+     798.0,
+     -453.0,
+     872.6
+    ],
+    "max": [
+     801.0,
+     -438.0,
+     879.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Memory_button_2": {
+    "min": [
+     798.0,
+     -445.7,
+     859.4
+    ],
+    "max": [
+     801.0,
+     -430.7,
+     866.7
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Memory_button_3": {
+    "min": [
+     798.0,
+     -438.4,
+     846.3
+    ],
+    "max": [
+     801.0,
+     -423.4,
+     853.6
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Sculpted_upholstery_insert": {
+    "min": [
+     776.9,
+     -498.0,
+     578.4
+    ],
+    "max": [
+     807.4,
+     384.3,
+     797.1
+    ],
+    "triangles": 172656,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Insert_top_rolled_seam": {
+    "min": [
+     782.3,
+     -489.9,
+     595.6
+    ],
+    "max": [
+     797.1,
+     376.3,
+     786.8
+    ],
+    "triangles": 14360,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Switch_deck": {
+    "min": [
+     759.1,
+     -335.3,
+     607.6
+    ],
+    "max": [
+     767.7,
+     -95.8,
+     648.5
+    ],
+    "triangles": 7976,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Driver_switch_tray": {
+    "min": [
+     745.0,
+     -318.8,
+     612.3
+    ],
+    "max": [
+     753.0,
+     -82.9,
+     645.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Window_switch_1": {
+    "min": [
+     739.0,
+     -276.8,
+     624.1
+    ],
+    "max": [
+     745.0,
+     -249.2,
+     639.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Window_switch_mark_1": {
+    "min": [
+     737.9,
+     -267.2,
+     633.6
+    ],
+    "max": [
+     738.1,
+     -258.8,
+     634.0
+    ],
+    "triangles": 112,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Window_switch_2": {
+    "min": [
+     739.0,
+     -243.2,
+     624.1
+    ],
+    "max": [
+     745.0,
+     -215.7,
+     639.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Window_switch_mark_2": {
+    "min": [
+     737.9,
+     -233.6,
+     633.6
+    ],
+    "max": [
+     738.1,
+     -225.2,
+     634.0
+    ],
+    "triangles": 112,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Window_switch_3": {
+    "min": [
+     739.0,
+     -209.6,
+     624.1
+    ],
+    "max": [
+     745.0,
+     -182.1,
+     639.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Window_switch_mark_3": {
+    "min": [
+     737.9,
+     -200.0,
+     633.6
+    ],
+    "max": [
+     738.1,
+     -191.7,
+     634.0
+    ],
+    "triangles": 112,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Window_switch_4": {
+    "min": [
+     739.0,
+     -176.0,
+     624.1
+    ],
+    "max": [
+     745.0,
+     -148.5,
+     639.8
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Window_switch_mark_4": {
+    "min": [
+     737.9,
+     -166.4,
+     633.6
+    ],
+    "max": [
+     738.1,
+     -158.1,
+     634.0
+    ],
+    "triangles": 112,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Speaker_satin_ring": {
+    "min": [
+     770.3,
+     -651.6,
+     239.4
+    ],
+    "max": [
+     773.7,
+     -420.5,
+     470.6
+    ],
+    "triangles": 24528,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Speaker_seal": {
+    "min": [
+     771.9,
+     -647.8,
+     243.2
+    ],
+    "max": [
+     774.1,
+     -424.3,
+     466.8
+    ],
+    "triangles": 24528,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Acoustic_backing": {
+    "min": [
+     778.0,
+     -645.5,
+     245.5
+    ],
+    "max": [
+     781.0,
+     -426.5,
+     464.5
+    ],
+    "triangles": 2944,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Speaker_perforated_screen": {
+    "min": [
+     767.0,
+     -645.5,
+     245.5
+    ],
+    "max": [
+     770.0,
+     -426.5,
+     464.5
+    ],
+    "triangles": 2944,
+    "materials": [
+     "R4_MASTER_Perforated_Speaker_Metal"
+    ]
+   },
+   "Courtesy_lamp_recess": {
+    "min": [
+     758.0,
+     -25.3,
+     209.2
+    ],
+    "max": [
+     766.0,
+     85.6,
+     236.5
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Courtesy_lamp_lens": {
+    "min": [
+     753.0,
+     -15.1,
+     216.3
+    ],
+    "max": [
+     758.0,
+     74.3,
+     230.9
+    ],
+    "triangles": 1532,
+    "materials": [
+     "R4_MASTER_Courtesy_Diffuser"
+    ]
+   },
+   "Continuous_grip_and_armrest_upholstery": {
+    "min": [
+     680.0,
+     -405.6,
+     508.5
+    ],
+    "max": [
+     807.7,
+     340.0,
+     719.7
+    ],
+    "triangles": 28320,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Supported_under_grip_return": {
+    "min": [
+     748.0,
+     -303.3,
+     501.8
+    ],
+    "max": [
+     767.1,
+     23.1,
+     574.5
+    ],
+    "triangles": 12008,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Armrest_rear_support": {
+    "min": [
+     771.1,
+     29.2,
+     503.9
+    ],
+    "max": [
+     776.6,
+     327.4,
+     548.7
+    ],
+    "triangles": 7816,
+    "materials": [
+     "R4_MASTER_Cognac_Padded_Leather"
+    ]
+   },
+   "Armrest_upper_double_stitch_A": {
+    "min": [
+     679.7,
+     -388.8,
+     566.3
+    ],
+    "max": [
+     762.0,
+     321.1,
+     713.4
+    ],
+    "triangles": 2676,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Armrest_upper_double_stitch_B": {
+    "min": [
+     679.8,
+     -391.2,
+     563.7
+    ],
+    "max": [
+     763.0,
+     321.4,
+     712.5
+    ],
+    "triangles": 2676,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Armrest_front_join": {
+    "min": [
+     676.8,
+     -222.3,
+     549.2
+    ],
+    "max": [
+     684.1,
+     -203.2,
+     588.5
+    ],
+    "triangles": 1128,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Insert_double_stitch_A": {
+    "min": [
+     782.8,
+     -486.0,
+     592.1
+    ],
+    "max": [
+     795.7,
+     373.4,
+     775.6
+    ],
+    "triangles": 3060,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Insert_double_stitch_B": {
+    "min": [
+     782.3,
+     -483.9,
+     590.6
+    ],
+    "max": [
+     794.9,
+     373.5,
+     773.0
+    ],
+    "triangles": 3060,
+    "materials": [
+     "R4_MASTER_Cognac_Thread"
+    ]
+   },
+   "Pocket_front_moulded_wall": {
+    "min": [
+     705.0,
+     -463.9,
+     202.7
+    ],
+    "max": [
+     809.9,
+     279.2,
+     458.4
+    ],
+    "triangles": 40808,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Integrated_speaker_shoulder": {
+    "min": [
+     708.2,
+     -677.6,
+     233.8
+    ],
+    "max": [
+     823.0,
+     -372.6,
+     533.0
+    ],
+    "triangles": 6400,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_open_mouth_lip": {
+    "min": [
+     700.9,
+     -405.2,
+     339.4
+    ],
+    "max": [
+     753.8,
+     279.9,
+     460.0
+    ],
+    "triangles": 9552,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_interior_back": {
+    "min": [
+     820.0,
+     -394.2,
+     340.2
+    ],
+    "max": [
+     825.0,
+     8.0,
+     456.6
+    ],
+    "triangles": 11896,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Pocket_Trailing_end_wall": {
+    "min": [
+     708.0,
+     -19.5,
+     346.5
+    ],
+    "max": [
+     761.8,
+     310.2,
+     515.3
+    ],
+    "triangles": 17288,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_Leading_end_wall": {
+    "min": [
+     752.0,
+     -403.8,
+     346.3
+    ],
+    "max": [
+     822.0,
+     -328.9,
+     460.4
+    ],
+    "triangles": 848,
+    "materials": [
+     "R4_MASTER_Textured_Structural_Plastic"
+    ]
+   },
+   "Pocket_inner_floor_and_front_return": {
+    "min": [
+     707.0,
+     -363.9,
+     335.9
+    ],
+    "max": [
+     822.0,
+     -17.6,
+     363.7
+    ],
+    "triangles": 1424,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Release_housing_satin_bezel": {
+    "min": [
+     800.0,
+     -510.9,
+     814.7
+    ],
+    "max": [
+     802.4,
+     -180.0,
+     907.5
+    ],
+    "triangles": 6720,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Release_recess_walls_and_back": {
+    "min": [
+     802.0,
+     -508.2,
+     815.5
+    ],
+    "max": [
+     838.8,
+     -180.6,
+     901.9
+    ],
+    "triangles": 1200,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   },
+   "Sculpted_release_lever": {
+    "min": [
+     792.0,
+     -353.0,
+     830.6
+    ],
+    "max": [
+     825.3,
+     -203.8,
+     863.5
+    ],
+    "triangles": 12696,
+    "materials": [
+     "R4_MASTER_Satin_Aluminium"
+    ]
+   },
+   "Window_weatherseal": {
+    "min": [
+     802.1,
+     -679.8,
+     1031.2
+    ],
+    "max": [
+     813.9,
+     460.8,
+     1066.0
+    ],
+    "triangles": 9552,
+    "materials": [
+     "R4_MASTER_Soft_Black_Recess"
+    ]
+   }
+  },
+  "empties": {
+   "REF_Top_front": [
+    808.0,
+    -645.5,
+    1028.0
+   ],
+   "REF_Top_rear": [
+    808.0,
+    440.7,
+    1049.9
+   ],
+   "REF_Speaker_centre": [
+    770.0,
+    -536.0,
+    355.0
+   ],
+   "REF_Release_centre": [
+    798.0,
+    -311.2,
+    857.2
+   ],
+   "REF_Grip_upper_attachment": [
+    783.0,
+    -391.5,
+    718.5
+   ],
+   "REF_Grip_to_armrest": [
+    698.0,
+    -238.2,
+    585.7
+   ],
+   "REF_Pocket_lip_low": [
+    703.0,
+    -206.1,
+    336.0
+   ],
+   "REF_Lower_rear_corner": [
+    808.0,
+    144.3,
+    203.1
+   ]
+  }
+ },
+ "rearC": {
+  "file": "3d/R8-C/R8-C-rear-door.blend",
+  "sha256": "13e524eccf0d95f13d1fc7af1823d93c13370b0f0a3dd25ffbed2e429d2c9a1d",
+  "collection": "R8_C_REAR_DOOR_MASTER",
+  "yawDeg": 90.0,
+  "locationMm": [
+   -905.0,
+   1056.0,
+   361.0
+  ],
+  "min": [
+   -911.0,
+   559.7,
+   365.0
+  ],
+  "max": [
+   -769.9,
+   1574.3,
+   1065.2
+  ],
+  "triangles": 1208760,
+  "parts": {
+   "Structural_carrier": {
+    "min": [
+     -911.0,
+     559.7,
+     365.0
+    ],
+    "max": [
+     -887.0,
+     1574.3,
+     1065.2
+    ],
+    "triangles": 2108,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Wheel_arch_edge_return": {
+    "min": [
+     -892.7,
+     1235.6,
+     366.1
+    ],
+    "max": [
+     -876.2,
+     1534.4,
+     749.2
+    ],
+    "triangles": 11472,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Leading_side_sculpted_molding": {
+    "min": [
+     -877.8,
+     590.2,
+     556.5
+    ],
+    "max": [
+     -861.1,
+     739.6,
+     977.1
+    ],
+    "triangles": 21160,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Rear_edge_flange": {
+    "min": [
+     -881.7,
+     1502.8,
+     783.3
+    ],
+    "max": [
+     -873.2,
+     1559.7,
+     949.0
+    ],
+    "triangles": 3272,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Upper_padded_cap": {
+    "min": [
+     -863.3,
+     607.5,
+     953.2
+    ],
+    "max": [
+     -835.1,
+     1559.8,
+     1061.0
+    ],
+    "triangles": 123440,
+    "materials": [
+     "Door upper / black hide"
+    ]
+   },
+   "Upper_cap_lower_welt": {
+    "min": [
+     -859.0,
+     631.4,
+     948.9
+    ],
+    "max": [
+     -857.0,
+     1559.1,
+     963.0
+    ],
+    "triangles": 6368,
+    "materials": [
+     "Door upper / black hide"
+    ]
+   },
+   "Integrated_fascia_base": {
+    "min": [
+     -873.9,
+     673.9,
+     862.5
+    ],
+    "max": [
+     -865.0,
+     1551.9,
+     949.0
+    ],
+    "triangles": 18440,
+    "materials": [
+     "Door upper / black hide"
+    ]
+   },
+   "Walnut_decorative_insert": {
+    "min": [
+     -863.9,
+     979.1,
+     889.0
+    ],
+    "max": [
+     -855.0,
+     1446.6,
+     945.4
+    ],
+    "triangles": 79568,
+    "materials": [
+     "Door / walnut along the door"
+    ]
+   },
+   "Release_housing_satin_bezel": {
+    "min": [
+     -863.8,
+     728.8,
+     875.3
+    ],
+    "max": [
+     -858.0,
+     1460.0,
+     949.9
+    ],
+    "triangles": 13416,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Release_recess_walls_and_back": {
+    "min": [
+     -884.5,
+     744.3,
+     884.4
+    ],
+    "max": [
+     -860.0,
+     997.5,
+     940.3
+    ],
+    "triangles": 4200,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Release_lever_pivot_boss": {
+    "min": [
+     -883.0,
+     837.5,
+     882.2
+    ],
+    "max": [
+     -869.0,
+     866.5,
+     905.3
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Sculpted_release_lever": {
+    "min": [
+     -872.2,
+     854.4,
+     886.3
+    ],
+    "max": [
+     -851.8,
+     990.1,
+     915.4
+    ],
+    "triangles": 21024,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Sculpted_upholstery_insert": {
+    "min": [
+     -885.7,
+     727.0,
+     628.8
+    ],
+    "max": [
+     -840.0,
+     1520.1,
+     855.5
+    ],
+    "triangles": 172656,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Insert_top_rolled_seam": {
+    "min": [
+     -883.4,
+     736.3,
+     697.7
+    ],
+    "max": [
+     -852.7,
+     1516.6,
+     849.2
+    ],
+    "triangles": 14360,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Supported_under_grip_return": {
+    "min": [
+     -861.9,
+     896.8,
+     628.5
+    ],
+    "max": [
+     -813.4,
+     1183.3,
+     707.0
+    ],
+    "triangles": 21408,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Continuous_grip_and_armrest_upholstery": {
+    "min": [
+     -879.1,
+     816.4,
+     652.6
+    ],
+    "max": [
+     -770.1,
+     1457.2,
+     809.0
+    ],
+    "triangles": 51072,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Armrest_rear_support": {
+    "min": [
+     -888.4,
+     1141.5,
+     624.8
+    ],
+    "max": [
+     -819.0,
+     1444.3,
+     681.2
+    ],
+    "triangles": 83216,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Passenger_switch_tray": {
+    "min": [
+     -821.0,
+     912.4,
+     704.7
+    ],
+    "max": [
+     -807.0,
+     1110.1,
+     726.9
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Switch housing / gloss black"
+    ]
+   },
+   "Passenger_window_switch": {
+    "min": [
+     -808.0,
+     986.9,
+     710.7
+    ],
+    "max": [
+     -802.0,
+     1035.8,
+     722.9
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Window switch / satin elastomer"
+    ]
+   },
+   "Passenger_window_switch_mark": {
+    "min": [
+     -801.6,
+     1004.7,
+     717.2
+    ],
+    "max": [
+     -801.4,
+     1017.3,
+     717.6
+    ],
+    "triangles": 112,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Speaker_satin_ring": {
+    "min": [
+     -842.5,
+     633.3,
+     418.3
+    ],
+    "max": [
+     -839.5,
+     806.7,
+     591.7
+    ],
+    "triangles": 24528,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Speaker_seal": {
+    "min": [
+     -843.1,
+     636.2,
+     421.2
+    ],
+    "max": [
+     -840.9,
+     803.8,
+     588.8
+    ],
+    "triangles": 24528,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Acoustic_backing": {
+    "min": [
+     -850.0,
+     638.4,
+     423.4
+    ],
+    "max": [
+     -847.0,
+     801.6,
+     586.6
+    ],
+    "triangles": 2944,
+    "materials": [
+     "Speaker / black acoustic cloth"
+    ]
+   },
+   "Speaker_perforated_screen": {
+    "min": [
+     -840.0,
+     638.4,
+     423.4
+    ],
+    "max": [
+     -837.0,
+     801.6,
+     586.6
+    ],
+    "triangles": 2944,
+    "materials": [
+     "Speaker / perforated graphite grille"
+    ]
+   },
+   "Integrated_speaker_shoulder": {
+    "min": [
+     -887.4,
+     609.6,
+     416.2
+    ],
+    "max": [
+     -831.0,
+     844.7,
+     629.7
+    ],
+    "triangles": 61440,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Courtesy_lamp_recess": {
+    "min": [
+     -879.3,
+     1089.0,
+     375.1
+    ],
+    "max": [
+     -872.3,
+     1183.3,
+     402.1
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Courtesy_lamp_lens": {
+    "min": [
+     -874.8,
+     1095.9,
+     381.0
+    ],
+    "max": [
+     -870.8,
+     1176.4,
+     397.5
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Courtesy lamp / frosted diffuser"
+    ]
+   },
+   "Lower_door_panel": {
+    "min": [
+     -888.6,
+     687.0,
+     377.2
+    ],
+    "max": [
+     -875.0,
+     1433.6,
+     679.9
+    ],
+    "triangles": 116008,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Pocket_front_moulded_wall": {
+    "min": [
+     -890.5,
+     828.0,
+     401.2
+    ],
+    "max": [
+     -817.0,
+     1168.8,
+     610.6
+    ],
+    "triangles": 269584,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Pocket_inner_skin_and_floor": {
+    "min": [
+     -886.1,
+     830.2,
+     422.1
+    ],
+    "max": [
+     -821.0,
+     1165.1,
+     610.6
+    ],
+    "triangles": 7808,
+    "materials": [
+     "Pocket / flocked lining"
+    ]
+   },
+   "Pocket_open_mouth_lip": {
+    "min": [
+     -875.0,
+     836.0,
+     480.1
+    ],
+    "max": [
+     -813.1,
+     1157.1,
+     610.6
+    ],
+    "triangles": 22976,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Pocket_bottle_divider": {
+    "min": [
+     -883.6,
+     946.2,
+     475.0
+    ],
+    "max": [
+     -838.5,
+     976.2,
+     527.6
+    ],
+    "triangles": 11424,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Insert_double_stitch_A": {
+    "min": [
+     -879.6,
+     743.3,
+     692.7
+    ],
+    "max": [
+     -845.0,
+     1508.9,
+     841.1
+    ],
+    "triangles": 2688,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   },
+   "Insert_double_stitch_B": {
+    "min": [
+     -880.2,
+     745.1,
+     690.8
+    ],
+    "max": [
+     -843.9,
+     1509.0,
+     838.5
+    ],
+    "triangles": 2688,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   },
+   "Armrest_upper_double_stitch_A": {
+    "min": [
+     -840.4,
+     830.5,
+     705.0
+    ],
+    "max": [
+     -770.0,
+     1407.2,
+     804.3
+    ],
+    "triangles": 2124,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   },
+   "Armrest_upper_double_stitch_B": {
+    "min": [
+     -840.4,
+     828.0,
+     702.4
+    ],
+    "max": [
+     -769.9,
+     1407.3,
+     803.5
+    ],
+    "triangles": 2124,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   }
+  },
+  "empties": {
+   "REF_Top_front": [
+    -861.0,
+    631.2,
+    1035.4
+   ],
+   "REF_Top_rear": [
+    -861.0,
+    1555.2,
+    1057.0
+   ],
+   "REF_Front_flange_top": [
+    -887.0,
+    564.0,
+    975.4
+   ],
+   "REF_Arch_top_notch": [
+    -887.0,
+    1515.6,
+    760.6
+   ],
+   "REF_Arch_mid": [
+    -887.0,
+    1404.0,
+    585.4
+   ],
+   "REF_Arch_bottom": [
+    -887.0,
+    1290.0,
+    387.4
+   ],
+   "REF_Speaker_centre": [
+    -840.0,
+    720.0,
+    505.0
+   ],
+   "REF_Release_centre": [
+    -859.0,
+    876.0,
+    909.4
+   ],
+   "REF_Grip_upper_attachment": [
+    -855.0,
+    830.4,
+    805.0
+   ],
+   "REF_Armrest_rear_end": [
+    -861.0,
+    1434.0,
+    700.6
+   ],
+   "REF_Pocket_lip_low": [
+    -817.0,
+    984.0,
+    488.2
+   ],
+   "REF_Window_switch": [
+    -802.0,
+    1010.4,
+    716.2
+   ]
+  }
+ },
+ "rearD": {
+  "file": "3d/R8-D/R8-D-rear-door.blend",
+  "sha256": "76696abbd6251fdc64e2b0af6f0a4d83ba29f3b84d20da6b0a263c9b3cc41071",
+  "collection": "R8_D_REAR_DOOR_MASTER",
+  "yawDeg": -90.0,
+  "locationMm": [
+   905.0,
+   1056.0,
+   361.0
+  ],
+  "min": [
+   769.9,
+   559.7,
+   365.0
+  ],
+  "max": [
+   911.0,
+   1574.3,
+   1065.2
+  ],
+  "triangles": 1208760,
+  "parts": {
+   "Structural_carrier": {
+    "min": [
+     887.0,
+     559.7,
+     365.0
+    ],
+    "max": [
+     911.0,
+     1574.3,
+     1065.2
+    ],
+    "triangles": 2108,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Wheel_arch_edge_return": {
+    "min": [
+     876.2,
+     1235.6,
+     366.1
+    ],
+    "max": [
+     892.7,
+     1534.4,
+     749.2
+    ],
+    "triangles": 11472,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Leading_side_sculpted_molding": {
+    "min": [
+     861.1,
+     590.2,
+     556.5
+    ],
+    "max": [
+     877.8,
+     739.6,
+     977.1
+    ],
+    "triangles": 21160,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Rear_edge_flange": {
+    "min": [
+     873.2,
+     1502.8,
+     783.3
+    ],
+    "max": [
+     881.7,
+     1559.7,
+     949.0
+    ],
+    "triangles": 3272,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Upper_padded_cap": {
+    "min": [
+     835.1,
+     607.5,
+     953.2
+    ],
+    "max": [
+     863.3,
+     1559.8,
+     1061.0
+    ],
+    "triangles": 123440,
+    "materials": [
+     "Door upper / black hide"
+    ]
+   },
+   "Upper_cap_lower_welt": {
+    "min": [
+     857.0,
+     631.4,
+     948.9
+    ],
+    "max": [
+     859.0,
+     1559.1,
+     963.0
+    ],
+    "triangles": 6368,
+    "materials": [
+     "Door upper / black hide"
+    ]
+   },
+   "Integrated_fascia_base": {
+    "min": [
+     865.0,
+     673.9,
+     862.5
+    ],
+    "max": [
+     873.9,
+     1551.9,
+     949.0
+    ],
+    "triangles": 18440,
+    "materials": [
+     "Door upper / black hide"
+    ]
+   },
+   "Walnut_decorative_insert": {
+    "min": [
+     855.0,
+     979.1,
+     889.0
+    ],
+    "max": [
+     863.9,
+     1446.6,
+     945.4
+    ],
+    "triangles": 79568,
+    "materials": [
+     "Door / walnut along the door"
+    ]
+   },
+   "Release_housing_satin_bezel": {
+    "min": [
+     858.0,
+     728.8,
+     875.3
+    ],
+    "max": [
+     863.8,
+     1460.0,
+     949.9
+    ],
+    "triangles": 13416,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Release_recess_walls_and_back": {
+    "min": [
+     860.0,
+     744.3,
+     884.4
+    ],
+    "max": [
+     884.5,
+     997.5,
+     940.3
+    ],
+    "triangles": 4200,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Release_lever_pivot_boss": {
+    "min": [
+     869.0,
+     837.5,
+     882.2
+    ],
+    "max": [
+     883.0,
+     866.5,
+     905.3
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Sculpted_release_lever": {
+    "min": [
+     851.8,
+     854.4,
+     886.3
+    ],
+    "max": [
+     872.2,
+     990.1,
+     915.4
+    ],
+    "triangles": 21024,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Sculpted_upholstery_insert": {
+    "min": [
+     840.0,
+     727.0,
+     628.8
+    ],
+    "max": [
+     885.7,
+     1520.1,
+     855.5
+    ],
+    "triangles": 172656,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Insert_top_rolled_seam": {
+    "min": [
+     852.7,
+     736.3,
+     697.7
+    ],
+    "max": [
+     883.4,
+     1516.6,
+     849.2
+    ],
+    "triangles": 14360,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Supported_under_grip_return": {
+    "min": [
+     813.4,
+     896.8,
+     628.5
+    ],
+    "max": [
+     861.9,
+     1183.3,
+     707.0
+    ],
+    "triangles": 21408,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Continuous_grip_and_armrest_upholstery": {
+    "min": [
+     770.1,
+     816.4,
+     652.6
+    ],
+    "max": [
+     879.1,
+     1457.2,
+     809.0
+    ],
+    "triangles": 51072,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Armrest_rear_support": {
+    "min": [
+     819.0,
+     1141.5,
+     624.8
+    ],
+    "max": [
+     888.4,
+     1444.3,
+     681.2
+    ],
+    "triangles": 83216,
+    "materials": [
+     "Door / cognac hide"
+    ]
+   },
+   "Passenger_switch_tray": {
+    "min": [
+     807.0,
+     912.4,
+     704.7
+    ],
+    "max": [
+     821.0,
+     1110.1,
+     726.9
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Switch housing / gloss black"
+    ]
+   },
+   "Passenger_window_switch": {
+    "min": [
+     802.0,
+     986.9,
+     710.7
+    ],
+    "max": [
+     808.0,
+     1035.8,
+     722.9
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Window switch / satin elastomer"
+    ]
+   },
+   "Passenger_window_switch_mark": {
+    "min": [
+     801.4,
+     1004.7,
+     717.2
+    ],
+    "max": [
+     801.6,
+     1017.3,
+     717.6
+    ],
+    "triangles": 112,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Speaker_satin_ring": {
+    "min": [
+     839.5,
+     633.3,
+     418.3
+    ],
+    "max": [
+     842.5,
+     806.7,
+     591.7
+    ],
+    "triangles": 24528,
+    "materials": [
+     "Door trim / satin nickel"
+    ]
+   },
+   "Speaker_seal": {
+    "min": [
+     840.9,
+     636.2,
+     421.2
+    ],
+    "max": [
+     843.1,
+     803.8,
+     588.8
+    ],
+    "triangles": 24528,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Acoustic_backing": {
+    "min": [
+     847.0,
+     638.4,
+     423.4
+    ],
+    "max": [
+     850.0,
+     801.6,
+     586.6
+    ],
+    "triangles": 2944,
+    "materials": [
+     "Speaker / black acoustic cloth"
+    ]
+   },
+   "Speaker_perforated_screen": {
+    "min": [
+     837.0,
+     638.4,
+     423.4
+    ],
+    "max": [
+     840.0,
+     801.6,
+     586.6
+    ],
+    "triangles": 2944,
+    "materials": [
+     "Speaker / perforated graphite grille"
+    ]
+   },
+   "Integrated_speaker_shoulder": {
+    "min": [
+     831.0,
+     609.6,
+     416.2
+    ],
+    "max": [
+     887.4,
+     844.7,
+     629.7
+    ],
+    "triangles": 61440,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Courtesy_lamp_recess": {
+    "min": [
+     872.3,
+     1089.0,
+     375.1
+    ],
+    "max": [
+     879.3,
+     1183.3,
+     402.1
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Cavities / door charcoal lining"
+    ]
+   },
+   "Courtesy_lamp_lens": {
+    "min": [
+     870.8,
+     1095.9,
+     381.0
+    ],
+    "max": [
+     874.8,
+     1176.4,
+     397.5
+    ],
+    "triangles": 1532,
+    "materials": [
+     "Courtesy lamp / frosted diffuser"
+    ]
+   },
+   "Lower_door_panel": {
+    "min": [
+     875.0,
+     687.0,
+     377.2
+    ],
+    "max": [
+     888.6,
+     1433.6,
+     679.9
+    ],
+    "triangles": 116008,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Pocket_front_moulded_wall": {
+    "min": [
+     817.0,
+     828.0,
+     401.2
+    ],
+    "max": [
+     890.5,
+     1168.8,
+     610.6
+    ],
+    "triangles": 269584,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Pocket_inner_skin_and_floor": {
+    "min": [
+     821.0,
+     830.2,
+     422.1
+    ],
+    "max": [
+     886.1,
+     1165.1,
+     610.6
+    ],
+    "triangles": 7808,
+    "materials": [
+     "Pocket / flocked lining"
+    ]
+   },
+   "Pocket_open_mouth_lip": {
+    "min": [
+     813.1,
+     836.0,
+     480.1
+    ],
+    "max": [
+     875.0,
+     1157.1,
+     610.6
+    ],
+    "triangles": 22976,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Pocket_bottle_divider": {
+    "min": [
+     838.5,
+     946.2,
+     475.0
+    ],
+    "max": [
+     883.6,
+     976.2,
+     527.6
+    ],
+    "triangles": 11424,
+    "materials": [
+     "Door carrier / graphite moulding"
+    ]
+   },
+   "Insert_double_stitch_A": {
+    "min": [
+     845.0,
+     743.3,
+     692.7
+    ],
+    "max": [
+     879.6,
+     1508.9,
+     841.1
+    ],
+    "triangles": 2688,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   },
+   "Insert_double_stitch_B": {
+    "min": [
+     843.9,
+     745.1,
+     690.8
+    ],
+    "max": [
+     880.2,
+     1509.0,
+     838.5
+    ],
+    "triangles": 2688,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   },
+   "Armrest_upper_double_stitch_A": {
+    "min": [
+     770.0,
+     830.5,
+     705.0
+    ],
+    "max": [
+     840.4,
+     1407.2,
+     804.3
+    ],
+    "triangles": 2124,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   },
+   "Armrest_upper_double_stitch_B": {
+    "min": [
+     769.9,
+     828.0,
+     702.4
+    ],
+    "max": [
+     840.4,
+     1407.3,
+     803.5
+    ],
+    "triangles": 2124,
+    "materials": [
+     "Door / tonal double stitch"
+    ]
+   }
+  },
+  "empties": {
+   "REF_Top_front": [
+    861.0,
+    631.2,
+    1035.4
+   ],
+   "REF_Top_rear": [
+    861.0,
+    1555.2,
+    1057.0
+   ],
+   "REF_Front_flange_top": [
+    887.0,
+    564.0,
+    975.4
+   ],
+   "REF_Arch_top_notch": [
+    887.0,
+    1515.6,
+    760.6
+   ],
+   "REF_Arch_mid": [
+    887.0,
+    1404.0,
+    585.4
+   ],
+   "REF_Arch_bottom": [
+    887.0,
+    1290.0,
+    387.4
+   ],
+   "REF_Speaker_centre": [
+    840.0,
+    720.0,
+    505.0
+   ],
+   "REF_Release_centre": [
+    859.0,
+    876.0,
+    909.4
+   ],
+   "REF_Grip_upper_attachment": [
+    855.0,
+    830.4,
+    805.0
+   ],
+   "REF_Armrest_rear_end": [
+    861.0,
+    1434.0,
+    700.6
+   ],
+   "REF_Pocket_lip_low": [
+    817.0,
+    984.0,
+    488.2
+   ],
+   "REF_Window_switch": [
+    802.0,
+    1010.4,
+    716.2
+   ]
+  }
+ },
+ "roof": {
+  "file": "3d/R9-B-refined/R9-B-refined-headliner.blend",
+  "sha256": "8bcc1e46aa5a4245abd8a52ff36f3a3614c35742416adc49b9ea3c0e23e7d2d3",
+  "collection": "R9_A_HEADLINER_MASTER",
+  "yawDeg": 0.0,
+  "locationMm": [
+   0,
+   0,
+   0
+  ],
+  "min": [
+   -748.0,
+   -630.0,
+   1360.6
+  ],
+  "max": [
+   748.0,
+   1710.0,
+   1626.1
+  ],
+  "triangles": 1364584,
+  "parts": {
+   "Canopy • wrapped aperture and returns": {
+    "min": [
+     -748.0,
+     -630.0,
+     1360.6
+    ],
+    "max": [
+     748.0,
+     1710.0,
+     1612.9
+    ],
+    "triangles": 489024,
+    "materials": [
+     "R9B • Nap"
+    ]
+   },
+   "Aperture • pinch seal": {
+    "min": [
+     -446.0,
+     -311.0,
+     1573.4
+    ],
+    "max": [
+     446.0,
+     291.0,
+     1621.2
+    ],
+    "triangles": 19040,
+    "materials": [
+     "R9B • Seal"
+    ]
+   },
+   "Aperture • stepped cassette lip": {
+    "min": [
+     -432.0,
+     -297.0,
+     1578.9
+    ],
+    "max": [
+     432.0,
+     277.0,
+     1621.1
+    ],
+    "triangles": 21760,
+    "materials": [
+     "R9B • Reveal"
+    ]
+   },
+   "Aperture • inner gasket": {
+    "min": [
+     -423.0,
+     -288.0,
+     1585.3
+    ],
+    "max": [
+     423.0,
+     268.0,
+     1622.1
+    ],
+    "triangles": 13600,
+    "materials": [
+     "R9B • Gasket"
+    ]
+   },
+   "Moonroof • inset smoke panel": {
+    "min": [
+     -421.0,
+     -286.0,
+     1592.5
+    ],
+    "max": [
+     421.0,
+     266.0,
+     1626.1
+    ],
+    "triangles": 27776,
+    "materials": [
+     "R9B • Glass"
+    ]
+   },
+   "Console • sculpted pocket": {
+    "min": [
+     -107.5,
+     -608.5,
+     1460.0
+    ],
+    "max": [
+     107.5,
+     -393.5,
+     1542.3
+    ],
+    "triangles": 8704,
+    "materials": [
+     "R9B • Pod"
+    ]
+   },
+   "Console • sunken back": {
+    "min": [
+     -89.0,
+     -591.0,
+     1470.0
+    ],
+    "max": [
+     89.0,
+     -411.0,
+     1525.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Sockets"
+    ]
+   },
+   "Console • switch plate": {
+    "min": [
+     -84.0,
+     -537.0,
+     1477.8
+    ],
+    "max": [
+     84.0,
+     -417.0,
+     1507.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hatch"
+    ]
+   },
+   "Console • central hatch": {
+    "min": [
+     -48.0,
+     -523.0,
+     1478.5
+    ],
+    "max": [
+     48.0,
+     -421.0,
+     1503.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Sockets"
+    ]
+   },
+   "Console • hatch face": {
+    "min": [
+     -46.0,
+     -521.0,
+     1476.7
+    ],
+    "max": [
+     46.0,
+     -423.0,
+     1499.7
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hatch"
+    ]
+   },
+   "Console • thumb recess": {
+    "min": [
+     -20.0,
+     -441.0,
+     1492.5
+    ],
+    "max": [
+     20.0,
+     -429.0,
+     1496.1
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Sockets"
+    ]
+   },
+   "L key 0 • socket": {
+    "min": [
+     -81.0,
+     -516.0,
+     1478.5
+    ],
+    "max": [
+     -51.0,
+     -480.0,
+     1490.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Sockets"
+    ]
+   },
+   "L key 0 • rocker": {
+    "min": [
+     -79.0,
+     -514.0,
+     1475.3
+    ],
+    "max": [
+     -53.0,
+     -482.0,
+     1486.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Rockers"
+    ]
+   },
+   "L key 0 • index": {
+    "min": [
+     -70.0,
+     -492.9,
+     1479.3
+    ],
+    "max": [
+     -62.0,
+     -491.1,
+     1480.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Index"
+    ]
+   },
+   "L key 1 • socket": {
+    "min": [
+     -81.0,
+     -476.0,
+     1486.7
+    ],
+    "max": [
+     -51.0,
+     -440.0,
+     1498.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Sockets"
+    ]
+   },
+   "L key 1 • rocker": {
+    "min": [
+     -79.0,
+     -474.0,
+     1483.5
+    ],
+    "max": [
+     -53.0,
+     -442.0,
+     1494.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Rockers"
+    ]
+   },
+   "L key 1 • index": {
+    "min": [
+     -70.0,
+     -452.9,
+     1487.5
+    ],
+    "max": [
+     -62.0,
+     -451.1,
+     1488.6
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Index"
+    ]
+   },
+   "R key 0 • socket": {
+    "min": [
+     51.0,
+     -516.0,
+     1478.5
+    ],
+    "max": [
+     81.0,
+     -480.0,
+     1490.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Sockets"
+    ]
+   },
+   "R key 0 • rocker": {
+    "min": [
+     53.0,
+     -514.0,
+     1475.3
+    ],
+    "max": [
+     79.0,
+     -482.0,
+     1486.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Rockers"
+    ]
+   },
+   "R key 0 • index": {
+    "min": [
+     62.0,
+     -492.9,
+     1479.3
+    ],
+    "max": [
+     70.0,
+     -491.1,
+     1480.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Index"
+    ]
+   },
+   "R key 1 • socket": {
+    "min": [
+     51.0,
+     -476.0,
+     1486.7
+    ],
+    "max": [
+     81.0,
+     -440.0,
+     1498.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Sockets"
+    ]
+   },
+   "R key 1 • rocker": {
+    "min": [
+     53.0,
+     -474.0,
+     1483.5
+    ],
+    "max": [
+     79.0,
+     -442.0,
+     1494.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Rockers"
+    ]
+   },
+   "R key 1 • index": {
+    "min": [
+     62.0,
+     -452.9,
+     1487.5
+    ],
+    "max": [
+     70.0,
+     -451.1,
+     1488.6
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Index"
+    ]
+   },
+   "L lamp • cup": {
+    "min": [
+     -84.0,
+     -581.0,
+     1466.5
+    ],
+    "max": [
+     -52.0,
+     -539.0,
+     1481.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Satin"
+    ]
+   },
+   "L lamp • lens": {
+    "min": [
+     -82.0,
+     -579.0,
+     1464.3
+    ],
+    "max": [
+     -54.0,
+     -541.0,
+     1475.6
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Lens"
+    ]
+   },
+   "L lamp • fluting -12": {
+    "min": [
+     -80.0,
+     -572.7,
+     1464.7
+    ],
+    "max": [
+     -56.0,
+     -571.3,
+     1466.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "L lamp • fluting -8": {
+    "min": [
+     -80.0,
+     -568.7,
+     1465.5
+    ],
+    "max": [
+     -56.0,
+     -567.3,
+     1467.7
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "L lamp • fluting -4": {
+    "min": [
+     -80.0,
+     -564.7,
+     1466.3
+    ],
+    "max": [
+     -56.0,
+     -563.3,
+     1468.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "L lamp • fluting 0": {
+    "min": [
+     -80.0,
+     -560.7,
+     1467.1
+    ],
+    "max": [
+     -56.0,
+     -559.3,
+     1469.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "L lamp • fluting 4": {
+    "min": [
+     -80.0,
+     -556.7,
+     1468.0
+    ],
+    "max": [
+     -56.0,
+     -555.3,
+     1470.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "L lamp • fluting 8": {
+    "min": [
+     -80.0,
+     -552.7,
+     1468.8
+    ],
+    "max": [
+     -56.0,
+     -551.3,
+     1471.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "L lamp • fluting 12": {
+    "min": [
+     -80.0,
+     -548.7,
+     1469.6
+    ],
+    "max": [
+     -56.0,
+     -547.3,
+     1471.8
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Mid lamp • cup": {
+    "min": [
+     -51.0,
+     -581.0,
+     1468.3
+    ],
+    "max": [
+     51.0,
+     -539.0,
+     1482.8
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Satin"
+    ]
+   },
+   "Mid lamp • lens": {
+    "min": [
+     -49.0,
+     -579.0,
+     1466.1
+    ],
+    "max": [
+     49.0,
+     -541.0,
+     1477.1
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Lens"
+    ]
+   },
+   "Mid lamp • fluting -12": {
+    "min": [
+     -47.0,
+     -572.7,
+     1466.4
+    ],
+    "max": [
+     47.0,
+     -571.3,
+     1468.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Mid lamp • fluting -8": {
+    "min": [
+     -47.0,
+     -568.7,
+     1467.3
+    ],
+    "max": [
+     47.0,
+     -567.3,
+     1469.1
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Mid lamp • fluting -4": {
+    "min": [
+     -47.0,
+     -564.7,
+     1468.1
+    ],
+    "max": [
+     47.0,
+     -563.3,
+     1469.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Mid lamp • fluting 0": {
+    "min": [
+     -47.0,
+     -560.7,
+     1468.9
+    ],
+    "max": [
+     47.0,
+     -559.3,
+     1470.7
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Mid lamp • fluting 4": {
+    "min": [
+     -47.0,
+     -556.7,
+     1469.7
+    ],
+    "max": [
+     47.0,
+     -555.3,
+     1471.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Mid lamp • fluting 8": {
+    "min": [
+     -47.0,
+     -552.7,
+     1470.5
+    ],
+    "max": [
+     47.0,
+     -551.3,
+     1472.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Mid lamp • fluting 12": {
+    "min": [
+     -47.0,
+     -548.7,
+     1471.4
+    ],
+    "max": [
+     47.0,
+     -547.3,
+     1473.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "R lamp • cup": {
+    "min": [
+     52.0,
+     -581.0,
+     1466.5
+    ],
+    "max": [
+     84.0,
+     -539.0,
+     1481.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Satin"
+    ]
+   },
+   "R lamp • lens": {
+    "min": [
+     54.0,
+     -579.0,
+     1464.3
+    ],
+    "max": [
+     82.0,
+     -541.0,
+     1475.6
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Lens"
+    ]
+   },
+   "R lamp • fluting -12": {
+    "min": [
+     56.0,
+     -572.7,
+     1464.7
+    ],
+    "max": [
+     80.0,
+     -571.3,
+     1466.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "R lamp • fluting -8": {
+    "min": [
+     56.0,
+     -568.7,
+     1465.5
+    ],
+    "max": [
+     80.0,
+     -567.3,
+     1467.7
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "R lamp • fluting -4": {
+    "min": [
+     56.0,
+     -564.7,
+     1466.3
+    ],
+    "max": [
+     80.0,
+     -563.3,
+     1468.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "R lamp • fluting 0": {
+    "min": [
+     56.0,
+     -560.7,
+     1467.1
+    ],
+    "max": [
+     80.0,
+     -559.3,
+     1469.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "R lamp • fluting 4": {
+    "min": [
+     56.0,
+     -556.7,
+     1468.0
+    ],
+    "max": [
+     80.0,
+     -555.3,
+     1470.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "R lamp • fluting 8": {
+    "min": [
+     56.0,
+     -552.7,
+     1468.8
+    ],
+    "max": [
+     80.0,
+     -551.3,
+     1471.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "R lamp • fluting 12": {
+    "min": [
+     56.0,
+     -548.7,
+     1469.6
+    ],
+    "max": [
+     80.0,
+     -547.3,
+     1471.8
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Flutes"
+    ]
+   },
+   "Console • reveal": {
+    "min": [
+     -51.0,
+     -534.8,
+     1474.8
+    ],
+    "max": [
+     51.0,
+     -531.2,
+     1481.6
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Satin"
+    ]
+   },
+   "Passenger • folded visor": {
+    "min": [
+     -553.5,
+     -577.0,
+     1464.8
+    ],
+    "max": [
+     -142.5,
+     -409.0,
+     1559.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Visor"
+    ]
+   },
+   "Passenger • vanity inset": {
+    "min": [
+     -437.5,
+     -545.0,
+     1487.6
+    ],
+    "max": [
+     -216.5,
+     -441.0,
+     1526.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Vanity"
+    ]
+   },
+   "Passenger • slide pull": {
+    "min": [
+     -252.2,
+     -520.0,
+     1500.4
+    ],
+    "max": [
+     -229.8,
+     -466.0,
+     1516.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Passenger • slide land": {
+    "min": [
+     -248.0,
+     -513.0,
+     1500.4
+    ],
+    "max": [
+     -234.0,
+     -473.0,
+     1512.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Rockers"
+    ]
+   },
+   "Passenger • placard": {
+    "min": [
+     -428.8,
+     -525.0,
+     1491.3
+    ],
+    "max": [
+     -295.2,
+     -461.0,
+     1516.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Label"
+    ]
+   },
+   "Passenger • placard header": {
+    "min": [
+     -424.6,
+     -473.0,
+     1504.7
+    ],
+    "max": [
+     -296.1,
+     -463.0,
+     1515.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Ochre"
+    ]
+   },
+   "Passenger • pivot pad": {
+    "min": [
+     -538.0,
+     -593.0,
+     1475.2
+    ],
+    "max": [
+     -491.5,
+     -565.0,
+     1505.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Passenger • pivot cap": {
+    "min": [
+     -532.9,
+     -591.0,
+     1462.9
+    ],
+    "max": [
+     -496.5,
+     -567.0,
+     1486.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Passenger • keeper pad": {
+    "min": [
+     -208.0,
+     -593.0,
+     1505.0
+    ],
+    "max": [
+     -161.5,
+     -565.0,
+     1527.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Passenger • keeper cap": {
+    "min": [
+     -202.9,
+     -591.0,
+     1491.3
+    ],
+    "max": [
+     -166.5,
+     -567.0,
+     1508.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Driver • folded visor": {
+    "min": [
+     142.5,
+     -577.0,
+     1464.8
+    ],
+    "max": [
+     553.5,
+     -409.0,
+     1559.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Visor"
+    ]
+   },
+   "Driver • vanity inset": {
+    "min": [
+     216.5,
+     -545.0,
+     1487.6
+    ],
+    "max": [
+     437.5,
+     -441.0,
+     1526.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Vanity"
+    ]
+   },
+   "Driver • slide pull": {
+    "min": [
+     229.8,
+     -520.0,
+     1500.4
+    ],
+    "max": [
+     252.2,
+     -466.0,
+     1516.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Driver • slide land": {
+    "min": [
+     234.0,
+     -513.0,
+     1500.4
+    ],
+    "max": [
+     248.0,
+     -473.0,
+     1512.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Rockers"
+    ]
+   },
+   "Driver • placard": {
+    "min": [
+     295.2,
+     -525.0,
+     1491.3
+    ],
+    "max": [
+     428.8,
+     -461.0,
+     1516.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Label"
+    ]
+   },
+   "Driver • placard header": {
+    "min": [
+     296.1,
+     -473.0,
+     1504.7
+    ],
+    "max": [
+     424.6,
+     -463.0,
+     1515.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Ochre"
+    ]
+   },
+   "Driver • pivot pad": {
+    "min": [
+     491.5,
+     -593.0,
+     1475.2
+    ],
+    "max": [
+     538.0,
+     -565.0,
+     1505.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Driver • pivot cap": {
+    "min": [
+     496.5,
+     -591.0,
+     1462.9
+    ],
+    "max": [
+     532.9,
+     -567.0,
+     1486.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Driver • keeper pad": {
+    "min": [
+     161.5,
+     -593.0,
+     1505.0
+    ],
+    "max": [
+     208.0,
+     -565.0,
+     1527.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Driver • keeper cap": {
+    "min": [
+     166.5,
+     -591.0,
+     1491.3
+    ],
+    "max": [
+     202.9,
+     -567.0,
+     1508.9
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Front Passenger foot -1": {
+    "min": [
+     -659.0,
+     -233.0,
+     1505.3
+    ],
+    "max": [
+     -612.1,
+     -185.0,
+     1539.1
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Front Passenger hinge -1": {
+    "min": [
+     -648.0,
+     -231.0,
+     1491.7
+    ],
+    "max": [
+     -606.9,
+     -187.0,
+     1525.6
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Front Passenger foot 1": {
+    "min": [
+     -659.0,
+     -55.0,
+     1520.8
+    ],
+    "max": [
+     -612.1,
+     -7.0,
+     1552.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Front Passenger hinge 1": {
+    "min": [
+     -648.0,
+     -53.0,
+     1507.1
+    ],
+    "max": [
+     -606.9,
+     -9.0,
+     1541.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Front Passenger • swept grip": {
+    "min": [
+     -642.1,
+     -222.0,
+     1462.2
+    ],
+    "max": [
+     -592.9,
+     -18.0,
+     1531.2
+    ],
+    "triangles": 62400,
+    "materials": [
+     "R9B • Grip"
+    ]
+   },
+   "Front Driver foot -1": {
+    "min": [
+     612.1,
+     -233.0,
+     1505.3
+    ],
+    "max": [
+     659.0,
+     -185.0,
+     1539.1
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Front Driver hinge -1": {
+    "min": [
+     606.9,
+     -231.0,
+     1491.7
+    ],
+    "max": [
+     648.0,
+     -187.0,
+     1525.6
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Front Driver foot 1": {
+    "min": [
+     612.1,
+     -55.0,
+     1520.8
+    ],
+    "max": [
+     659.0,
+     -7.0,
+     1552.3
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Front Driver hinge 1": {
+    "min": [
+     606.9,
+     -53.0,
+     1507.1
+    ],
+    "max": [
+     648.0,
+     -9.0,
+     1541.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Front Driver • swept grip": {
+    "min": [
+     592.9,
+     -222.0,
+     1462.2
+    ],
+    "max": [
+     642.1,
+     -18.0,
+     1531.2
+    ],
+    "triangles": 62400,
+    "materials": [
+     "R9B • Grip"
+    ]
+   },
+   "Rear Driver foot -1": {
+    "min": [
+     579.8,
+     742.0,
+     1536.7
+    ],
+    "max": [
+     627.7,
+     790.0,
+     1567.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Rear Driver hinge -1": {
+    "min": [
+     577.3,
+     744.0,
+     1521.5
+    ],
+    "max": [
+     619.3,
+     788.0,
+     1550.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Rear Driver foot 1": {
+    "min": [
+     579.8,
+     920.0,
+     1528.6
+    ],
+    "max": [
+     627.7,
+     968.0,
+     1558.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Rear Driver hinge 1": {
+    "min": [
+     577.3,
+     922.0,
+     1513.4
+    ],
+    "max": [
+     619.3,
+     966.0,
+     1542.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Rear Driver • swept grip": {
+    "min": [
+     569.2,
+     753.0,
+     1479.5
+    ],
+    "max": [
+     614.4,
+     957.0,
+     1540.5
+    ],
+    "triangles": 62400,
+    "materials": [
+     "R9B • Grip"
+    ]
+   },
+   "Rear Passenger foot -1": {
+    "min": [
+     -627.7,
+     742.0,
+     1536.7
+    ],
+    "max": [
+     -579.8,
+     790.0,
+     1567.0
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Rear Passenger hinge -1": {
+    "min": [
+     -619.3,
+     744.0,
+     1521.5
+    ],
+    "max": [
+     -577.3,
+     788.0,
+     1550.5
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Rear Passenger foot 1": {
+    "min": [
+     -627.7,
+     920.0,
+     1528.6
+    ],
+    "max": [
+     -579.8,
+     968.0,
+     1558.2
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Carrier"
+    ]
+   },
+   "Rear Passenger hinge 1": {
+    "min": [
+     -619.3,
+     922.0,
+     1513.4
+    ],
+    "max": [
+     -577.3,
+     966.0,
+     1542.4
+    ],
+    "triangles": 6384,
+    "materials": [
+     "R9B • Hinge"
+    ]
+   },
+   "Rear Passenger • swept grip": {
+    "min": [
+     -614.4,
+     753.0,
+     1479.5
+    ],
+    "max": [
+     -569.2,
+     957.0,
+     1540.5
+    ],
+    "triangles": 62400,
+    "materials": [
+     "R9B • Grip"
+    ]
+   },
+   "Fibre tips • edit loose islands": {
+    "min": [
+     -574.0,
+     -159.9,
+     1490.4
+    ],
+    "max": [
+     574.7,
+     1580.1,
+     1587.6
+    ],
+    "triangles": 17976,
+    "materials": [
+     "R9B • Optical ends"
+    ]
+   }
+  },
+  "empties": {
+   "A return -1X": [
+    -688.6,
+    -477.3,
+    1395.1
+   ],
+   "B return -1X": [
+    -748.0,
+    510.0,
+    1439.8
+   ],
+   "C return -1X": [
+    -712.8,
+    1440.0,
+    1396.4
+   ],
+   "A return +1X": [
+    688.6,
+    -477.3,
+    1395.1
+   ],
+   "B return +1X": [
+    748.0,
+    510.0,
+    1439.8
+   ],
+   "C return +1X": [
+    712.8,
+    1440.0,
+    1396.4
+   ]
+  }
+ }
+}

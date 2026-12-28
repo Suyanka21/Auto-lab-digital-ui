@@ -40,3 +40,5 @@ The owner approved [R6-A](R6-A/README.md) for overall form, proportions and thre
 2026-12-24: the owner's execution plan asked for an independent R9-B review. R9-B was not recommended for approval. [R9-B-refined](R9-B-refined/README.md) corrects the night lighting, glass tint and studio reflection on a separate copy, and awaits owner visual approval. R10 has not started.
 
 2026-12-24: [R9-B-refined approved](handover/R9-B-refined-APPROVAL.md). The owner authorised [R10](R10/README.md), the cabin shell and five-seat assembly. R10 is published for visual and technical review. R11 must not start before that approval.
+
+2026-12-28: [R10 approved as an assembly milestone](handover/R10-DECISION.md), not technically closed. R11 validation found faults in R10 and corrected them in the separate [R10-refined](R10-refined/README.md): one door line, warm taupe pillars, provisional hinges, latches and rear belts. See the [R11 report](R11/VALIDATION.md). R10-refined awaits owner approval. ISOFIX load path and all vehicle dimensions remain open. No R12 work started.

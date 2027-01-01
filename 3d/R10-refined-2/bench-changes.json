@@ -1,0 +1,113 @@
+{
+ "source": "R6-B-refined-rear-bench.blend",
+ "sourceSha256": "ba624e0c43720c2d842ad62b7432686eaca6d233fe487ac115b5b5fdf0b10434",
+ "changed": {
+  "Plinth • narrow": {
+   "facesRemoved": 19,
+   "modifiersApplied": [
+    "SUBSURF"
+   ],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "Plinth • wide": {
+   "facesRemoved": 19,
+   "modifiersApplied": [
+    "SUBSURF"
+   ],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "LH back • inner bolster": {
+   "facesRemoved": 140,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "LH back • lower roll": {
+   "facesRemoved": 256,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "LH back • outer bolster": {
+   "facesRemoved": 427,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "LH back • bottom return": {
+   "facesRemoved": 58,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "RH back • inner bolster": {
+   "facesRemoved": 140,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0,
+   "outsideSlotLossMm": 0.0
+  },
+  "RH back • lower roll": {
+   "facesRemoved": 254,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "RH back • outer bolster": {
+   "facesRemoved": 427,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "RH back • bottom return": {
+   "facesRemoved": 58,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "LH pan • left cheek": {
+   "facesRemoved": 133,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0,
+   "outsideSlotLossMm": 0.0
+  },
+  "LH pan • squab insert": {
+   "facesRemoved": 440,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "LH pan • wrap apron": {
+   "facesRemoved": 134,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "RH pan • squab insert": {
+   "facesRemoved": 440,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0001,
+   "outsideSlotLossMm": 0.0
+  },
+  "RH pan • right cheek": {
+   "facesRemoved": 133,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0,
+   "outsideSlotLossMm": 0.0
+  },
+  "RH pan • wrap apron": {
+   "facesRemoved": 134,
+   "modifiersApplied": [],
+   "maxSurfaceShiftMm": 0.0,
+   "outsideSlotLossMm": 0.0
+  }
+ },
+ "added": [
+  "ISOFIX 1 • slot sleeve",
+  "ISOFIX 2 • slot sleeve",
+  "ISOFIX 3 • slot sleeve",
+  "ISOFIX 4 • slot sleeve"
+ ],
+ "unchanged": 64
+}

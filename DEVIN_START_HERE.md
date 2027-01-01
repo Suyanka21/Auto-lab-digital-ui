@@ -1,6 +1,6 @@
 # Devin: start here
 
-**Current stage (28 December 2026): [R10-refined](3d/R10-refined/README.md) and its [R11 validation report](3d/R11/VALIDATION.md), waiting for owner visual and technical approval.** Work is on branch `devin/r5-a-front-seat-form`. R12 must not start before that approval. Read [current state](3d/STATE.md). The rest of this page is the original R4 handover, kept as a record.
+**Current stage (1 January 2027): [R10-refined-2](3d/R10-refined-2/README.md) and its [second R11 validation run](3d/R11/VALIDATION-2.md), waiting for owner review.** Work is on branch `devin/r5-a-front-seat-form`. R12 must not start before that review. Read [current state](3d/STATE.md). The rest of this page is the original R4 handover, kept as a record.
 
 **Repository:** Suyanka21/Auto-lab-digital-ui
 **Handover branch:** `chore/autolab-r4-devin-handover`

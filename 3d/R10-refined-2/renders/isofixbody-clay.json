@@ -1,0 +1,21 @@
+{
+ "eye": [
+  0.1,
+  0.3,
+  1.35
+ ],
+ "target": [
+  0.42,
+  1.28,
+  0.42
+ ],
+ "lensOrNegativeOrtho": 30,
+ "hidden": [
+  "Front seats",
+  "Rear bench"
+ ],
+ "samples": 12,
+ "percent": 100,
+ "exposure": -0.7,
+ "mode": "clay"
+}

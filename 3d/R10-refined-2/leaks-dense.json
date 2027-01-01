@@ -1,0 +1,32 @@
+{
+ "rear seat": {
+  "rays": 600000,
+  "openCount": 0,
+  "beside": []
+ },
+ "driver": {
+  "rays": 600000,
+  "openCount": 0,
+  "beside": []
+ },
+ "front passenger": {
+  "rays": 600000,
+  "openCount": 0,
+  "beside": []
+ },
+ "above bench": {
+  "rays": 600000,
+  "openCount": 0,
+  "beside": []
+ },
+ "footwell": {
+  "rays": 600000,
+  "openCount": 0,
+  "beside": []
+ },
+ "rear foot": {
+  "rays": 600000,
+  "openCount": 0,
+  "beside": []
+ }
+}

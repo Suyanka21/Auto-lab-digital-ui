@@ -1,0 +1,20 @@
+{
+ "eye": [
+  0.5,
+  0.86,
+  0.66
+ ],
+ "target": [
+  0.6,
+  1.16,
+  0.53
+ ],
+ "lensOrNegativeOrtho": 50,
+ "hidden": [
+  "Front seats"
+ ],
+ "samples": 24,
+ "percent": 100,
+ "exposure": 0.2,
+ "mode": "day"
+}
